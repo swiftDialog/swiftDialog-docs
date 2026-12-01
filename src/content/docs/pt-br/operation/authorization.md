@@ -26,19 +26,25 @@ O swiftDialog verificará o domínio `au.csiro.dialog` em busca do nome da chave
 
 Por exemplo, se a frase secreta a ser utilizada for `password`, então armazene o hash SHA256 dessa frase no domínio `au.csiro.dialog`:
 
-      "AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
+"AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
 
 Inicie o diálogo e especifique a frase secreta:
 
-      diálogo --chave "senha"
+```bash
+dialog --key "password"
+```
 
 Alternativamente, defina uma variável de ambiente `DIALOG_AUTH_KEY` no seu ambiente ou no início do seu script, e então remova-a após concluir a tarefa, em vez de passar o valor como um argumento a cada vez:
 
-    export DIALOG_AUTH_KEY="password"
+```bash
+export DIALOG_AUTH_KEY="password"
 
-    ... processamento automatizado aqui ...
+# ... processamento automatizado aqui ...
 
-    Desconfigurar a variável DIALOG_AUTH_KEY
+unset DIALOG_AUTH_KEY
+```
 
 A falha em especificar a chave correta fará com que a janela de diálogo seja fechada com o código de saída `30`
 
@@ -49,7 +55,9 @@ Quando a autorização é bem-sucedida, o swiftDialog será executado e um peque
 
 O `--checksum <YourSecretString>` argumento é uma forma prática de gerar o hash necessário de uma string específica. Você pode fazer o mesmo com:
 
-    echo -n "Minha Senha Secreta" | shasum -a 256
+```bash
+echo -n "My Secret Passphrase" | shasum -a 256
+```
 
 Certifique-se de usar `echo -n` se estiver utilizando este método. O uso de `echo` incluirá uma quebra de linha no resultado, e o valor da soma de verificação será diferente do que você espera
 
@@ -79,7 +87,7 @@ if [[ "${checksum}" == "$(dialog --checksum ${secret})" ]]; then echo "Success";
 
 Isso verifica se o checksum gerado será validado pelo swiftDialog. Se tudo estiver correto, crie um perfil de configuração para `au.csiro.dialog` com `AuthorisationKey = ${checksum}` e faça a implantação.
 
-Para a lógica do seu script, crie uma variável a partir de um argumento passado (cortesia de [Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9)]).
+Para a lógica do seu script, crie uma variável a partir de um argumento passado (cortesia de [Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9)).
 
 ```bash
 # read script arguments:

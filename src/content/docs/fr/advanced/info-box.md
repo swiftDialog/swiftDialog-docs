@@ -6,7 +6,7 @@ translationSynced: 2026-11-23T04:11:27+00:00
 
 ## Boîte d'informations - `--infobox`
 
-La zone d'informations se trouve sous l'endroit où l'icône est affichée.
+La boîte d'informations se trouve sous la zone où l'icône est affichée.
 
 Elle utilise une police de caractères plus petite et une couleur secondaire, et est utile pour afficher des informations complémentaires, comme les informations système.
 
@@ -20,6 +20,6 @@ Elle utilise une police de caractères plus petite et une couleur secondaire, et
 
 ## Largeur de la boîte d'informations - `--infoboxwidth`
 
-Par défaut, la zone d'informations a la même largeur que la colonne des icônes. `--infoboxwidth <number>` permet de définir la largeur de la zone de texte de la zone d'informations (en points) indépendamment de la taille de l'icône, ce qui vous permet d'élargir la zone d'informations sans agrandir l'icône.
+Par défaut, la boîte d'informations a la même largeur que la colonne des icônes. `--infoboxwidth <number>` permet de définir la largeur de la zone de texte de la boîte d'informations (en points) indépendamment de la taille de l'icône, ce qui vous permet d'élargir la boîte d'informations sans agrandir l'icône.
 
 `--infoboxwidth 300`

@@ -4,7 +4,7 @@ description: Referência completa de todas as opções e argumentos da linha de 
 translationSynced: 2026-11-25T11:28:09+00:00
 ---
 
-O diálogo pode ser configurado por meio de opções na linha de comando. Todas as opções também podem ser especificadas usando um arquivo de configuração JSON](/pt-br/advanced/json-configuration).
+O diálogo pode ser configurado por meio de opções na linha de comando. Todas as opções também podem ser especificadas usando um [arquivo de configuração JSON](/pt-br/advanced/json-configuration).
 
 ```sh
 dialog --title "Hello" --message "World"
@@ -42,7 +42,7 @@ Consulte [Título](/pt-br/basic-use/title) e [Mensagem](/pt-br/basic-use/message
 | `--hideicon` | `-h` | Ocultar o ícone para aumentar a área da mensagem |
 | `--centreicon` / `--centericon` | | Reposicione o ícone para que fique centralizado entre o título e a mensagem |
 
-Consulte o [Ícone](/pt-br/basic-use/icon)] para obter mais detalhes.
+Consulte o [Ícone](/pt-br/basic-use/icon) para obter mais detalhes.
 
 ---
 
@@ -87,7 +87,7 @@ Consulte as [imagens para banners](/pt-br/advanced/banner-images) e as [imagens 
 | `--buttontextsize <num>` | | Tamanho da fonte do rótulo do botão |
 | `--quitoninfo` | | Interromper a caixa de diálogo quando o botão de informações for selecionado |
 
-Consulte [Botões](/pt-br/basic-use/buttons)] para mais informações.
+Consulte [Botões](/pt-br/basic-use/buttons) para mais informações.
 
 ---
 
@@ -99,7 +99,7 @@ Consulte [Botões](/pt-br/basic-use/buttons)] para mais informações.
 | `--previousbuttontext <text>` | | Rótulo para o botão "Anterior" do fluxo de trabalho (padrão: `Previous`). |
 | `--onadvance <command>` | | Comando do Shell a ser executado ao avançar entre as páginas do fluxo de trabalho <br> (a entrada é fornecida via stdin; um código de saída diferente de zero impede o avanço). |
 
-Consulte [Fluxo de Trabalho](/pt-br/advanced/workflows)] para obter mais detalhes.
+Consulte [Fluxo de Trabalho](/pt-br/advanced/workflows) para obter mais detalhes.
 
 ---
 
@@ -139,7 +139,7 @@ Consulte as [imagens](/pt-br/basic-use/images), o [vídeo](/pt-br/basic-use/vide
 | `--infobox <text>` | | Exibir o texto (com suporte a Markdown) abaixo do ícone |
 | `--infoboxwidth <num>` | | Defina a largura da caixa de informações de forma independente do tamanho do ícone |
 
-Consulte a [caixa de informações](/pt-br/advanced/info-box)] para obter mais detalhes.
+Consulte a [caixa de informações](/pt-br/advanced/info-box) para obter mais detalhes.
 
 ---
 
@@ -187,7 +187,7 @@ Consulte as páginas de documentação individuais para obter os esquemas JSON d
 | `--liststyle [expanded\|compact]` | | Espaçamento vertical entre as linhas de uma lista |
 | `--enablelistselect` | | Permitir a seleção de itens da lista; a seleção será retornada ao final da operação |
 
-Consulte as [listas de itens](/pt-br/advanced/item-lists)] para obter mais detalhes.
+Consulte as [listas de itens](/pt-br/advanced/item-lists) para obter mais detalhes.
 
 ---
 
@@ -222,7 +222,7 @@ Consulte [Temporizador e Barra de Progresso](/pt-br/advanced/timer-progress) par
 | `--showonallscreens` | | Exibir a janela em todas as telas conectadas |
 | `--appearance [dark\|light]` | | Substituir a aparência da janela |
 
-Consulte as seções "Tamanho da Janela" e "Layout" para obter mais detalhes. ](/pt-br/advanced/window-size) ](/pt-br/advanced/layout)
+Consulte [Tamanho da Janela](/pt-br/advanced/window-size) e [Layout](/pt-br/advanced/layout) para obter mais detalhes.
 
 ---
 
@@ -251,7 +251,7 @@ Veja [Tela Cheia](/pt-br/advanced/full-screen) e [Apresentação](/pt-br/advance
 | `--remove` | | Remova a notificação correspondente. `--identifier` |
 | `--enablenotificationsounds` | | Ativar sons de notificação |
 
-Consulte [Notificações](/pt-br/advanced/notifications)] para obter mais detalhes.
+Consulte [Notificações](/pt-br/advanced/notifications) para obter mais detalhes.
 
 ---
 
@@ -294,7 +294,7 @@ Consulte o [arquivo de comando](/pt-br/advanced/command-file) para obter mais de
 | `--jsonstring <text>` | | Carregar a configuração do diálogo a partir de uma string JSON |
 | `--json` | `-j` | Os resultados serão apresentados no formato JSON |
 
-Consulte a [configuração em JSON](/pt-br/advanced/json-configuration)] para obter mais detalhes.
+Consulte a [configuração em JSON](/pt-br/advanced/json-configuration) para obter mais detalhes.
 
 ---
 
@@ -317,7 +317,7 @@ Consulte a [configuração em JSON](/pt-br/advanced/json-configuration)] para ob
 | `--key <string>` | `-k` | Chave de autenticação necessária para iniciar a caixa de diálogo |
 | `--checksum <string>` | | Gere um hash SHA256 (para uso com `--key`). |
 
-Consulte [Autorização](/pt-br/operation/authorization)] para obter mais detalhes.
+Consulte [Autorização](/pt-br/operation/authorization) para obter mais detalhes.
 
 ---
 
@@ -327,7 +327,7 @@ Consulte [Autorização](/pt-br/operation/authorization)] para obter mais detalh
 |---|---|---|
 | `--loginwindow` | | Exibir a janela de diálogo na tela de login (requer um LaunchAgent apropriado). |
 
-Consulte a seção "[Janela de Login](/pt-br/operation/login-window)]" para obter mais detalhes.
+Consulte a seção "[Janela de Login](/pt-br/operation/login-window)" para obter mais detalhes.
 
 ---
 
@@ -340,7 +340,7 @@ Consulte a seção "[Janela de Login](/pt-br/operation/login-window)]" para obte
 | `--inspect-schema <file>` | | Especifique o esquema para o modo de inspeção |
 | `--schema-validate <file>` | | Validar uma configuração em relação a um esquema |
 
-Consulte [Modo de Inspeção](/pt-br/advanced/inspect-mode)] para obter mais detalhes.
+Consulte [Modo de Inspeção](/pt-br/advanced/inspect-mode) para obter mais detalhes.
 
 ---
 
@@ -358,4 +358,4 @@ Consulte [Modo de Inspeção](/pt-br/advanced/inspect-mode)] para obter mais det
 | `--builder` | | Iniciar a interface do kit de construção |
 | `--jh` | `-jh` | Ativar o modo de compatibilidade do jamfHelper |
 
-Consulte [Builder](/pt-br/reference/builder)] para obter mais detalhes.
+Consulte [Builder](/pt-br/reference/builder) para obter mais detalhes.

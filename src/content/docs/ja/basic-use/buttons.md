@@ -8,7 +8,7 @@ translationSynced: 2026-11-23T22:42:32+00:00
 
 ボタンは、ダイアログウィンドウの下部に表示されます。
 
-![対話ボタン領域 ](https://user-images.githubusercontent.com/3598965/111854511-b4a6b280-8973-11eb-943d-e9843a6dc0fa.png)
+![対話ボタン領域](https://user-images.githubusercontent.com/3598965/111854511-b4a6b280-8973-11eb-943d-e9843a6dc0fa.png)
 
 ## ボタン1 - デフォルトボタン。
 デフォルトでは、「**OK**」というラベルが付いたボタンが一つ表示されます。このデフォルトのボタンは常に表示され、**_Enter_**キーに割り当てられており、Dialogアプリケーションを終了コード`0`で終了します。
@@ -17,7 +17,7 @@ translationSynced: 2026-11-23T22:42:32+00:00
 
 e.g. `--button1text "Enter to Continue"`
 
-ボタン1のテキスト](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
+![ボタン1のテキスト](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
 
 この操作は、`--button1action`というオプションを使って変更することも可能です。そのため、Dialogアプリを単に終了するだけでなく、他の操作を実行することもできます。
 

@@ -51,7 +51,7 @@ Nomeie-o adequadamente, por exemplo, "`com.swiftDialog.example-login-window.plis
 
 A ferramenta de código aberto Macadmins [Outset](https://github.com/macadmins/outset/) possui funcionalidades para executar programas na janela de login.
 
-Além de simplificar o processo, você também terá acesso a controles que impedem que um usuário desative itens de login. Consulte a [wiki do Outset](https://github.com/macadmins/outset/wiki/Deployment#login-items-management)] para mais detalhes.
+Além de simplificar o processo, você também terá acesso a controles que impedem que um usuário desative itens de login. Consulte a [wiki do Outset](https://github.com/macadmins/outset/wiki/Deployment#login-items-management) para mais detalhes.
 
 Coloque seu script no diretório `/usr/local/outset/login-window/`, com as permissões definidas como `root:root` `0755` (`-rwxr-xr-x`), e o programa "outset" gerenciará a execução do script quando a janela de login aparecer.
 
@@ -63,7 +63,7 @@ Você precisará considerar o que acontece após a execução do script. Se voc�
 
 #### Política de Uso Aceitável da Organização
 
-O exemplo a seguir é um diálogo de política de uso aceitável que exige que a caixa de seleção seja marcada e inclui conteúdo de um arquivo Markdown (exemplo: [AcceptableUsePolicy.md](https://github.com/user-attachments/files/15521093/AcceptableUsePolicy.md)]) e é exibido no modo `--eula`. Ele seria exibido sempre que a janela de login fosse apresentada.
+O exemplo a seguir é um diálogo de política de uso aceitável que exige que a caixa de seleção seja marcada e inclui conteúdo de um arquivo Markdown (exemplo: [AcceptableUsePolicy.md](https://github.com/user-attachments/files/15521093/AcceptableUsePolicy.md)) e é exibido no modo `--eula`. Ele seria exibido sempre que a janela de login fosse apresentada.
 
 ```bash
 dialog --message "/path/to/AcceptableUsePolicy.md" --height 50% --width 35% --style centred --icon sf=rectangle.and.pencil.and.ellipsis,colour=accent --title "{COMPANY-NAME} Acceptable Use" --button1disabled --checkbox "I Agree",enableButton1 --quitkey A --eula --blurscreen --loginwindow

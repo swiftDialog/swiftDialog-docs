@@ -36,34 +36,34 @@ cd swiftDialog-demo
 
 ### 可用技能
 
-**[`codex-swiftdialog-builder`](skills/codex-swiftdialog-builder/)** — 适用于 GitHub Copilot / OpenAI Codex。
+**[`codex-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/)** — 适用于 GitHub Copilot / OpenAI Codex。
 
-- [`SKILL.md`](skills/codex-swiftdialog-builder/SKILL.md) — Codex 工作流程和层级选择]
-- [`references/`](skills/codex-swiftdialog-builder/references/) — 演示地图制作和内容创作指南]
-- [`assets/templates/`](skills/codex-swiftdialog-builder/assets/templates/) — 启动脚本示例]
+- [`SKILL.md`](https://github.com/swiftDialog/demo/blob/main/skills/codex-swiftdialog-builder/SKILL.md) — Codex 工作流程和层级选择
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/references/) — 演示地图制作和内容创作指南
+- [`assets/templates/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/assets/templates/) — 启动脚本示例
 - 包含一种Jamf/root用户运行模式，以及一种所有权转移模式，适用于以命令文件形式启动的工作流程。`/var/tmp` `root`
 
-**[`claude-swiftdialog-builder`](skills/claude-swiftdialog-builder/)** —— 献给克劳德·索内特。
+**[`claude-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/)** —— 献给克劳德·索内特。
 
-- [`CLAUDE.md`](skills/claude-swiftdialog-builder/CLAUDE.md) — Claude的工作流程和层级选择。]
-- [`references/`](skills/claude-swiftdialog-builder/references/) — 演示地图制作和内容创作指南]
-- [`templates/`](skills/claude-swiftdialog-builder/templates/) — 启动脚本示例]
+- [`CLAUDE.md`](https://github.com/swiftDialog/demo/blob/main/skills/claude-swiftdialog-builder/CLAUDE.md) — Claude的工作流程和层级选择。
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/references/) — 演示地图制作和内容创作指南
+- [`templates/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/templates/) — 启动脚本示例
 - 包含一种Jamf/root用户运行模式，以及一种所有权转移模式，适用于以命令文件形式启动的工作流程。`/var/tmp` `root`
 
-这两个技能都遵循相同的代码仓库规范，并且产生完全相同的脚本输出，请选择与您的AI平台相匹配的那个。请参考[`skills/README.md`](skills/README.md))以获取详细的使用说明。
+这两个技能都遵循相同的代码仓库规范，并且产生完全相同的脚本输出，请选择与您的AI平台相匹配的那个。请参考[`skills/README.md`](https://github.com/swiftDialog/demo/blob/main/skills/README.md))以获取详细的使用说明。
 
 这些是为人工智能助手准备的技能包，而不是可以在该软件套件中直接运行的演示程序。
 
 ## 人工智能辅助的开发平台
 
-在了解了演示模块并掌握了 swiftDialog 的功能后，可以使用 [`playground/`](playground/)) 目录，借助人工智能的辅助，创建您自己的自定义脚本。该环境包含一份全面的、循序渐进的指南，它将向您展示如何：
+在了解了演示模块并掌握了 swiftDialog 的功能后，可以使用 [`playground/`](https://github.com/swiftDialog/demo/tree/main/playground/)) 目录，借助人工智能的辅助，创建您自己的自定义脚本。该环境包含一份全面的、循序渐进的指南，它将向您展示如何：
 
 - 利用捆绑提供的技能，与人工智能助手（如Claude、Copilot）进行协作。
 - 为您的工作流程选择合适的级别（基础对话 → 表单 → 进度更新 → 检查模式）。
 - 跟随详细的、基于实际场景的案例，了解具体的提示语以及预期的AI交互方式。
 - 为 macOS 管理任务（例如：用户入职、合规性检查、软件部署、监控、以及涉及危险操作的确认）构建可用于生产环境的脚本。
 
-**从这里开始：** [`playground/README.md`](playground/README.md)) —— 您的工作空间，用于人工智能辅助的 swiftDialog 脚本开发。
+**从这里开始：** [`playground/README.md`](https://github.com/swiftDialog/demo/blob/main/playground/README.md)) —— 您的工作空间，用于人工智能辅助的 swiftDialog 脚本开发。
 
 ## 演示索引
 
@@ -78,7 +78,7 @@ cd swiftDialog-demo
 - `09_checkboxes.zsh` — `--checkbox` (名称修饰符)，`--checkboxstyle` (复选框、开关、尺寸)。
 - `10_list_items.zsh` — `--listitem` (状态、状态文本、自定义SF符号)，`--liststyle`，`--enablelistselect`，命令文件（列表：、列表项：、添加、删除、索引）。
 - `11_window_options.zsh` — `--width`, `--height`, `--big`, `--small`, `--position`, `--positionoffset`, `--moveable`, `--ontop`, `--resizable`, `--windowbuttons`, `--appearance`, `--showdockicon`, `--dockiconbadge`
-- `12_command_file.zsh` — 完整命令文件说明：标题 (title:)、标题字体 (titlefont:)、消息 (message:)（支持追加内容）、对齐方式 (alignment:)、图标 (icon:)、覆盖图标 (overlayicon:)、图标透明度 (iconalpha:)、按钮 1 的文本 (button1text:)、按钮 1 (button1:)、信息文本 (infotext:)、信息框 (infobox:)、图标位置 (icon: centre/left)。
+- `12_command_file.zsh` — 命令文件完整导览： `title:`, `titlefont:`, `message:` (+append), `alignment:`, `icon:`, `overlayicon:`, `iconalpha:`, `button1text:`, `button1:`, `infotext:`, `infobox:`, `icon: centre`/`icon: left`
 - `13_notifications.zsh` — `--notification`, `--subtitle`, `--identifier`, `--remove`
 - `14_mini_presentation.zsh` — `--mini` (带进度条)，`--presentation` (带列表项、信息框、进度条)。
 - `15_web_video.zsh` - `--webcontent`，`--video` (youtube = 快捷方式)，`--videocaption`，`--autoplay`。
@@ -104,4 +104,4 @@ cd swiftDialog-demo
 - 某些图像示例使用了系统桌面图片，这些图片可能会因macOS版本的不同而有所差异。
 - 演示版本 19 现在主要关注 v3.1.0b4 版本的检查和刷新功能，包括节奏轮播图、预设 3 的精简设计、会话发布功能，以及一个配套的、可管理的偏好设置示例 JSON 文件。
 - 演示版本 19 和 20 需要 **swiftDialog v3.1.0b4 或更高版本**，以支持节奏控制和分支工作流程。
-- 请参考 [swiftDialog v3.1.0b4] 的版本说明，以了解此处所涵盖的具体功能。](https://github.com/swiftDialog/swiftDialog/releases/tag/v3.1.0b4)
+- 请参考 [swiftDialog v3.1.0b4 的版本说明](https://github.com/swiftDialog/swiftDialog/releases/tag/v3.1.0b4)，以了解此处所涵盖的具体功能。

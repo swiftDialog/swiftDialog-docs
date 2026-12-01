@@ -399,7 +399,7 @@ Qualquer propriedade padrão do swiftDialog pode ser utilizada em um fluxo de tr
 - **Progresso**: `progress`, `progresstext`
 - **Informações**: `infobox`, `helpmessage`
 - **Estilo**: `messagefont`, `alignment`, `bannerimage`
-- **Navegação**: `branch`, `nextpage`, `finalpage` (veja [Navegação Hierárquica](#navegação-por-ramificação)]).
+- **Navegação**: `branch`, `nextpage`, `finalpage` (veja [Navegação Hierárquica](#navegação-por-ramificação)).
 
 ### Nomenclatura dos campos de entrada
 

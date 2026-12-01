@@ -26,19 +26,25 @@ swiftDialog überprüft die `au.csiro.dialog`-Domäne auf den Schlüsselnamen `A
 
 Zum Beispiel: Wenn die geheime Phrase, die verwendet werden soll, `password` lautet, dann speichern Sie den SHA256-Hash dieser Phrase im `au.csiro.dialog`-Bereich:
 
-      "AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
+"AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
 
 Starten Sie den Dialog und geben Sie die geheime Phrase an:
 
-      dialog --key "password"
+```bash
+dialog --key "password"
+```
 
 Alternativ können Sie eine Umgebungsvariable `DIALOG_AUTH_KEY` in Ihrer Umgebung oder am Anfang Ihres Skripts setzen und diese anschließend wieder löschen, anstatt den Wert jedes Mal als Argument zu übergeben:
 
-    export DIALOG_AUTH_KEY="password"
+```bash
+export DIALOG_AUTH_KEY="password"
 
-    ... hier folgt ein skriptgesteuerter Verarbeitungsschritt ...
+# ... hier folgt ein skriptgesteuerter Verarbeitungsschritt ...
 
-    unset DIALOG_AUTH_KEY
+unset DIALOG_AUTH_KEY
+```
 
 Wenn der korrekte Schlüssel nicht angegeben wird, wird das Dialogfenster mit dem Exit-Code `30` beendet
 
@@ -49,7 +55,9 @@ Wenn die Autorisierung erfolgreich ist, wird swiftDialog gestartet und ein klein
 
 Das `--checksum <YourSecretString>`-Argument ist eine praktische Möglichkeit, den benötigten Hash-Wert für eine bestimmte Zeichenkette zu erzeugen. Das Gleiche kann man auch mit folgendem erreichen:
 
-    echo -n "My Secret Passphrase" | shasum -a 256
+```bash
+echo -n "My Secret Passphrase" | shasum -a 256
+```
 
 Achten Sie darauf, `echo -n` zu verwenden, wenn Sie diese Methode nutzen. Die Verwendung von `echo` führt zu einem Zeilenumbruch in der Ausgabe, und die Prüfsumme wird anders ausfallen als erwartet
 

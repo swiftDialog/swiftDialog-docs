@@ -49,7 +49,7 @@ Wenn nur eine Farbe an `gradient=` übergeben wird, ist das Ergebnis identisch m
 
 `--bannertitle`
 
-Mit diesem Befehl können Sie optional Titeltext innerhalb des Banners anzeigen. Dadurch wird die Textfarbe standardmäßig auf Weiß gesetzt, was jedoch mit [Anpassungsmöglichkeiten für die Schriftart des Titels](/basic-use/customizing-title#customising-title-font-properties) geändert werden kann.
+Mit diesem Befehl können Sie optional Titeltext innerhalb des Banners anzeigen. Dadurch wird die Textfarbe standardmäßig auf Weiß gesetzt, was jedoch mit [Anpassungsmöglichkeiten für die Schriftart des Titels](/de/basic-use/title#anpassen-der-schriftart-eigenschaften-für-titel) geändert werden kann.
 
 Sie können es als Option für `--title` verwenden, oder Sie können eine Zeichenkette übergeben, die als Titel angezeigt werden soll. Wenn sowohl `--title` als auch `--bannertitle` Zeichenketten als Argumente erhalten, hat `--bannertitle` Vorrang.
 

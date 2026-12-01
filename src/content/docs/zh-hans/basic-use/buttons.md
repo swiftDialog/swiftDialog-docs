@@ -8,7 +8,7 @@ translationSynced: 2026-11-25T05:05:55+00:00
 
 按钮显示在对话框窗口的下方区域。
 
-![对话按钮区域 ](https://user-images.githubusercontent.com/3598965/111854511-b4a6b280-8973-11eb-943d-e9843a6dc0fa.png)
+![对话按钮区域](https://user-images.githubusercontent.com/3598965/111854511-b4a6b280-8973-11eb-943d-e9843a6dc0fa.png)
 
 ## 按钮 1 - 默认按钮
 默认情况下，会显示一个按钮，其标签为“**确定**”。 默认按钮始终存在，并且映射到“**Enter**”键，按下该按钮将退出对话框应用程序，并返回退出码 `0`。
@@ -17,7 +17,7 @@ translationSynced: 2026-11-25T05:05:55+00:00
 
 e.g. `--button1text "Enter to Continue"`
 
-按钮 1 的文字：](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
+![按钮 1 的文字](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
 
 该操作还可以通过`--button1action`选项进行修改，因此，除了简单地退出对话应用程序之外，您还可以执行其他操作。
 
@@ -36,7 +36,7 @@ e.g. `--button1action "https://github.com/"`
 
 `-2 "I Don't Care"`
 
-![按钮 2 我不关心 ](https://user-images.githubusercontent.com/3598965/111854834-7a3e1500-8975-11eb-8b00-e77756c9a917.png)
+![按钮 2 我不关心](https://user-images.githubusercontent.com/3598965/111854834-7a3e1500-8975-11eb-8b00-e77756c9a917.png)
 
 按钮2目前没有其他功能实现。
 

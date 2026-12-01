@@ -16,7 +16,7 @@ translationSynced: 2026-11-25T05:27:13+00:00
 
 `--infobox "### Additional Info\n\n#### Item 1  \n - Point one  \n - Point two  \n#### Item 2  \n - Point three  \n - Point four"`
 
-![截图 2024-09-10 晚上 4:13:59 ](https://github.com/user-attachments/assets/d78c2abc-976b-4bb7-b6e8-ff0c487cfe01)
+![截图 2024-09-10 晚上 4:13:59](https://github.com/user-attachments/assets/d78c2abc-976b-4bb7-b6e8-ff0c487cfe01)
 
 ## 信息框宽度 - `--infoboxwidth`
 

@@ -14,13 +14,13 @@ La mise à jour de l'affichage nécessitera l'utilisation d'un [fichier de comma
 
 La page est divisée en deux zones principales de contenu, ainsi qu'en une partie inférieure contenant une barre de progression et des boutons.
 
-## Zone d'informations
+## Boîte d'informations
 
-Le tiers gauche de la fenêtre contient une zone d'informations et peut afficher l'un des éléments suivants :
+Le tiers gauche de la fenêtre contient une boîte d'informations et peut afficher l'un des éléments suivants :
 
 ### Par défaut
 
-Une couleur de fond représentant la préférence de couleur de surlignement de l'utilisateur.
+Une couleur de fond représentant la couleur de surlignement par défaut de l'utilisateur.
 
 Vous pouvez, si vous le souhaitez, appliquer les modifications suivantes :
  - `--infobox <text>` pour afficher du texte (format Markdown pris en charge).
@@ -44,7 +44,9 @@ Lancez le mode présentation avec `--debug`, et une taille d'image recommandée 
 
 e.g.
 
-    DEBUG : La taille idéale de l'image de la barre latérale pour ces dimensions de fenêtre serait une largeur de 492.0 pixels et une hauteur de 636.0 pixels
+```text
+DEBUG: Ideal presentation sidebar image size for these window dimensions would be width:492.0, height:636.0
+```
 
 ### Contenu web
 
@@ -77,7 +79,7 @@ Un ou plusieurs éléments de liste --listitem <item>, dans l'un des formats sup
 
 <img src="https://github.com/swiftDialog/swiftDialog/assets/3598965/7e5ebb1b-6fe1-4005-ab6f-47ef7396801c" width="500px">
 
-Affichage web dans la zone d'informations et éléments de liste dans la zone de contenu
+Affichage web dans la boîte d'informations et éléments de liste dans la zone de contenu
 
 `dialog --presentation --infobox "<url>" --listitem ...<items>...`
 

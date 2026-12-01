@@ -399,7 +399,7 @@ dialog --jsonfile /path/to/config.json
 - **進捗状況**: `progress`、`progresstext`
 - **情報**: `infobox`、`helpmessage`
 - **スタイル**: `messagefont`、`alignment`、`bannerimage`
-- **ナビゲーション**: `branch`、`nextpage`、`finalpage` (「分岐型ナビゲーション」を参照) ](#分岐型ナビゲーション).
+- **ナビゲーション**: `branch`、`nextpage`、`finalpage`（[分岐型ナビゲーション](#分岐型ナビゲーション)を参照）
 
 ### 入力フィールドの命名規則。
 

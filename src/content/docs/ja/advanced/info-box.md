@@ -16,7 +16,7 @@ translationSynced: 2026-11-23T22:57:29+00:00
 
 `--infobox "### Additional Info\n\n#### Item 1  \n - Point one  \n - Point two  \n#### Item 2  \n - Point three  \n - Point four"`
 
-申し訳ありませんが、画像ファイルが提供されていないため、翻訳できません。画像の内容について説明していただければ、翻訳を試みることができます。](https://github.com/user-attachments/assets/d78c2abc-976b-4bb7-b6e8-ff0c487cfe01)
+![スクリーンショット](https://github.com/user-attachments/assets/d78c2abc-976b-4bb7-b6e8-ff0c487cfe01)
 
 ## 情報ボックスの幅 - `--infoboxwidth`
 

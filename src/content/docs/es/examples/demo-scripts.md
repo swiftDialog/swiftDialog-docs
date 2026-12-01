@@ -36,34 +36,34 @@ El controlador principal utiliza directamente swiftDialog. Seleccione las demost
 
 ### Habilidades disponibles
 
-**[`codex-swiftdialog-builder`](skills/codex-swiftdialog-builder/)** — Para GitHub Copilot / OpenAI Codex
+**[`codex-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/)** — Para GitHub Copilot / OpenAI Codex
 
-- [`SKILL.md`](skills/codex-swiftdialog-builder/SKILL.md) — Flujo de trabajo de Codex y selección de niveles
-- [`references/`](skills/codex-swiftdialog-builder/references/) — Guía para la creación y diseño de demostraciones
-- [`assets/templates/`](skills/codex-swiftdialog-builder/assets/templates/) — Scripts de inicio básicos]
+- [`SKILL.md`](https://github.com/swiftDialog/demo/blob/main/skills/codex-swiftdialog-builder/SKILL.md) — Flujo de trabajo de Codex y selección de niveles
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/references/) — Guía para la creación y diseño de demostraciones
+- [`assets/templates/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/assets/templates/) — Scripts de inicio básicos
 - Incluye un proceso de ejecución de Jamf/root `/var/tmp`, además de un mecanismo de transferencia de propiedad para flujos de trabajo de comandos y archivos que se ejecutan como `root`
 
-**[`claude-swiftdialog-builder`](skills/claude-swiftdialog-builder/)** — Para Claude Sonnet
+**[`claude-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/)** — Para Claude Sonnet
 
-- [`CLAUDE.md`](skills/claude-swiftdialog-builder/CLAUDE.md) — Flujo de trabajo de Claude y selección de planes
-- [`references/`](skills/claude-swiftdialog-builder/references/) — Guía para la creación y diseño de demostraciones
-- [`templates/`](skills/claude-swiftdialog-builder/templates/) — Scripts de inicio básicos]
+- [`CLAUDE.md`](https://github.com/swiftDialog/demo/blob/main/skills/claude-swiftdialog-builder/CLAUDE.md) — Flujo de trabajo de Claude y selección de planes
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/references/) — Guía para la creación y diseño de demostraciones
+- [`templates/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/templates/) — Scripts de inicio básicos
 - Incluye un proceso de ejecución de Jamf/root `/var/tmp`, además de un mecanismo de transferencia de propiedad para flujos de trabajo de comandos y archivos que se ejecutan como `root`
 
-Ambas habilidades siguen las mismas convenciones de repositorio y producen la misma salida de script; elija la que se adapte a su plataforma de inteligencia artificial. Consulte [`skills/README.md`](skills/README.md) para obtener instrucciones detalladas sobre su uso.
+Ambas habilidades siguen las mismas convenciones de repositorio y producen la misma salida de script; elija la que se adapte a su plataforma de inteligencia artificial. Consulte [`skills/README.md`](https://github.com/swiftDialog/demo/blob/main/skills/README.md) para obtener instrucciones detalladas sobre su uso.
 
 Estos son paquetes de habilidades para asistentes de inteligencia artificial, y no demostraciones funcionales que se puedan ejecutar dentro del sistema.
 
 ## Entorno de desarrollo asistido por inteligencia artificial
 
-Después de explorar el conjunto de demostraciones y comprender las capacidades de swiftDialog, utilice el directorio [`playground/`](playground/)] para crear sus propios scripts personalizados con la ayuda de la inteligencia artificial. El entorno de pruebas incluye una guía completa y detallada que le muestra cómo:
+Después de explorar el conjunto de demostraciones y comprender las capacidades de swiftDialog, utilice el directorio [`playground/`](https://github.com/swiftDialog/demo/tree/main/playground/) para crear sus propios scripts personalizados con la ayuda de la inteligencia artificial. El entorno de pruebas incluye una guía completa y detallada que le muestra cómo:
 
 - Utilice los asistentes de IA (Claude, Copilot) aprovechando las funciones integradas
 - Elija el nivel adecuado para su flujo de trabajo (diálogos básicos → formularios → actualizaciones de progreso → modo de inspección).
 - Siga escenarios detallados y realistas, con indicaciones precisas y ejemplos de las interacciones esperadas con la inteligencia artificial
 - Cree scripts listos para producción para tareas de administración de Mac (configuración inicial, cumplimiento normativo, despliegue, monitorización, confirmación de acciones destructivas).
 
-**Comience aquí:** [`playground/README.md`](playground/README.md) — Su espacio de trabajo para el desarrollo rápido de scripts de swiftDialog con la ayuda de la inteligencia artificial.
+**Comience aquí:** [`playground/README.md`](https://github.com/swiftDialog/demo/blob/main/playground/README.md) — Su espacio de trabajo para el desarrollo rápido de scripts de swiftDialog con la ayuda de la inteligencia artificial.
 
 ## Índice de demostraciones
 
@@ -78,7 +78,7 @@ Después de explorar el conjunto de demostraciones y comprender las capacidades 
 - `09_checkboxes.zsh` — `--checkbox` (modificador de nombre), `--checkboxstyle` (casilla de verificación, interruptor, tallas).
 - `10_list_items.zsh` — `--listitem` (estado, texto de estado, símbolos personalizados de Salesforce), `--liststyle`, `--enablelistselect`, archivo de comandos (lista:, elemento de lista:, añadir, eliminar, índice).
 - `11_window_options.zsh` — `--width`, `--height`, `--big`, `--small`, `--position`, `--positionoffset`, `--moveable`, `--ontop`, `--resizable`, `--windowbuttons`, `--appearance`, `--showdockicon`, `--dockiconbadge`
-- `12_command_file.zsh` — Descripción completa del archivo de configuración: título:, tipo de letra del título:, mensaje: (+añadir), alineación:, icono:, icono superpuesto:, transparencia del icono:, texto del botón 1:, botón 1:, texto informativo:, cuadro de información:, icono: centrado/izquierda
+- `12_command_file.zsh` — Recorrido completo por el archivo de comandos: `title:`, `titlefont:`, `message:` (+append), `alignment:`, `icon:`, `overlayicon:`, `iconalpha:`, `button1text:`, `button1:`, `infotext:`, `infobox:`, `icon: centre`/`icon: left`
 - `13_notifications.zsh` — `--notification`, `--subtitle`, `--identifier`, `--remove`
 - `14_mini_presentation.zsh` — `--mini` (con indicador de progreso), `--presentation` (con elemento de lista, cuadro de información, indicador de progreso).
 - `15_web_video.zsh` — `--webcontent`, `--video` (youtube = acceso directo), `--videocaption`, `--autoplay`
@@ -104,4 +104,4 @@ Cada guion de demostración es independiente.
 - Algunas demostraciones de imágenes utilizan imágenes de fondo del sistema, que pueden variar según la versión de macOS
 - La versión de demostración 19 ahora se centra en la actualización de la función de inspección v3.1.0b4, que incluye el carrusel de cadencia, el rediseño compacto de la opción predefinida 3, la publicación de sesiones y un ejemplo de archivo JSON para la gestión de preferencias.
 - Las versiones 19 y 20 de Demo requieren **swiftDialog v3.1.0b4 o una versión más reciente** para el soporte de flujos de trabajo secuenciales y ramificados.
-- Consulte las notas de la versión [swiftDialog v3.1.0b4](https://github.com/swiftDialog/swiftDialog/releases/tag/v3.1.0b4)] para conocer el conjunto exacto de funciones que se describen aquí.
+- Consulte las notas de la versión [swiftDialog v3.1.0b4](https://github.com/swiftDialog/swiftDialog/releases/tag/v3.1.0b4) para conocer el conjunto exacto de funciones que se describen aquí.

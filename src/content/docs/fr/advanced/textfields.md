@@ -4,9 +4,9 @@ description: Création de champs de saisie de texte avec différentes propriét�
 translationSynced: 2026-11-23T03:46:08+00:00
 ---
 
-L'option `--textfield` vous permet de spécifier une zone où l'utilisateur peut saisir du texte avant de fermer la boîte de dialogue
+L'option `--textfield` vous permet de spécifier une zone où l'utilisateur peut saisir du texte avant de fermer la boîte de dialogue.
 
-Elle prend un paramètre en entrée, sous forme de texte, et utilise ce paramètre comme étiquette pour le champ de texte, à la fois dans l'interface de dialogue et dans les rapports
+Elle prend un paramètre en entrée, sous forme de texte, et utilise ce paramètre comme étiquette pour le champ de texte, à la fois dans l'interface de l'application et dans les champs en sortie.
 
 Les résultats sont envoyés vers la sortie standard (stdout) lorsque le programme swiftDialog se termine, et ils sont présentés dans le format suivant :
 
@@ -91,20 +91,20 @@ Les modificateurs sont ajoutés à l'étiquette du champ de texte sous forme de 
 
 | Modifier | Description |
 |---|---|
-| `name=<text>` | Utilisez cette valeur comme clé de sortie au lieu de l'étiquette |
+| `name=<text>` | Utiliser cette valeur comme clé de sortie au lieu de l'étiquette |
 | `required` | Le champ doit être rempli avant que la fenêtre swiftDialog ne se ferme |
 | `secure` | Masquer la saisie au fur et à mesure qu'elle est effectuée (champ de mot de passe). |
 | `passwordfill` | Activer la fonction de saisie automatique des mots de passe macOS pour un champ `secure` |
 | `prompt="<text>"` | Texte d'exemple affiché à l'intérieur du champ (ce texte ne sera pas inclus dans la sortie). |
-| `value="<text>"` | Remplir le champ avec une valeur par défaut (modificable). |
+| `value="<text>"` | Remplir le champ avec une valeur par défaut (modifiable). |
 | `regex=<pattern>` | Exiger que le contenu du champ corresponde à l'expression régulière |
 | `regexerror=<text>` | Message d'erreur personnalisé affiché lorsque l'expression régulière n'est pas satisfaite |
 | `editor` | Éditeur de texte multi-lignes au lieu d'un simple champ de saisie |
-| `isdate` | Remplacez le champ de texte par un sélecteur de date. La sortie est formatée sous forme de chaîne de date courte. |
-| `fileselect` | Ajoutez un bouton "Sélectionner" qui ouvre une fenêtre de sélection de fichier |
+| `isdate` | Remplacer le champ de texte par un sélecteur de date. La sortie est formatée sous forme de chaîne de date courte. |
+| `fileselect` | Ajouter un bouton "Sélectionner" qui ouvre une fenêtre de sélection de fichier |
 | `filetype=<types>` | Restreindre la sélection de fichiers aux types spécifiés (séparés par des espaces). Utiliser les extensions de fichier (par exemple, `png jpg`) ou les mots-clés de type `folder`, `image`, `movie`, `video`, `audio`. |
 | `path=<path>` | Définir le répertoire initial pour la fenêtre de sélection de fichiers |
-| `confirm` | Ajoutez un champ de confirmation dont le contenu doit correspondre au champ principal |
+| `confirm` | Ajouter un champ de confirmation dont le contenu doit correspondre au champ principal |
 
 ### Nom
 
@@ -384,4 +384,4 @@ dialog --textfield '{"title":"First Name","required":true}' \
 
 ## Comportement du clavier
 
-Appuyer sur la touche **Return** dans n'importe quel champ de texte à une seule ligne déclenche l'action du bouton 1, ce qui équivaut à cliquer sur le bouton par défaut. Cela ne s'applique pas aux `editor` champs.
+Appuyer sur la touche **Return** dans n'importe quel champ de texte à une seule ligne déclenche l'action du bouton 1, ce qui équivaut à cliquer sur le bouton par défaut. Cela ne s'applique pas aux champs de type `editor`.

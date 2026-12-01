@@ -10,4 +10,4 @@ Por ejemplo, `--quitkey x` deshabilitará la función de cerrar la ventana de di
 
 Además, si se cierra un diálogo mediante una acción de comando+<char>, el código de salida será `10`, lo que permite realizar cualquier acción si se detecta este evento.
 
-Las combinaciones de teclas `command+w`, `command+m` y "comando + n" también están desactivadas de forma predeterminada y no se pueden reasignar.
+Las combinaciones de teclas `command+w`, `command+m` y `command+n` también están desactivadas de forma predeterminada y no se pueden reasignar.

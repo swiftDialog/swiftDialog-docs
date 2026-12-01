@@ -44,7 +44,9 @@ Para ejecutar el modo de presentación, utilice `--debug`. Después de cerrar el
 
 e.g.
 
-    DEBUG: El tamaño ideal de la imagen de la barra lateral para esta configuración de ventana sería: ancho: 492.0, altura: 636.0
+```text
+DEBUG: Ideal presentation sidebar image size for these window dimensions would be width:492.0, height:636.0
+```
 
 ### Contenido web
 

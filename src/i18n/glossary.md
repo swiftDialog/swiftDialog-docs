@@ -92,7 +92,7 @@ swiftDialog · Dialog (the app, `Dialog.app`) · Inspect Mode · the preset name
 ### info box
 - **Means:** the panel of extra text shown below the icon (`--infobox`).
 - de: Infobox
-- fr: encadré d'info
+- fr: boîte d'informations
 - ja: 情報ボックス
 - es: cuadro de información
 - zh-hans: 信息框

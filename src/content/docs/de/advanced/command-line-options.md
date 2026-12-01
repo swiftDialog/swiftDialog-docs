@@ -4,7 +4,7 @@ description: Vollständige Referenz für alle Befehlszeilenoptionen und -argumen
 translationSynced: 2026-11-23T08:35:52+00:00
 ---
 
-Dialog kann über Befehlszeilenoptionen konfiguriert werden. Alle Optionen können auch über eine JSON-Konfigurationsdatei angegeben werden. ](/de/advanced/json-configuration)
+Dialog kann über Befehlszeilenoptionen konfiguriert werden. Alle Optionen können auch über eine [JSON-Konfigurationsdatei](/de/advanced/json-configuration) angegeben werden.
 
 ```sh
 dialog --title "Hello" --message "World"
@@ -19,7 +19,7 @@ Verwenden Sie `--help <option>`, um detaillierte Informationen zu einem bestimmt
 | Argument | Kurz | Beschreibung |
 |---|---|---|
 | `--title <text>` | `-t` | Legen Sie den Titel des Dialogfensters fest. Verwenden Sie `none`, um es auszublenden. |
-| `--subtitle <text>` | | Eine sekundäre Textzeile wird unterhalb der Überschrift angezeigt. Sie wird auch als Untertiteltext für [Benachrichtigungen](/de/advanced/notifications)] verwendet. |
+| `--subtitle <text>` | | Eine sekundäre Textzeile wird unterhalb der Überschrift angezeigt. Sie wird auch als Untertiteltext für [Benachrichtigungen](/de/advanced/notifications) verwendet. |
 | `--message <text>` | `-m` | Legen Sie die Dialognachricht fest. Unterstützt [Markdown](/de/basic-use/markdown). |
 | `--messagealignment [left\|centre\|right]` | | Horizontale Ausrichtung der Nachricht |
 | `--messageposition [top\|centre\|bottom]` | | Vertikale Positionierung des Inhaltsbereichs für die Nachricht |
@@ -42,7 +42,7 @@ Weitere Informationen finden Sie unter [Titel](/de/basic-use/title) und [Nachric
 | `--hideicon` | `-h` | Verbergen Sie das Icon, um den Nachrichtenbereich zu vergrößern |
 | `--centreicon` / `--centericon` | | Verschieben Sie das Icon so, dass es sich in der Mitte zwischen Titel und Text befindet |
 
-Weitere Informationen finden Sie unter dem [Icon](/de/basic-use/icon)].
+Weitere Informationen finden Sie unter dem [Icon](/de/basic-use/icon).
 
 ---
 
@@ -87,7 +87,7 @@ Weitere Informationen finden Sie unter [Bannerbilder](/de/advanced/banner-images
 | `--buttontextsize <num>` | | Schriftgröße der Beschriftung auf Schaltflächen |
 | `--quitoninfo` | | Dialog zur Beendigung, der angezeigt wird, wenn die Info-Schaltfläche ausgewählt wird |
 
-Weitere Informationen finden Sie unter [Schaltflächen](/de/basic-use/buttons)].
+Weitere Informationen finden Sie unter [Schaltflächen](/de/basic-use/buttons).
 
 ---
 
@@ -99,7 +99,7 @@ Weitere Informationen finden Sie unter [Schaltflächen](/de/basic-use/buttons)].
 | `--previousbuttontext <text>` | | Beschriftung für die "Zurück"-Schaltfläche im Arbeitsablauf (Standard: `Previous`). |
 | `--onadvance <command>` | | Shell-Befehl, der ausgeführt wird, wenn zwischen den Seiten eines Arbeitsablaufs gewechselt wird <br> (Eingabe erfolgt über die Standardeingabe; ein Exit-Code ungleich Null verhindert den Wechsel). |
 
-Weitere Informationen finden Sie im Abschnitt [Workflow](/de/advanced/workflows)].
+Weitere Informationen finden Sie im Abschnitt [Workflow](/de/advanced/workflows).
 
 ---
 
@@ -139,7 +139,7 @@ Weitere Informationen finden Sie unter [Bilder](/de/basic-use/images), [Video](/
 | `--infobox <text>` | | Zeigen Sie Text (mit Unterstützung von Markdown) unterhalb des Icons an |
 | `--infoboxwidth <num>` | | Legen Sie die Breite des Informationsfensters unabhängig von der Größe des Icons fest |
 
-Weitere Informationen finden Sie im [Infobox](/de/advanced/info-box)].
+Weitere Informationen finden Sie im [Infobox](/de/advanced/info-box).
 
 ---
 
@@ -157,7 +157,7 @@ Weitere Informationen finden Sie im [Infobox](/de/advanced/info-box)].
 | `--selectstyle` | | Formatierung für die Auswahlliste |
 | `--selectitem <json>` | | Definieren Sie ein ausgewähltes Listenelement mithilfe der JSON-Objektnotation |
 
-Weitere Informationen finden Sie in den Abschnitten "Textfelder", "Kontrollkästchen" und "Auswahllisten". ](/de/advanced/textfields) ](/de/advanced/checkboxes) ](/de/advanced/select-lists)
+Weitere Informationen finden Sie unter [Textfelder](/de/advanced/textfields), [Kontrollkästchen](/de/advanced/checkboxes) und [Auswahllisten](/de/advanced/select-lists).
 
 ### JSON-Konfiguration pro Argument
 
@@ -187,7 +187,7 @@ Bitte beachten Sie die einzelnen Dokumentationsseiten für detaillierte JSON-Sch
 | `--liststyle [expanded\|compact]` | | Vertikaler Abstand zwischen den Zeilen einer Liste |
 | `--enablelistselect` | | Ermöglichen Sie die Auswahl von Elementen aus einer Liste; die ausgewählten Elemente werden beim Verlassen zurückgegeben |
 
-Weitere Informationen finden Sie in den [Listen der Artikel](/de/advanced/item-lists)].
+Weitere Informationen finden Sie in den [Listen der Artikel](/de/advanced/item-lists).
 
 ---
 
@@ -251,7 +251,7 @@ Weitere Informationen finden Sie unter [Vollbild](/de/advanced/full-screen) und 
 | `--remove` | | Entfernen Sie die Benachrichtigung mit der entsprechenden `--identifier` |
 | `--enablenotificationsounds` | | Benachrichtigungstöne aktivieren |
 
-Weitere Informationen finden Sie in [Benachrichtigungen](/de/advanced/notifications)].
+Weitere Informationen finden Sie in [Benachrichtigungen](/de/advanced/notifications).
 
 ---
 
@@ -294,7 +294,7 @@ Weitere Informationen finden Sie in der [Befehlsdatei](/de/advanced/command-file
 | `--jsonstring <text>` | | Laden der Dialogkonfiguration aus einer JSON-Zeichenkette |
 | `--json` | `-j` | Die Ergebnisse werden im JSON-Format ausgegeben |
 
-Weitere Informationen finden Sie in der [JSON-Konfiguration](/de/advanced/json-configuration)].
+Weitere Informationen finden Sie in der [JSON-Konfiguration](/de/advanced/json-configuration).
 
 ---
 
@@ -317,7 +317,7 @@ Weitere Informationen finden Sie in der [JSON-Konfiguration](/de/advanced/json-c
 | `--key <string>` | `-k` | Ein Authentifizierungsschlüssel ist erforderlich, um den Dialog zu starten |
 | `--checksum <string>` | | Erstellen Sie einen SHA256-Hash (zur Verwendung mit `--key`). |
 
-Weitere Informationen finden Sie unter [Autorisierung](/de/operation/authorization)].
+Weitere Informationen finden Sie unter [Autorisierung](/de/operation/authorization).
 
 ---
 
@@ -327,7 +327,7 @@ Weitere Informationen finden Sie unter [Autorisierung](/de/operation/authorizati
 |---|---|---|
 | `--loginwindow` | | Zeigt den Dialog beim Anmeldevorgang an (erfordert einen entsprechenden LaunchAgent). |
 
-Weitere Informationen finden Sie im Abschnitt [Anmeldefenster](/de/operation/login-window)].
+Weitere Informationen finden Sie im Abschnitt [Anmeldefenster](/de/operation/login-window).
 
 ---
 
@@ -340,7 +340,7 @@ Weitere Informationen finden Sie im Abschnitt [Anmeldefenster](/de/operation/log
 | `--inspect-schema <file>` | | Geben Sie das Schema für den Inspektionsmodus an |
 | `--schema-validate <file>` | | Eine Konfiguration anhand eines Schemas validieren |
 
-Weitere Informationen finden Sie unter [Inspektionsmodus](/de/advanced/inspect-mode)].
+Weitere Informationen finden Sie unter [Inspektionsmodus](/de/advanced/inspect-mode).
 
 ---
 
@@ -358,4 +358,4 @@ Weitere Informationen finden Sie unter [Inspektionsmodus](/de/advanced/inspect-m
 | `--builder` | | Starten Sie die Benutzeroberfläche des Baukastens |
 | `--jh` | `-jh` | Aktivieren Sie den Kompatibilitätsmodus für jamfHelper |
 
-Weitere Informationen finden Sie unter [Builder](/de/reference/builder)].
+Weitere Informationen finden Sie unter [Builder](/de/reference/builder).

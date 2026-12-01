@@ -24,7 +24,7 @@ translationSynced: 2026-11-23T23:09:34+00:00
 
 ## 進捗状況バー
 
-Dialogは、インタラクティブな進捗状況を表示するバーを備えており、[コマンドファイル](/ja/advanced/command-file)]を通じて動的に更新することができます。
+Dialogは、インタラクティブな進捗状況を表示するバーを備えており、[コマンドファイル](/ja/advanced/command-file)を通じて動的に更新することができます。
 
 `--progress [<int>]`
 

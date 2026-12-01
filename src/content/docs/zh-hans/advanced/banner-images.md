@@ -49,7 +49,7 @@ Dialog 窗口支持 PNG 和 JPG 格式的图片，并将指定的图片显示在
 
 `--bannertitle`
 
-使用此命令，您可以选择在横幅中显示标题文本，使用 `--bannertitle` 选项。这样会默认将文本颜色设置为白色，但可以通过 [标题字体自定义](/zh-hans/basic-use/title/) 选项进行修改。
+使用此命令，您可以选择在横幅中显示标题文本，使用 `--bannertitle` 选项。这样会默认将文本颜色设置为白色，但可以通过 [标题字体自定义](/zh-hans/basic-use/title#自定义标题字体属性) 选项进行修改。
 
 您可以将其作为 `--title` 的选项使用，也可以传入一个字符串作为标题显示。如果 `--title` 和 `--bannertitle` 都有字符串参数，`--bannertitle` 将优先。
 

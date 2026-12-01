@@ -4,7 +4,7 @@ description: Contrôle du positionnement, de la taille et de l'apparence visuell
 translationSynced: 2026-11-23T03:52:26+00:00
 ---
 
-Le comportement par défaut de la boîte de dialogue est de s'afficher au centre de l'écran et elle ne peut pas être déplacée. D'autres boîtes de dialogue peuvent être placées au-dessus. Vous pouvez modifier ce comportement en utilisant les options de ligne de commande suivantes.
+Le comportement par défaut de la boîte de dialogue est de s'afficher au centre de l'écran et de ne pas pouvoir être déplacée. D'autres boîtes de dialogue peuvent être placées au-dessus. Vous pouvez modifier ce comportement en utilisant les options de ligne de commande suivantes.
 
 Chacune de ces options peut être utilisée indépendamment de l'autre.
 
@@ -34,7 +34,7 @@ Positionne la fenêtre de dialogue aux coordonnées x,y spécifiées, par exempl
 
 **Remarques :**
  - La position 0,0 correspond au coin supérieur gauche de la zone visible de l'écran
- - La zone visible de l'écran ne comprend pas la surface occupée par la barre d'accès ou la barre de menu. Par exemple, si la barre d'accès est positionnée sur le côté gauche de l'écran, le point d'origine sera décalé vers l'intérieur.
+ - La zone visible de l'écran ne comprend pas la surface occupée par le Dock ou la barre de menu. Par exemple, si le Dock est positionné sur le côté gauche de l'écran, le point d'origine sera décalé vers l'intérieur.
 
 
 ## Taille de la fenêtre
@@ -79,7 +79,10 @@ Les styles autres que `--mini` ne possèdent pas d'attributs spécifiques, et l'
 
 `centered`, `alert` et `caution` utiliseront la valeur provenant de `--title` et l'ajouteront sous forme de titre dans la zone de message, puis désactiveront l'affichage du titre. Cela place le titre sous l'icône affichée au centre.
 
-    "mini" est fonctionnellement équivalent à "--mini". "centered" définit toutes les options pour un contenu centré. "alert" crée une fenêtre de dialogue préconfigurée de 300x300 pixels avec un contenu centré. "caution" et "warning" sont identiques à "alert", mais affichent une icône
+- `mini` est fonctionnellement équivalent à `--mini`
+- `centered` définit toutes les options pour un contenu centré
+- `alert` crée une fenêtre de dialogue préconfigurée de 300x300 avec un contenu centré
+- `caution` et `warning` sont identiques à `alert`, avec l'icône configurée
 
 Exemple de `dialog --style alert` :
 

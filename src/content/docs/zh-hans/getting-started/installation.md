@@ -10,7 +10,7 @@ translationSynced: 2026-11-25T04:56:15+00:00
 
 安装 swiftDialog 最简单的方法是使用来自[releases](https://github.com/swiftDialog/swiftDialog/releases)页面的 **.pkg** 安装程序。
 
-安装程序会将 swiftDialog 放置在 `/usr/local/bin/dialog` 目录，该目录应该是 macOS 系统的默认目录 $PATH。
+安装程序会将 swiftDialog 放置在 `/usr/local/bin/dialog` 目录，该目录应位于 macOS 默认的 `$PATH` 中。
 
 ### 手动安装
 
@@ -18,7 +18,7 @@ translationSynced: 2026-11-25T04:56:15+00:00
 
 1. 您可以从[releases页面](https://github.com/swiftDialog/swiftDialog/releases)下载最新版本。
 2. 提取二进制文件
-3. 将其复制到 `/usr/local/bin/dialog` 或您 $PATH 中的其他位置。
+3. 将其复制到 `/usr/local/bin/dialog` 或您 `$PATH` 中的其他位置。
 4. 确保该二进制文件具有执行权限：`chmod +x /usr/local/bin/dialog`
 
 ### Homebrew 安装

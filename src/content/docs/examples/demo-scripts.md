@@ -35,34 +35,34 @@ The main controller uses swiftDialog itself — pick demos with checkboxes, then
 
 ### Available Skills
 
-**[`codex-swiftdialog-builder`](skills/codex-swiftdialog-builder/)** — For GitHub Copilot / OpenAI Codex
+**[`codex-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/)** — For GitHub Copilot / OpenAI Codex
 
-- [`SKILL.md`](skills/codex-swiftdialog-builder/SKILL.md) — Codex workflow and tier selection
-- [`references/`](skills/codex-swiftdialog-builder/references/) — Demo mapping and authoring guidance
-- [`assets/templates/`](skills/codex-swiftdialog-builder/assets/templates/) — Starter shell scripts
+- [`SKILL.md`](https://github.com/swiftDialog/demo/blob/main/skills/codex-swiftdialog-builder/SKILL.md) — Codex workflow and tier selection
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/references/) — Demo mapping and authoring guidance
+- [`assets/templates/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/assets/templates/) — Starter shell scripts
 - Includes a Jamf/root-run `/var/tmp` plus ownership-handoff pattern for command-file workflows launched as `root`
 
-**[`claude-swiftdialog-builder`](skills/claude-swiftdialog-builder/)** — For Claude Sonnet
+**[`claude-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/)** — For Claude Sonnet
 
-- [`CLAUDE.md`](skills/claude-swiftdialog-builder/CLAUDE.md) — Claude workflow and tier selection
-- [`references/`](skills/claude-swiftdialog-builder/references/) — Demo mapping and authoring guidance
-- [`templates/`](skills/claude-swiftdialog-builder/templates/) — Starter shell scripts
+- [`CLAUDE.md`](https://github.com/swiftDialog/demo/blob/main/skills/claude-swiftdialog-builder/CLAUDE.md) — Claude workflow and tier selection
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/references/) — Demo mapping and authoring guidance
+- [`templates/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/templates/) — Starter shell scripts
 - Includes a Jamf/root-run `/var/tmp` plus ownership-handoff pattern for command-file workflows launched as `root`
 
-Both skills follow the same repo conventions and produce identical script output — choose the one that matches your AI platform. See [`skills/README.md`](skills/README.md) for detailed usage instructions.
+Both skills follow the same repo conventions and produce identical script output — choose the one that matches your AI platform. See [`skills/README.md`](https://github.com/swiftDialog/demo/blob/main/skills/README.md) for detailed usage instructions.
 
 These are skill packs for AI assistants, not runnable demos in the suite.
 
 ## AI-Assisted Development Playground
 
-After exploring the demo suite and understanding swiftDialog's capabilities, use the [`playground/`](playground/) directory to create your own custom scripts with AI assistance. The playground includes a comprehensive step-by-step guide that shows you how to:
+After exploring the demo suite and understanding swiftDialog's capabilities, use the [`playground/`](https://github.com/swiftDialog/demo/tree/main/playground/) directory to create your own custom scripts with AI assistance. The playground includes a comprehensive step-by-step guide that shows you how to:
 
 - Work with AI assistants (Claude, Copilot) using the bundled skills
 - Choose the right tier for your workflow (basic dialogs → forms → progress updates → inspect mode)
 - Follow detailed real-world scenarios with exact prompts and expected AI interactions
 - Build production-ready scripts for Mac Admin tasks (onboarding, compliance, deployment, monitoring, destructive-action confirmation)
 
-**Start here:** [`playground/README.md`](playground/README.md) — Your workspace for AI-assisted swiftDialog script development.
+**Start here:** [`playground/README.md`](https://github.com/swiftDialog/demo/blob/main/playground/README.md) — Your workspace for AI-assisted swiftDialog script development.
 
 ## Demo Index
 
@@ -77,7 +77,7 @@ After exploring the demo suite and understanding swiftDialog's capabilities, use
 - `09_checkboxes.zsh` — `--checkbox` (name modifier), `--checkboxstyle` (checkbox, switch, sizes)
 - `10_list_items.zsh` — `--listitem` (status, statustext, custom SF symbols), `--liststyle`, `--enablelistselect`, command file (list:, listitem:, add, delete, index)
 - `11_window_options.zsh` — `--width`, `--height`, `--big`, `--small`, `--position`, `--positionoffset`, `--moveable`, `--ontop`, `--resizable`, `--windowbuttons`, `--appearance`, `--showdockicon`, `--dockiconbadge`
-- `12_command_file.zsh` — Full command file tour: title:, titlefont:, message: (+append), alignment:, icon:, overlayicon:, iconalpha:, button1text:, button1:, infotext:, infobox:, icon: centre/left
+- `12_command_file.zsh` — Full command file tour: `title:`, `titlefont:`, `message:` (+append), `alignment:`, `icon:`, `overlayicon:`, `iconalpha:`, `button1text:`, `button1:`, `infotext:`, `infobox:`, `icon: centre`/`icon: left`
 - `13_notifications.zsh` — `--notification`, `--subtitle`, `--identifier`, `--remove`
 - `14_mini_presentation.zsh` — `--mini` (with progress), `--presentation` (with listitem, infobox, progress)
 - `15_web_video.zsh` — `--webcontent`, `--video` (youtube= shortcut), `--videocaption`, `--autoplay`

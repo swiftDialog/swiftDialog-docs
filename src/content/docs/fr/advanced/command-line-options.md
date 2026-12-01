@@ -18,12 +18,12 @@ Utilisez `--help <option>` pour obtenir des informations détaillées sur un arg
 
 | Argument | Court | Description |
 |---|---|---|
-| `--title <text>` | `-t` | Définissez le titre de la boîte de dialogue. Utilisez `none` pour la masquer. |
-| `--subtitle <text>` | | Une ligne de texte secondaire est affichée sous le titre. Elle est également utilisée comme texte de sous-titre pour les [notifications](/fr/advanced/notifications). |
-| `--message <text>` | `-m` | Définissez le message de dialogue. Prend en charge [Markdown](/fr/basic-use/markdown). |
+| `--title <text>` | `-t` | Définir le titre de la boîte de dialogue. Utilisez `none` pour la masquer. |
+| `--subtitle <text>` | | Afficher une ligne de texte secondaire sous le titre. Elle est également utilisée comme texte de sous-titre pour les [notifications](/fr/advanced/notifications). |
+| `--message <text>` | `-m` | Définir le message de dialogue. Prend en charge [Markdown](/fr/basic-use/markdown). |
 | `--messagealignment [left\|centre\|right]` | | Alignement horizontal du message |
 | `--messageposition [top\|centre\|bottom]` | | Position verticale du bloc de contenu du message |
-| `--titlefont <params\|json>` | | Modifiez la police du titre. Accepte des paires séparées par des virgules ou un objet JSON : `key=value`, `colour`, `size`, `weight`, `name`, `alignment`, `offset`, `shadow` |
+| `--titlefont <params\|json>` | | Modifier la police du titre. Accepte des paires séparées par des virgules ou un objet JSON : `key=value`, `colour`, `size`, `weight`, `name`, `alignment`, `offset`, `shadow` |
 | `--messagefont <params\|json>` | | Modifier la police de caractères du message. Accepte des paires de valeurs séparées par des virgules `key=value` ou un objet JSON |
 
 Consultez [Titre](/fr/basic-use/title) et [Message](/fr/basic-use/message) pour plus de détails.
@@ -34,7 +34,7 @@ Consultez [Titre](/fr/basic-use/title) et [Message](/fr/basic-use/message) pour 
 
 | Argument | Court | Description |
 |---|---|---|
-| `--icon <file\|url\|json>` | `-i` | Définissez l'icône de dialogue. Accepte un chemin de fichier, une URL, un symbole SF (`SF=name`), des éléments intégrés ou un objet JSON |
+| `--icon <file\|url\|json>` | `-i` | Définir l'icône de dialogue. Accepte un chemin de fichier, une URL, un symbole SF (`SF=name`), des éléments intégrés ou un objet JSON |
 | `--iconsize <num>` | | Taille de l'icône en points (par défaut : 150). |
 | `--iconalpha <num>` | | Opacité des icônes, de 0,0 (transparent) à 1,0 (opaque). |
 | `--iconalttext <text>` | | Étiquette d'accessibilité pour l'icône |
@@ -50,7 +50,7 @@ Consultez [l'icône](/fr/basic-use/icon) pour plus de détails.
 
 | Argument | Court | Description |
 |---|---|---|
-| `--bannerimage <file\|url>` | `-n` | Affichez une image de bannière en haut de la fenêtre de dialogue |
+| `--bannerimage <file\|url>` | `-n` | Afficher une image de bannière en haut de la fenêtre de dialogue |
 | `--bannertitle <text>` | | Afficher le texte du titre superposé à la bannière |
 | `--bannertext <text>` | | Équivalent à la définition de `--bannertitle` et `--title` |
 | `--bannerheight <num>` | | Définir la hauteur de la bannière |
@@ -131,13 +131,13 @@ Consultez les [Images](/fr/basic-use/images), la [Vidéo](/fr/basic-use/video) e
 
 ---
 
-## Zone d'informations
+## Boîte d'informations
 
 | Argument | Court | Description |
 |---|---|---|
-| `--infotext <text>` | | Remplacez le bouton d'information par un texte statique |
+| `--infotext <text>` | | Remplacer le bouton d'information par un texte statique |
 | `--infobox <text>` | | Afficher le texte (format Markdown pris en charge) sous l'icône |
-| `--infoboxwidth <num>` | | Définissez la largeur de la zone d'informations indépendamment de la taille de l'icône |
+| `--infoboxwidth <num>` | | Définir la largeur de la boîte d'informations indépendamment de la taille de l'icône |
 
 Consultez [la boîte d'informations](/fr/advanced/info-box) pour plus de détails.
 
@@ -151,7 +151,7 @@ Consultez [la boîte d'informations](/fr/advanced/info-box) pour plus de détail
 | `--textfieldlivevalidation` | | Afficher une validation en temps réel des expressions régulières directement dans les champs de texte |
 | `--checkbox <text\|json>` | | Ajouter une case à cocher avec le libellé spécifié. Cela peut également être spécifié sous forme d'objet JSON |
 | `--checkboxstyle [checkbox\|switch][,size]` | | Modifier l'apparence de la case à cocher |
-| `--selecttitle <text>[,options]` | | Ajoutez une liste déroulante avec le nom spécifié |
+| `--selecttitle <text>[,options]` | | Ajouter une liste déroulante avec le nom spécifié |
 | `--selectvalues <csv>` | | Valeurs séparées par des virgules pour la liste de sélection |
 | `--selectdefault <text>` | | Valeur par défaut sélectionnée pour la liste déroulante |
 | `--selectstyle` | | Style pour la liste déroulante |
@@ -201,7 +201,7 @@ Voir les [listes d'éléments](/fr/advanced/item-lists) pour plus de détails.
 | `--progress [<int>]` | | Afficher une barre de progression avec le nombre d'étapes spécifié |
 | `--progresstext <text>` | | Texte initial affiché sous la barre de progression |
 
-Consultez [Minuteur et progression](/fr/advanced/timer-progress)] pour plus de détails.
+Consultez [Minuteur et progression](/fr/advanced/timer-progress) pour plus de détails.
 
 ---
 
@@ -217,12 +217,12 @@ Consultez [Minuteur et progression](/fr/advanced/timer-progress)] pour plus de d
 | `--positionoffset <int>` | | Décalage des bords lors de l'utilisation de `--position` (valeur par défaut : 16). |
 | `--moveable` | `-o` | Permettre de déplacer la fenêtre en la faisant glisser |
 | `--resizable` | | Permettre de redimensionner la fenêtre (implique `--moveable`). |
-| `--ontop` | `-p` | Assurez-vous que cette fenêtre reste toujours au-dessus des autres fenêtres |
+| `--ontop` | `-p` | Maintenir la fenêtre au-dessus des autres fenêtres |
 | `--windowbuttons [close,min,max]` | | Activer les boutons de fermeture, de minimisation et de maximisation de la fenêtre |
 | `--showonallscreens` | | Afficher la fenêtre sur tous les écrans connectés |
 | `--appearance [dark\|light]` | | Modifier l'apparence de la fenêtre |
 
-Consultez les sections "Taille de la fenêtre" et "Mise en page" pour plus de détails. ](/fr/advanced/window-size) ](/fr/advanced/layout)
+Consultez [Taille de la fenêtre](/fr/advanced/window-size) et [Mise en page](/fr/advanced/layout) pour plus de détails.
 
 ---
 
@@ -238,7 +238,7 @@ Consultez les sections "Taille de la fenêtre" et "Mise en page" pour plus de d�
 | `--blurscreen` | | Estomper tout le contenu de l'écran qui se trouve derrière la fenêtre de dialogue |
 | `--hideotherapps` | | Masquer toutes les autres applications au démarrage |
 
-Consultez [Écran plein](/fr/advanced/full-screen) et [Présentation](/fr/advanced/presentation)] pour plus de détails.
+Consultez [Plein écran](/fr/advanced/full-screen) et [Présentation](/fr/advanced/presentation) pour plus de détails.
 
 ---
 
@@ -251,7 +251,7 @@ Consultez [Écran plein](/fr/advanced/full-screen) et [Présentation](/fr/advanc
 | `--remove` | | Supprimer la notification correspondant à l'élément `--identifier` |
 | `--enablenotificationsounds` | | Activer les sons de notification |
 
-Consultez [les notifications](/fr/advanced/notifications)] pour plus de détails.
+Consultez [les notifications](/fr/advanced/notifications) pour plus de détails.
 
 ---
 
@@ -282,7 +282,7 @@ Consultez [les notifications](/fr/advanced/notifications)] pour plus de détails
 | `--displaylog <file>` | | Afficher le contenu d'un fichier tel qu'il est écrit |
 | `--loghistory [<int>]` | | Remplir automatiquement `--displaylog` avec les N dernières lignes (par défaut : 100). |
 
-Voir le [fichier de commandes](/fr/advanced/command-file)] pour plus de détails.
+Voir le [fichier de commandes](/fr/advanced/command-file) pour plus de détails.
 
 ---
 
@@ -294,7 +294,7 @@ Voir le [fichier de commandes](/fr/advanced/command-file)] pour plus de détails
 | `--jsonstring <text>` | | Charger la configuration de la boîte de dialogue à partir d'une chaîne de caractères au format JSON |
 | `--json` | `-j` | Les résultats sont présentés au format JSON |
 
-Consultez [la configuration JSON](/fr/advanced/json-configuration)] pour plus de détails.
+Consultez [la configuration JSON](/fr/advanced/json-configuration) pour plus de détails.
 
 ---
 
@@ -304,7 +304,7 @@ Consultez [la configuration JSON](/fr/advanced/json-configuration)] pour plus de
 |---|---|---|
 | `--quitkey <char>` | | Touches de raccourci personnalisées (utilisée comme `⌘ + <key>`, par défaut : `q`). |
 | `--hidedefaultkeyboardaction` | | Exiger `⌘ + ⇧` pour déclencher les actions clavier Return/Esc |
-| `--alwaysreturninput` | | Retournez toujours les données saisies par l'utilisateur lors de la sortie, quel que soit le code de sortie |
+| `--alwaysreturninput` | | Toujours retourner les données saisies par l'utilisateur lors de la sortie, quel que soit le code de sortie |
 | `--ignorednd` | `-d` | Afficher la boîte de dialogue même lorsque le mode "Ne pas déranger" est activé |
 | `--vieworder <csv>` | | Modifier l'ordre d'affichage des types d'éléments de saisie |
 
@@ -317,7 +317,7 @@ Consultez [la configuration JSON](/fr/advanced/json-configuration)] pour plus de
 | `--key <string>` | `-k` | Clé d'authentification requise pour lancer la boîte de dialogue |
 | `--checksum <string>` | | Générer une empreinte SHA256 (à utiliser avec `--key`). |
 
-Consultez [l'autorisation](/fr/operation/authorization)] pour plus de détails.
+Consultez [l'autorisation](/fr/operation/authorization) pour plus de détails.
 
 ---
 
@@ -325,9 +325,9 @@ Consultez [l'autorisation](/fr/operation/authorization)] pour plus de détails.
 
 | Argument | Court | Description |
 |---|---|---|
-| `--loginwindow` | | Afficher la fenêtre de dialogue lors de la connexion (nécessite un agent de lancement approprié). |
+| `--loginwindow` | | Afficher la boîte de dialogue sur la fenêtre de connexion (nécessite un LaunchAgent approprié). |
 
-Consultez [la fenêtre de connexion](/fr/operation/login-window)] pour plus de détails.
+Consultez [la fenêtre de connexion](/fr/operation/login-window) pour plus de détails.
 
 ---
 
@@ -336,11 +336,11 @@ Consultez [la fenêtre de connexion](/fr/operation/login-window)] pour plus de d
 | Argument | Court | Description |
 |---|---|---|
 | `--inspect-mode` | | Démarrer en mode inspection |
-| `--inspect-config <file>` | | Spécifiez la configuration pour le mode d'inspection |
+| `--inspect-config <file>` | | Spécifier la configuration pour le mode d'inspection |
 | `--inspect-schema <file>` | | Spécifier le schéma pour le mode d'inspection |
 | `--schema-validate <file>` | | Valider une configuration par rapport à un schéma |
 
-Consultez [le mode d'inspection](/fr/advanced/inspect-mode)] pour plus de détails.
+Consultez [le mode d'inspection](/fr/advanced/inspect-mode) pour plus de détails.
 
 ---
 
@@ -348,14 +348,14 @@ Consultez [le mode d'inspection](/fr/advanced/inspect-mode)] pour plus de détai
 
 | Argument | Court | Description |
 |---|---|---|
-| `--version` | `-v` | Imprimez la chaîne de version |
+| `--version` | `-v` | Imprimer la chaîne de version |
 | `--help [<argument>]` | | Afficher l'aide, ou afficher une aide détaillée pour un argument spécifique |
 | `--licence` | `-l` | Imprimer la licence |
-| `--debug [<colour>]` | | Activez le mode débogage avec, optionnellement, des indications visuelles pour délimiter les contenus |
+| `--debug [<colour>]` | | Activer le mode débogage avec, optionnellement, des indications visuelles pour délimiter les contenus |
 | `--verbose` | `-vvv` | Activer la sortie détaillée des journaux |
 | `--listfonts` | | Afficher les noms des polices disponibles |
 | `--demo` | | Démarrer en mode de démonstration |
 | `--builder` | | Lancer l'interface du kit de développement |
 | `--jh` | `-jh` | Activer le mode de compatibilité pour jamfHelper |
 
-Consultez [Builder](/fr/reference/builder)] pour plus de détails.
+Consultez [Builder](/fr/reference/builder) pour plus de détails.

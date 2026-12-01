@@ -212,6 +212,13 @@ Pages are being translated in this session; review notes are added per page belo
 - Build: passes cleanly (463 pages).
 - Remaining work for native-speaker reviewers: check tone and register consistency across all pages; verify technical accuracy of translated command examples; check that all internal links resolve correctly.
 
+From a structural cleanup, 2026-12-01 (found while applying French review feedback; same causes in every language):
+
+- Stray `]` after links and links missing their `[` were fixed by script and by hand, using the English page as reference. Link text on edited lines was kept as the translation had it, except where it had been merged into surrounding text; a reviewer may want to read the showcase page again.
+- Code that had been translated because the English used indented code blocks is restored: `operation/authorization` (`dialog --key "password"`, `unset`, `echo -n`), `operation/builtin-variables` (example command; the variable list is now a table), `advanced/presentation` (debug output), `advanced/window-size` (style list now a bullet list).
+- `examples/demo-scripts` links now point to github.com/swiftDialog/demo.
+- Needs a native-speaker pass: several pages were partly untranslated or loosely translated (e.g. `advanced/notifications` rendered "Calling `--notification`" as "拨打电话", now fixed; people's names are transliterated on `examples/showcase`, where the English names should stay; `operation/builtin-variables` descriptions were in English and were translated during the cleanup).
+
 ## Reviewer feedback
 
 None yet.

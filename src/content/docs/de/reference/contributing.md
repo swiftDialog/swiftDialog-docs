@@ -25,8 +25,8 @@ Bei der Einreichung von Pull Requests bitten wir Sie, sich möglichst an die bes
 
 Wenn Sie dieses Projekt nützlich finden – insbesondere wenn es Ihre Arbeit oder Ihr Unternehmen unterstützt –, bitten wir Sie, eine finanzielle Unterstützung in Betracht zu ziehen. Ihre Unterstützung trägt zur kontinuierlichen Weiterentwicklung und Wartung bei.
 
-- [GitHub Sponsors ](https://github.com/sponsors/bartreardon)
-- [Kaufen Sie mir einen Kaffee. ](https://www.buymeacoffee.com/bartreardon)
+- [GitHub Sponsors](https://github.com/sponsors/bartreardon)
+- [Kaufen Sie mir einen Kaffee.](https://www.buymeacoffee.com/bartreardon)
 
 Organisationen, die dieses Projekt kommerziell nutzen, sind herzlich eingeladen, es zu sponsern, wenn sie darin einen Mehrwert sehen. Es besteht keine Verpflichtung, und dies hat keinen Einfluss darauf, wie ich mit anderen zusammenarbeite – es trägt aber dazu bei, das Projekt voranzutreiben.
 

@@ -10,7 +10,7 @@ Dialogには、標準でアップデート機能が組み込まれていませ�
 
 ## PKGインストーラーファイルまたはZIPファイル。
 
-最も簡単な方法は、[リリースページ](https://github.com/bartreardon/Dialog-public/releases)]からPKGまたはZIPファイルをダウンロードし、直接インストールするか、お好みの管理ツールにインポートすることです。
+最も簡単な方法は、[リリースページ](https://github.com/bartreardon/Dialog-public/releases)からPKGまたはZIPファイルをダウンロードし、直接インストールするか、お好みの管理ツールにインポートすることです。
 
 ## インストールマータ (Installomator)
 

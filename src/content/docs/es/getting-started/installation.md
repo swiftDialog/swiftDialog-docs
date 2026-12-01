@@ -8,7 +8,7 @@ translationSynced: 2026-11-24T22:11:01+00:00
 
 ### Instalador de paquetes (recomendado).
 
-La forma más sencilla de instalar swiftDialog es utilizando el instalador **.pkg** disponible en la página de [lanzamientos](https://github.com/swiftDialog/swiftDialog/releases)].
+La forma más sencilla de instalar swiftDialog es utilizando el instalador **.pkg** disponible en la página de [lanzamientos](https://github.com/swiftDialog/swiftDialog/releases).
 
 El instalador colocará swiftDialog en `/usr/local/bin/dialog`, que debería estar en la ubicación predeterminada `$PATH` en macOS.
 

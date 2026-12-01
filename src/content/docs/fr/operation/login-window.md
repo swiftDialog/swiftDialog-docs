@@ -18,7 +18,7 @@ Pour fonctionner dans le contexte de la fenêtre de connexion, vous devrez confi
 
  - Un script qui lance swiftDialog avec la configuration que vous souhaitez
    - Inclure l'argument `--loginwindow`
- - Un agent de lancement
+ - Un agent de lancement (LaunchAgent)
 
 ### Configuration des agents de lancement
 
@@ -49,9 +49,9 @@ Nommez ce fichier de manière appropriée, par exemple `com.swiftDialog.example-
 
 #### Utilisation de Outset
 
-L'outil open source Macadmins [Outset](https://github.com/macadmins/outset/) offre des fonctionnalités permettant d'exécuter des éléments à l'ouverture de session.
+L'outil open source [Outset](https://github.com/macadmins/outset/) de Macadmins offre des fonctionnalités permettant d'exécuter des éléments sur la fenêtre d'ouverture de session.
 
-En plus de simplifier le processus, vous avez également accès à des paramètres qui empêchent un utilisateur de désactiver les éléments de connexion. Consultez le [wiki d'Outset](https://github.com/macadmins/outset/wiki/Deployment#login-items-management)] pour plus de détails.
+En plus de simplifier le processus, vous avez également accès à des paramètres qui empêchent un utilisateur de désactiver les éléments de connexion. Consultez le [wiki d'Outset](https://github.com/macadmins/outset/wiki/Deployment#login-items-management) pour plus de détails.
 
 Placez votre script dans le répertoire `/usr/local/outset/login-window/`, en définissant les permissions à `root:root` `0755` (`-rwxr-xr-x`). L'outil outset gérera le lancement du script lorsque la fenêtre de connexion apparaît.
 

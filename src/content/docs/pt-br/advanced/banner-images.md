@@ -49,7 +49,7 @@ Se apenas uma cor for fornecida a `gradient=`, o resultado será idêntico a `co
 
 `--bannertitle`
 
-Com este comando, você pode optar por exibir o texto do título dentro do banner, utilizando o recurso []. Ao fazer isso, a cor do texto será definida como branca por padrão, mas essa configuração pode ser alterada com os [modificadores de personalização da fonte do título](/basic-use/customizing-title#customising-title-font-properties)].
+Com este comando, você pode optar por exibir o texto do título dentro do banner. Ao fazer isso, a cor do texto será definida como branca por padrão, mas essa configuração pode ser alterada com os [modificadores de personalização da fonte do título](/pt-br/basic-use/title#personalizando-as-propriedades-da-fonte-do-título).
 
 Você pode usá-lo como uma opção para `--title`, ou pode fornecer uma string para exibir como título. Se tanto `--title` quanto `--bannertitle` receberem argumentos de string, `--bannertitle` terá prioridade.
 

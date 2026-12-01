@@ -4,13 +4,13 @@ description: Configuration pour l'utilisation du préréglage 5 en mode inspecti
 translationSynced: 2026-11-23T04:26:32+00:00
 ---
 
-Portail d'auto-service : Vue Web personnalisée avec authentification optionnelle
+Portail Self Service : Vue Web personnalisée avec authentification optionnelle
 
-Supports :
+Permet :
 - Écrans d'introduction et de conclusion optionnels, conçus avec SwiftUI, pour personnaliser les processus de configuration et renforcer l'image de marque
-- Simples URL non authentifiées (par exemple, SOFA, la documentation).
+- URL simples et non authentifiées (par exemple, SOFA, documentation).
 - Portails authentifiés avec injection de jetons
-- Personnalisation multi-marques via la configuration d'application MDM
+- Personnalisation multi-marques via un MDM avec AppConfig
 
 Flux : Écrans d'introduction (facultatifs) → Navigateur web intégré → Écrans de conclusion (facultatifs).
 

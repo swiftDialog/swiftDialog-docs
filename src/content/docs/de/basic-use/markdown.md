@@ -13,7 +13,7 @@ Die unterstützte Markdown-Formatierung entspricht dem Stil von GitHub. Tabellen
 
 ### Zeilenumbrüche
 
-In Markdown führt die [Definition⟧ ](https://daringfireball.net/projects/markdown/syntax#p) dafür, wie Absätze und Zeilenumbrüche behandelt werden, dazu, dass ein einzelnes Zeichen `\n` nicht ausreicht, um eine neue Zeile zu erstellen. Eine Zeile sollte mit **zwei Leerzeichen** enden, gefolgt von einem Zeilenumbruch `\n`, oder Sie können einen neuen Absatz durch ein doppeltes Zeilenumbruchzeichen `\n\n` erzwingen.
+In Markdown führt die [Definition⟧](https://daringfireball.net/projects/markdown/syntax#p) dafür, wie Absätze und Zeilenumbrüche behandelt werden, dazu, dass ein einzelnes Zeichen `\n` nicht ausreicht, um eine neue Zeile zu erstellen. Eine Zeile sollte mit **zwei Leerzeichen** enden, gefolgt von einem Zeilenumbruch `\n`, oder Sie können einen neuen Absatz durch ein doppeltes Zeilenumbruchzeichen `\n\n` erzwingen.
 
 Sie können das `<br>`-Tag auch verwenden, um einen Zeilenumbruch zu kennzeichnen, der dann als `  \n` (`[space][space]\n`) interpretiert wird.
 

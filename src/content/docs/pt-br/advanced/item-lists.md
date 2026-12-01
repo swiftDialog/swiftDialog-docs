@@ -147,9 +147,9 @@ Excluir por referência ao título `echo "listitem: title: Some Row Title, delet
 
 A lista pode ser configurada para ser exibida ou ocultada, sem que isso afete o conteúdo da lista.
 
-exibir `echo "list: show`
+exibir `echo "list: show"`
 
-esconder `echo "list: hide`
+esconder `echo "list: hide"`
 
 ## Removendo uma lista
 

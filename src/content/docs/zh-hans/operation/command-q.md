@@ -10,4 +10,4 @@ translationSynced: 2026-11-25T05:46:21+00:00
 
 此外，如果通过命令+<char>操作关闭对话框，退出码将为`10`，这样可以检测到退出事件并采取相应的操作。
 
-默认情况下，快捷键 `command+w`、`command+m` 以及 "command+n" 均被禁用，并且无法重新设置。
+默认情况下，快捷键 `command+w`、`command+m` 以及 `command+n` 均被禁用，并且无法重新设置。

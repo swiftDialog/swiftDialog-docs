@@ -79,7 +79,10 @@ Andere Stile als `--mini` haben keine besonderen Eigenschaften, und das visuelle
 
 `centered`, `alert` und `caution` verwenden den Wert aus `--title` und fügen ihn als Überschrift zum Nachrichtenbereich hinzu, deaktivieren dann aber die Überschrift. Dadurch wird die Überschrift unter dem angezeigten zentralen Icon platziert.
 
-    "mini" ist funktional äquivalent zu "--mini". "centered" legt alle Optionen für zentrierte Inhalte fest. "alert" öffnet ein vordefiniertes Dialogfenster mit den Maßen 300x300 und zentriertem Inhalt. "caution" und "warning" funktionieren wie "alert", verwenden aber ein entsprechendes Icon
+- `mini` ist funktional äquivalent zu `--mini`
+- `centered` legt alle Optionen für zentrierte Inhalte fest
+- `alert` öffnet ein vordefiniertes Dialogfenster mit den Maßen 300x300 und zentriertem Inhalt
+- `caution` und `warning` funktionieren wie `alert`, verwenden aber ein entsprechendes Icon
 
 Beispiel: `dialog --style alert`
 

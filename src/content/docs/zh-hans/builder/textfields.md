@@ -24,7 +24,7 @@ translationSynced: 2026-11-25T05:41:39+00:00
 
 #### 将输出格式设置为 JSON
 
-设置输出格式。此属性与其他复选框共享。](/zh-hans/builder/checkboxes/)
+设置输出格式。此属性与[复选框](/zh-hans/builder/checkboxes/)共享。
 
 #### 必需的
 

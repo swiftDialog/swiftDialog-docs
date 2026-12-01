@@ -4,7 +4,7 @@ description: Création de boîtes de dialogue avec des compteurs à rebours et d
 translationSynced: 2026-11-23T03:50:02+00:00
 ---
 
-Une boîte de dialogue peut être lancée grâce à un minuteur qui se déclenchera une fois le nombre de secondes spécifié écoulé
+Une boîte de dialogue peut être lancée avec un minuteur qui fermera la fenêtre une fois le nombre de secondes spécifié écoulé
 
 `--timer (<seconds>)`
 

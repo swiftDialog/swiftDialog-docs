@@ -9,7 +9,7 @@ translationSynced: 2026-11-23T05:18:50+00:00
 
 Pour activer la fonction, exécutez `dialog --builder`. Lorsqu'elle est appelée, une fenêtre supplémentaire s'affiche, vous permettant de modifier le contenu et les propriétés de la boîte de dialogue, et de visualiser les résultats en temps réel.
 
-Vous pouvez ensuite exporter le résultat au format **JSON** ou sous forme de **ligne de commande** prête à l'emploi, afin de recréer la boîte de dialogue telle que vous l'avez conçue. `dialog`
+Vous pouvez ensuite exporter le résultat au format **JSON** ou sous forme de **ligne de commande** `dialog` prête à l'emploi, afin de recréer la boîte de dialogue telle que vous l'avez conçue.
 
 ** REMARQUE : Cette fonctionnalité ne couvre pas 100 % de toutes les fonctionnalités de swiftDialog, et certains paramètres ne sont pas disponibles ou n'apparaîtront pas dans la sortie générée. Le développement est en cours. **
 

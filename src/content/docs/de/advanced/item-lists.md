@@ -147,9 +147,9 @@ Es ist möglich, Elemente zu einer Liste hinzuzufügen oder daraus zu entfernen,
 
 Die Liste kann ausgeblendet oder angezeigt werden, ohne dass sich der Inhalt der Liste ändert.
 
-zeigen `echo "list: show`
+zeigen `echo "list: show"`
 
-verbergen `echo "list: hide`
+verbergen `echo "list: hide"`
 
 ## Eine Liste löschen
 

@@ -51,7 +51,7 @@ Asigne un nombre adecuado, por ejemplo, `com.swiftDialog.example-login-window.pl
 
 La herramienta de código abierto Macadmins, [Outset](https://github.com/macadmins/outset/), tiene funcionalidades para ejecutar elementos en la ventana de inicio de sesión.
 
-Además de simplificar el proceso, también obtendrá acceso a controles que le permiten evitar que un usuario desactive los elementos de inicio de sesión. Consulte la [wiki de Outset](https://github.com/macadmins/outset/wiki/Deployment#login-items-management)] para obtener más detalles.
+Además de simplificar el proceso, también obtendrá acceso a controles que le permiten evitar que un usuario desactive los elementos de inicio de sesión. Consulte la [wiki de Outset](https://github.com/macadmins/outset/wiki/Deployment#login-items-management) para obtener más detalles.
 
 Coloque su script en el directorio `/usr/local/outset/login-window/`, con los permisos configurados como `root:root` `0755` (`-rwxr-xr-x`), y outset se encargará de iniciar el script cuando aparezca la ventana de inicio de sesión.
 
@@ -63,7 +63,7 @@ Deberá considerar qué sucede después de que el script se haya ejecutado. Si n
 
 #### Política de uso aceptable de la organización
 
-A continuación, se muestra un ejemplo de un diálogo de política de uso aceptable que requiere que se marque una casilla y que incluye contenido de un archivo Markdown (ejemplo: [AcceptableUsePolicy.md](https://github.com/user-attachments/files/15521093/AcceptableUsePolicy.md)]) y se muestra utilizando el modo `--eula`. Se mostraría cada vez que se presenta la ventana de inicio de sesión.
+A continuación, se muestra un ejemplo de un diálogo de política de uso aceptable que requiere que se marque una casilla y que incluye contenido de un archivo Markdown (ejemplo: [AcceptableUsePolicy.md](https://github.com/user-attachments/files/15521093/AcceptableUsePolicy.md)) y se muestra utilizando el modo `--eula`. Se mostraría cada vez que se presenta la ventana de inicio de sesión.
 
 ```bash
 dialog --message "/path/to/AcceptableUsePolicy.md" --height 50% --width 35% --style centred --icon sf=rectangle.and.pencil.and.ellipsis,colour=accent --title "{COMPANY-NAME} Acceptable Use" --button1disabled --checkbox "I Agree",enableButton1 --quitkey A --eula --blurscreen --loginwindow

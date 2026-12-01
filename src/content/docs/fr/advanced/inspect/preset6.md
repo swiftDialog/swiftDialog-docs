@@ -8,7 +8,7 @@ Navigation latérale moderne avec un design épuré.
 
 Caractéristiques :
 - Navigation latérale verticale
-- Design épuré et moderne pour le conteneur IntroStep
+- Design épuré de style IntroStepContainer
 - Blocs de contenu pour l'affichage de contenu enrichi
 - Surveillance des fichiers de commandes externes
 - Prise en charge des machines d'état de traitement

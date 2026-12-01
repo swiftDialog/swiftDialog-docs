@@ -15,7 +15,7 @@ swiftDialog a la capacité de prendre une liste de valeurs et de les afficher so
 
 `--selecttitle <text>(,radio|required|searchable|multiselect|name="<text>")`
 
-L'étiquette peut être attribuée à la liste en utilisant l'option de ligne de commande `--selecttitle`. Par exemple : `--selecttitle "Select an Option"`
+Une étiquette peut être attribuée à la liste en utilisant l'option de ligne de commande `--selecttitle`. Par exemple : `--selecttitle "Select an Option"`
 
 ![image](https://user-images.githubusercontent.com/3598965/122635336-9ee98a80-d126-11eb-8839-f859eb19688e.png)
 
@@ -164,9 +164,9 @@ Cela permet d'enregistrer la sortie avec le texte spécifié `name` au lieu d'ut
 "alt" index : "0"
 ```
 
-### Recherchable
+### Champ de recherche
 
-Le `searchable` modificateur ajoute un champ de recherche à la liste. La saisie de texte dans la zone de texte permettra de filtrer la liste.
+Le modificateur `searchable` ajoute un champ de recherche à la liste. La saisie de texte dans la zone de texte permettra de filtrer la liste.
 
 <img width="550" alt="image" src="/images/select_1.png" />
 
@@ -182,7 +182,7 @@ Le modificateur `radio` modifie la liste de sélection pour afficher un groupe a
 
 ### Obligatoire
 
-Le `required` modificateur transformera cet élément de liste spécifique en un champ obligatoire qui doit comporter une valeur avant que swiftDialog ne se ferme
+Le modificateur `required` transformera cet élément de liste spécifique en un champ obligatoire qui doit comporter une valeur avant que swiftDialog ne se ferme
 
 `--selecttitle "Required item",required --selectvalues "Option One, Option Two, Option Three"`
 
@@ -192,7 +192,7 @@ Le `required` modificateur transformera cet élément de liste spécifique en un
 
 ### Sélection multiple
 
-Le `multiselect` modificateur permet de sélectionner plusieurs options parmi la liste. Les éléments sélectionnés apparaissent sous forme d'étiquettes pouvant être supprimées, et le résultat est une liste de valeurs choisies, séparées par des virgules.
+Le modificateur `multiselect` permet de sélectionner plusieurs options parmi la liste. Les éléments sélectionnés apparaissent sous forme d'étiquettes pouvant être supprimées, et le résultat est une liste de valeurs choisies, séparées par des virgules.
 
 `--selecttitle "Choose options",multiselect --selectvalues "Option One, Option Two, Option Three, Option Four"`
 
@@ -209,7 +209,7 @@ Ou, au format JSON :
 }
 ```
 
-## Style mondial
+## Style global
 
 `--selectstyle [list | radio | searchable | multiselect]`
 
@@ -234,7 +234,7 @@ Ajoutez trois tirets ou plus `---` dans votre liste, là où vous avez besoin de
 
 ## Sortie
 
-Au moment de sa fermeture, le dialogue affichera la valeur sélectionnée par l'utilisateur (ou la valeur par défaut si elle est définie et que l'utilisateur n'a sélectionné aucune valeur) sur `stdout`. Cette sortie peut être analysée par un script, qui pourra ensuite agir en conséquence.
+Au moment de sa fermeture, swiftDialog affichera la valeur sélectionnée par l'utilisateur (ou la valeur par défaut si elle est définie et que l'utilisateur n'a sélectionné aucune valeur) sur `stdout`. Cette sortie peut être analysée par un script, qui pourra ensuite agir en conséquence.
 
 Il y a deux lignes dans la sortie.
 * La première ligne contient le texte de l'élément de la liste et sera affichée comme `SelectedOption: <text of item>`

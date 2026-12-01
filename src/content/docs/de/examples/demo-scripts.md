@@ -32,38 +32,38 @@ Der Hauptcontroller verwendet selbst swiftDialog – wählen Sie die Demo-Versio
 
 ## KI-Kenntnisse für die Erstellung von swiftDialog-Inhalten
 
-**Neu bei swiftDialog?** Beginnen Sie mit der offiziellen [swiftDialog Builder-Seite](https://swiftdialog.app/builder/builder/)], um sich einen Überblick zu verschaffen und visuelle Prototypen zu erstellen. Verwenden Sie anschließend eines der im Repository enthaltenen Skill-Packs, um dieses Verständnis in Skripte im Repository-Stil umzuwandeln. Der Builder ist nützlich, aber er ist nicht umfassend und ersetzt nicht die endgültige Anpassung der Größe, die Bereinigung und die Entscheidungen bezüglich des Arbeitsablaufs.
+**Neu bei swiftDialog?** Beginnen Sie mit der offiziellen [swiftDialog Builder-Seite](https://swiftdialog.app/builder/builder/), um sich einen Überblick zu verschaffen und visuelle Prototypen zu erstellen. Verwenden Sie anschließend eines der im Repository enthaltenen Skill-Packs, um dieses Verständnis in Skripte im Repository-Stil umzuwandeln. Der Builder ist nützlich, aber er ist nicht umfassend und ersetzt nicht die endgültige Anpassung der Größe, die Bereinigung und die Entscheidungen bezüglich des Arbeitsablaufs.
 
 ### Verfügbare Fähigkeiten
 
-**[`codex-swiftdialog-builder`](skills/codex-swiftdialog-builder/)** — Für GitHub Copilot / OpenAI Codex
+**[`codex-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/)** — Für GitHub Copilot / OpenAI Codex
 
-- [`SKILL.md`](skills/codex-swiftdialog-builder/SKILL.md) — Workflow in Codex und Auswahl der Serviceebenen]
-- [`references/`](skills/codex-swiftdialog-builder/references/) — Anleitungen zur Erstellung von Demo-Inhalten und zur Gestaltung von Lernmaterialien
-- [`assets/templates/`](skills/codex-swiftdialog-builder/assets/templates/) — Startskripts für Shell-Umgebungen]
+- [`SKILL.md`](https://github.com/swiftDialog/demo/blob/main/skills/codex-swiftdialog-builder/SKILL.md) — Workflow in Codex und Auswahl der Serviceebenen
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/references/) — Anleitungen zur Erstellung von Demo-Inhalten und zur Gestaltung von Lernmaterialien
+- [`assets/templates/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/assets/templates/) — Startskripts für Shell-Umgebungen
 - Enthält ein Jamf/root-Ausführungs-`/var/tmp` sowie ein Übergabemuster für Berechtigungen, das für Befehls- und Dateiverarbeitungsprozesse verwendet wird, die als `root` gestartet werden
 
-**[`claude-swiftdialog-builder`](skills/claude-swiftdialog-builder/)** — Für Claude Sonnet
+**[`claude-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/)** — Für Claude Sonnet
 
-- [`CLAUDE.md`](skills/claude-swiftdialog-builder/CLAUDE.md) — Claude: Arbeitsablauf und Auswahl der Preismodelle]
-- [`references/`](skills/claude-swiftdialog-builder/references/) — Anleitungen zur Erstellung von Demo-Inhalten und zur Gestaltung von Lernmaterialien
-- [`templates/`](skills/claude-swiftdialog-builder/templates/) — Startskripts für Shell-Umgebungen]
+- [`CLAUDE.md`](https://github.com/swiftDialog/demo/blob/main/skills/claude-swiftdialog-builder/CLAUDE.md) — Claude: Arbeitsablauf und Auswahl der Preismodelle
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/references/) — Anleitungen zur Erstellung von Demo-Inhalten und zur Gestaltung von Lernmaterialien
+- [`templates/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/templates/) — Startskripts für Shell-Umgebungen
 - Enthält ein Jamf/root-Ausführungs-`/var/tmp` sowie ein Übergabemuster für Berechtigungen, das für Befehls- und Dateiverarbeitungsprozesse verwendet wird, die als `root` gestartet werden
 
-Beide Funktionen folgen den gleichen Konventionen für das Repository und erzeugen identische Skriptausgaben – wählen Sie diejenige, die zu Ihrer KI-Plattform passt. Weitere Informationen zur Verwendung finden Sie unter [`skills/README.md`](skills/README.md)].
+Beide Funktionen folgen den gleichen Konventionen für das Repository und erzeugen identische Skriptausgaben – wählen Sie diejenige, die zu Ihrer KI-Plattform passt. Weitere Informationen zur Verwendung finden Sie unter [`skills/README.md`](https://github.com/swiftDialog/demo/blob/main/skills/README.md).
 
 Dies sind Funktionspakete für KI-Assistenten, keine ausführbaren Demonstrationen innerhalb der Software.
 
 ## Entwicklungsumgebung mit Unterstützung durch Künstliche Intelligenz
 
-Nachdem Sie die Demo-Umgebung erkundet und die Funktionen von swiftDialog verstanden haben, können Sie mit Hilfe von KI-Unterstützung Ihre eigenen, benutzerdefinierten Skripte erstellen, indem Sie das [`playground/`](playground/)]-Verzeichnis verwenden. Die interaktive Lernumgebung enthält eine umfassende, schrittweise Anleitung, die Ihnen zeigt, wie Sie:
+Nachdem Sie die Demo-Umgebung erkundet und die Funktionen von swiftDialog verstanden haben, können Sie mit Hilfe von KI-Unterstützung Ihre eigenen, benutzerdefinierten Skripte erstellen, indem Sie das [`playground/`](https://github.com/swiftDialog/demo/tree/main/playground/)-Verzeichnis verwenden. Die interaktive Lernumgebung enthält eine umfassende, schrittweise Anleitung, die Ihnen zeigt, wie Sie:
 
 - Nutzen Sie KI-Assistenten (wie Claude oder Copilot) mit den integrierten Funktionen
 - Wählen Sie die passende Stufe für Ihren Arbeitsablauf (grundlegende Dialoge → Formulare → Fortschrittsanzeigen → Inspektionsmodus).
 - Folgen Sie detaillierten, praxisnahen Szenarien mit präzisen Anweisungen und erwarteten Interaktionen mit der KI
 - Erstellen Sie Produktionsskripte für Verwaltungsaufgaben unter macOS (Einrichtung, Compliance, Bereitstellung, Überwachung, Bestätigung vor destruktiven Aktionen).
 
-**Starten Sie hier:** [`playground/README.md`](playground/README.md) – Ihr Arbeitsbereich für die schnelle Entwicklung von Dialogskripten mit Unterstützung durch künstliche Intelligenz.
+**Starten Sie hier:** [`playground/README.md`](https://github.com/swiftDialog/demo/blob/main/playground/README.md) – Ihr Arbeitsbereich für die schnelle Entwicklung von Dialogskripten mit Unterstützung durch künstliche Intelligenz.
 
 ## Demo-Index
 
@@ -78,7 +78,7 @@ Nachdem Sie die Demo-Umgebung erkundet und die Funktionen von swiftDialog versta
 - `09_checkboxes.zsh` – `--checkbox` (Namenszusatz), `--checkboxstyle` (Kontrollkästchen, Schalter, Größen)
 - `10_list_items.zsh` – `--listitem` (Status, Statusbeschreibung, benutzerdefinierte Symbole), `--liststyle`, `--enablelistselect`, Befehlsdatei (Liste:, Listenelement:, hinzufügen, löschen, Index).
 - `11_window_options.zsh` — `--width`, `--height`, `--big`, `--small`, `--position`, `--positionoffset`, `--moveable`, `--ontop`, `--resizable`, `--windowbuttons`, `--appearance`, `--showdockicon`, `--dockiconbadge`
-- `12_command_file.zsh` — Vollständige Befehlsdatei-Übersicht: Titel: (title:), Schriftart für Titel: (titlefont:), Meldung: (message:), (mit Möglichkeit zur Ergänzung: +append), Ausrichtung: (alignment:), Icon: (icon:), Overlay-Icon: (overlayicon:), Transparenz des Icons: (iconalpha:), Text für Schaltfläche 1: (button1text:), Schaltfläche 1: (button1:), Informationstext: (infotext:), Informationsfeld: (infobox:), Icon-Position: (icon: centre/left)
+- `12_command_file.zsh` — Vollständige Übersicht über die Befehlsdatei: `title:`, `titlefont:`, `message:` (+append), `alignment:`, `icon:`, `overlayicon:`, `iconalpha:`, `button1text:`, `button1:`, `infotext:`, `infobox:`, `icon: centre`/`icon: left`
 - `13_notifications.zsh` — `--notification`, `--subtitle`, `--identifier`, `--remove`
 - `14_mini_presentation.zsh` — `--mini` (mit Fortschrittsanzeige), `--presentation` (mit Listenpunkt, Infobox, Fortschrittsanzeige)
 - `15_web_video.zsh` – `--webcontent`, `--video` (youtube = Abkürzung), `--videocaption`, `--autoplay`
@@ -104,4 +104,4 @@ Jedes Demo-Skript ist ein eigenständiges Programm.
 - Einige Bildbeispiele verwenden Systemhintergrundbilder, die je nach macOS-Version variieren können
 - Demo 19 konzentriert sich nun auf die Aktualisierung der Version 3.1.0b4, einschließlich des "Cadence Carousel", des überarbeiteten "Preset 3 Compact"-Designs, der Sitzungspublikation und einer Beispiel-JSON-Datei für verwaltete Präferenzen.
 - Die Demos 19 und 20 benötigen **swiftDialog in der Version 3.1.0b4 oder neuer**, um Funktionen für Zeitplanung und verzweigte Arbeitsabläufe unterstützen zu können.
-- Weitere Informationen zu den hier beschriebenen Funktionen finden Sie in den Versionshinweisen von [swiftDialog v3.1.0b4]](https://github.com/swiftDialog/swiftDialog/releases/tag/v3.1.0b4).
+- Weitere Informationen zu den hier beschriebenen Funktionen finden Sie in den Versionshinweisen von [swiftDialog v3.1.0b4](https://github.com/swiftDialog/swiftDialog/releases/tag/v3.1.0b4).

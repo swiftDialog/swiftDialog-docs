@@ -17,7 +17,7 @@ A etiqueta do botão padrão pode ser modificada com uma quantidade arbitrária 
 
 e.g. `--button1text "Enter to Continue"`
 
-![Texto do botão 1 ](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
+![Texto do botão 1](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
 
 A ação também pode ser modificada utilizando a opção `--button1action`, portanto, além de simplesmente sair do aplicativo Dialog, é possível realizar outras ações
 
@@ -36,7 +36,7 @@ Exemplo:
 
 `-2 "I Don't Care"`
 
-![Botão 2: Não me importo ](https://user-images.githubusercontent.com/3598965/111854834-7a3e1500-8975-11eb-8b00-e77756c9a917.png)
+![Botão 2: Não me importo](https://user-images.githubusercontent.com/3598965/111854834-7a3e1500-8975-11eb-8b00-e77756c9a917.png)
 
 O botão 2 não possui outras ações implementadas.
 

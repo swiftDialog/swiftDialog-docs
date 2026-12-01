@@ -20,7 +20,7 @@ Bart Reardon
 
 Jon Crain
 
- - PSU MacAdmins 2023: [Diálogos personalizables para macOS: Utilizando SwiftDialog para una mejor experiencia de usuario. ](https://www.youtube.com/watch?v=QtWNBn76LQM)
+ - PSU MacAdmins 2023: [Diálogos personalizables para macOS: Utilizando SwiftDialog para una mejor experiencia de usuario.](https://www.youtube.com/watch?v=QtWNBn76LQM)
 
 Trevor Sysock
 
@@ -37,7 +37,7 @@ Trevor Sysock
 
 Estos proyectos no requieren que swiftDialog funcione, pero se ofrecen integraciones opcionales
 
-### [Scripting en macOS](https://scriptingosx.com) - Installomator
+### [Scripting OS X](https://scriptingosx.com) - Installomator
 
 ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/Installomator/Installomator/main)
 
@@ -45,13 +45,13 @@ Un único script de instalación para hacerlo todo. https://github.com/Installom
 
  - [Mostrar el progreso de Installomator con SwiftDialog en Jamf.](https://github.com/Installomator/Installomator/tree/main/MDM/Jamf)
 
-### [Mac Nerd](https://github.com/Mac-Nerd/) - Patchomator]
+### [Mac Nerd](https://github.com/Mac-Nerd/) - Patchomator
 
 ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/Mac-Nerd/patchomator/1.1)
 
 Un script de gestión para Installomator. https://github.com/Mac-Nerd/patchomator
 
- - [Mostrar el progreso y otros mensajes a través de swiftDialog, si está instalado. ](https://github.com/Mac-Nerd/patchomator#swift-dialog)
+ - [Mostrar el progreso y otros mensajes a través de swiftDialog, si está instalado.](https://github.com/Mac-Nerd/patchomator#swift-dialog)
 
 ### [Actualización automática de la aplicación](https://github.com/App-Auto-Patch/App-Auto-Patch)
 
@@ -65,13 +65,13 @@ App Auto-Patch fue desarrollado basándose en un concepto similar al proyecto Pa
 
 ### [Scott Kendall](https://github.com/ScottEKendall/)
 
- - [Scripts de Jamf Pro]](https://github.com/ScottEKendall/JAMF-Pro-Scripts)
+ - [Scripts de Jamf Pro](https://github.com/ScottEKendall/JAMF-Pro-Scripts)
 
    ![Último commit de GitHub (rama)](https://img.shields.io/github/last-commit/ScottEKendall/JAMF-Pro-Scripts/main)
 
 ### [Richard Purves](https://github.com/franton/)
 
- - [Implementación rápida ](https://github.com/franton/SwiftDeploy) Método de implementación sin intervención manual para Jamf Pro y SwiftDialog
+ - [Implementación rápida](https://github.com/franton/SwiftDeploy) Método de implementación sin intervención manual para Jamf Pro y SwiftDialog
 
    ![Último commit de GitHub (rama)](https://img.shields.io/github/last-commit/franton/SwiftDeploy/main)
 
@@ -100,7 +100,7 @@ App Auto-Patch fue desarrollado basándose en un concepto similar al proyecto Pa
 
  - [Nombre de la computadora, según la entrada](https://github.com/acodega/dialog-scripts/blob/main/computerNameFromInput.sh)
 
- - [Verificación e instalación de swiftDialog](https://github.com/acodega/dialog-scripts/blob/main/dialogCheckFunction.sh): Comprueba la versión actual de swiftDialog que está instalada e instala los componentes necesarios.]
+ - [Verificación e instalación de swiftDialog](https://github.com/acodega/dialog-scripts/blob/main/dialogCheckFunction.sh): Comprueba la versión actual de swiftDialog que está instalada e instala los componentes necesarios.
 
 ### [Jon Crain](https://github.com/joncrain/)
 
@@ -110,29 +110,29 @@ App Auto-Patch fue desarrollado basándose en un concepto similar al proyecto Pa
 
  - [Flujo de trabajo DEP/ADE](https://github.com/joncrain/swiftDialog-scripts/tree/main/depnotify-swiftdialog): Flujo de trabajo de tipo DEPnotify con selección opcional de software.
 
- - [Aviso de FileVault](https://github.com/joncrain/swiftDialog-scripts/tree/main/fv_alert-swiftdialog): Mensaje de alerta que se muestra cuando Crypt detecta un problema con el almacenamiento de claves.]
+ - [Aviso de FileVault](https://github.com/joncrain/swiftDialog-scripts/tree/main/fv_alert-swiftdialog): Mensaje de alerta que se muestra cuando Crypt detecta un problema con el almacenamiento de claves.
 
- - [Aviso del Asistente de Migración](https://github.com/joncrain/swiftDialog-scripts/tree/main/ma_alert-swiftdialog): mostrar una notificación al usuario final cuando se inicia el Asistente de Migración]
+ - [Aviso del Asistente de Migración](https://github.com/joncrain/swiftDialog-scripts/tree/main/ma_alert-swiftdialog): mostrar una notificación al usuario final cuando se inicia el Asistente de Migración
 
  - [Software Update](https://github.com/joncrain/swiftDialog-scripts/tree/main/nudge-swiftdialog) - Nudge para swiftDialog. Basado de forma aproximada en [Nudge](https://github.com/macadmins/nudge)
 
- - [Alerta de inscripción a MDM ](https://github.com/joncrain/swiftDialog-scripts/tree/main/umad-swiftdialog) - Conceptualizada a partir de [umad](https://github.com/macadmins/umad) de Erik Gomez.
+ - [Alerta de inscripción a MDM](https://github.com/joncrain/swiftDialog-scripts/tree/main/umad-swiftdialog) - Conceptualizada a partir de [umad](https://github.com/macadmins/umad) de Erik Gomez.
 
 ### [James Smith](https://github.com/smithjw/)
 
    ![Último commit de GitHub (rama)](https://img.shields.io/github/last-commit/smithjw/speedy-prestage-pkg/main)
 
- - [swiftDialog speedy-prestage](https://github.com/smithjw/speedy-prestage-pkg/tree/feature/swiftDialog) - Script de inscripción de Jamf]
+ - [swiftDialog speedy-prestage](https://github.com/smithjw/speedy-prestage-pkg/tree/feature/swiftDialog) - Script de inscripción de Jamf
 
 ### [Thijs Xhaflaire](https://github.com/txhaflaire/)
 
    ![Último commit de GitHub (rama)](https://img.shields.io/github/last-commit/txhaflaire/DiskEncrypter/main)
 
- - [Cifrar dispositivos de almacenamiento extraíbles sin cifrar ](https://github.com/txhaflaire/DiskEncrypter) - Cifrar dispositivos de almacenamiento extraíbles sin cifrar
+ - [Cifrar dispositivos de almacenamiento extraíbles sin cifrar](https://github.com/txhaflaire/DiskEncrypter) - Cifrar dispositivos de almacenamiento extraíbles sin cifrar
 
 ### [Second Son Consulting](https://www.secondsonconsulting.com/)
 
- - [Solución básica](https://github.com/SecondSonConsulting/Baseline): Una solución de configuración automática e independiente de cualquier plataforma de gestión de dispositivos móviles (MDM) para macOS.]
+ - [Solución básica](https://github.com/SecondSonConsulting/Baseline): Una solución de configuración automática e independiente de cualquier plataforma de gestión de dispositivos móviles (MDM) para macOS.
 
    ![Último commit de GitHub (rama)](https://img.shields.io/github/last-commit/SecondSonConsulting/Baseline/main)
 
@@ -148,11 +148,11 @@ App Auto-Patch fue desarrollado basándose en un concepto similar al proyecto Pa
 
    ![Último commit de GitHub (rama)](https://img.shields.io/github/last-commit/ooftee/dialog-starterkit/main)
 
- - [Kit de inicio de diálogo ](https://github.com/ooftee/dialog-starterkit): una forma sencilla e intuitiva de seleccionar e instalar un conjunto de aplicaciones
+ - [Kit de inicio de diálogo](https://github.com/ooftee/dialog-starterkit): una forma sencilla e intuitiva de seleccionar e instalar un conjunto de aplicaciones
 
 ### [PezzaD84](https://github.com/PezzaD84)
 
- - [Ensamblar](https://github.com/PezzaD84/Assemble): Script para configurar dispositivos utilizando swiftDialog.]
+ - [Ensamblar](https://github.com/PezzaD84/Assemble): Script para configurar dispositivos utilizando swiftDialog.
 
    ![Último commit de GitHub (rama)](https://img.shields.io/github/last-commit/PezzaD84/Assemble/main)
 

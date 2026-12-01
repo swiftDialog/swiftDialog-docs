@@ -10,10 +10,10 @@ Lorsque swiftDialog se ferme, il renvoie un code de sortie qui peut être utilis
 |---------|-----|
 |0|L'utilisateur a cliqué sur le bouton par défaut (bouton 1).|
 |2|L'utilisateur a cliqué sur le bouton 2|
-|3|L'utilisateur a cliqué sur le bouton "Informations"|
-|5|est sorti en utilisant la commande spécifiée dans le fichier de commandes `quit:`|
-|10|Le programme s'est arrêté car l'utilisateur a utilisé `cmd+q` (ou la combinaison de touches Cmd+Quit).|
-|20|quitter car `--timer` a atteint 0|
+|3|L'utilisateur a cliqué sur le bouton "Plus d'informations"|
+|5|swiftDialog s'est fermé avec la commande `quit:` du fichier de commandes|
+|10|Le programme s'est arrêté car l'utilisateur a utilisé `cmd+q` (ou la combinaison de touches cmd+touche configurée pour quitter).|
+|20|swiftDialog s'est fermé car `--timer` a atteint 0|
 |201|Une ressource image n'a pas été trouvée|
 |202|Une ressource de fichier n'a pas été trouvée|
 |203|Une valeur de couleur non valide a été utilisée|

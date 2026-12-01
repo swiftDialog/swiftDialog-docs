@@ -79,7 +79,10 @@ translationSynced: 2026-11-25T05:49:03+00:00
 
 `centered`、`alert` 和 `caution` 将使用来自 `--title` 的值，将其作为标题添加到消息区域，然后禁用标题显示。这会将标题放置在显示图标的下方。
 
-    "mini" is functionally equavelent to --mini "centered" will set all the options for centered content "alert" sets a pre-configured dialog window 300x300 and centered content "caution" and "warning" are the same as "alert" with the icon configured
+- `mini` 在功能上等同于 `--mini`
+- `centered` 会设置居中内容所需的全部选项
+- `alert` 会设置一个预先配置好的 300x300 对话框窗口，并居中显示内容
+- `caution` 和 `warning` 与 `alert` 相同，但会配置相应的图标
 
 示例：`dialog --style alert`
 

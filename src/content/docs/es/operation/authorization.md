@@ -26,19 +26,25 @@ swiftDialog verificará el `au.csiro.dialog` dominio en busca del nombre de la c
 
 Por ejemplo, si la frase secreta a utilizar es `password`, entonces almacene el hash SHA256 de esta frase en el dominio `au.csiro.dialog`:
 
-      "AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
+"AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
 
 Inicie el diálogo y especifique la frase secreta:
 
-      diálogo --clave "contraseña"
+```bash
+dialog --key "password"
+```
 
 Alternativamente, puede establecer una variable de entorno `DIALOG_AUTH_KEY` en su entorno o al principio de su script, y luego eliminarla una vez que haya terminado, en lugar de pasar el valor como un argumento cada vez.
 
-    export DIALOG_AUTH_KEY="password"
+```bash
+export DIALOG_AUTH_KEY="password"
 
-    ... procesamiento programado aquí...
+# ... procesamiento programado aquí...
 
-    deshabilite DIALOG_AUTH_KEY
+unset DIALOG_AUTH_KEY
+```
 
 La falta de especificación de la clave correcta provocará que el diálogo se cierre con el código de salida `30`
 
@@ -49,7 +55,9 @@ Cuando la autorización se completa con éxito, swiftDialog se ejecutará y apar
 
 El argumento `--checksum <YourSecretString>` es una forma práctica de generar el hash requerido de una cadena de texto específica. Puede lograr lo mismo de la siguiente manera:
 
-    echo -n "Mi frase secreta" | shasum -a 256
+```bash
+echo -n "My Secret Passphrase" | shasum -a 256
+```
 
 Asegúrese de utilizar `echo -n` si utiliza este método. El uso de `echo` incluirá un salto de línea en la salida, y la suma de verificación será diferente a la que espera
 
@@ -79,7 +87,7 @@ if [[ "${checksum}" == "$(dialog --checksum ${secret})" ]]; then echo "Success";
 
 Esto verifica que la suma de comprobación generada será validada por swiftDialog. Si todo está correcto, cree un perfil de configuración para `au.csiro.dialog` con `AuthorisationKey = ${checksum}` y despliéguelo.
 
-Para la lógica de su script, cree una variable a partir de un argumento que se le pasa (gracias a [Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9)]).
+Para la lógica de su script, cree una variable a partir de un argumento que se le pasa (gracias a [Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9)).
 
 ```bash
 # read script arguments:

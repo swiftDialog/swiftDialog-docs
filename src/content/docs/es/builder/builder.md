@@ -9,7 +9,7 @@ translationSynced: 2026-11-24T23:14:49+00:00
 
 Para activar, ejecute `dialog --builder`. Al llamarla, se muestra una ventana adicional que le permite actualizar el contenido y las propiedades del diálogo, y ver los resultados en tiempo real.
 
-Luego, puede exportar el resultado en formato **JSON** o como una **línea de comandos** lista para usar, que le permitirá recrear el diálogo tal como lo diseñó. `dialog`
+Luego, puede exportar el resultado en formato **JSON** o como una **línea de comandos** `dialog` lista para usar, que le permitirá recrear el diálogo tal como lo diseñó.
 
 ** NOTA: Esta función no cubre el 100% de todas las características de swiftDialog, y algunos ajustes no están disponibles o no aparecerán en el resultado generado. El desarrollo está en curso. **
 

@@ -36,34 +36,34 @@ Le contrôleur principal utilise directement swiftDialog. Choisissez les démons
 
 ### Compétences disponibles
 
-**[`codex-swiftdialog-builder`](skills/codex-swiftdialog-builder/)** — Pour GitHub Copilot / OpenAI Codex
+**[`codex-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/)** — Pour GitHub Copilot / OpenAI Codex
 
-- [`SKILL.md`](skills/codex-swiftdialog-builder/SKILL.md) — Flux de travail de Codex et sélection du niveau de service
-- [`references/`](skills/codex-swiftdialog-builder/references/) — Conseils pour la création de maquettes et la conception de contenu.]
-- [`assets/templates/`](skills/codex-swiftdialog-builder/assets/templates/) — Scripts de démarrage (pour l'environnement shell)
+- [`SKILL.md`](https://github.com/swiftDialog/demo/blob/main/skills/codex-swiftdialog-builder/SKILL.md) — Flux de travail de Codex et sélection du niveau de service
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/references/) — Conseils pour la création de maquettes et la conception de contenu.
+- [`assets/templates/`](https://github.com/swiftDialog/demo/tree/main/skills/codex-swiftdialog-builder/assets/templates/) — Scripts de démarrage (pour l'environnement shell)
 - Comprend un script Jamf/root-run `/var/tmp` ainsi qu'un mécanisme de transfert de propriété pour les flux de travail basés sur des fichiers de commandes, lancés en tant que `root`
 
-**[`claude-swiftdialog-builder`](skills/claude-swiftdialog-builder/)** — Pour Claude Sonnet
+**[`claude-swiftdialog-builder`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/)** — Pour Claude Sonnet
 
-- [`CLAUDE.md`](skills/claude-swiftdialog-builder/CLAUDE.md) — Flux de travail et choix du niveau de service de Claude
-- [`references/`](skills/claude-swiftdialog-builder/references/) — Conseils pour la création de maquettes et la conception de contenu.]
-- [`templates/`](skills/claude-swiftdialog-builder/templates/) — Scripts de démarrage (pour l'environnement shell)
+- [`CLAUDE.md`](https://github.com/swiftDialog/demo/blob/main/skills/claude-swiftdialog-builder/CLAUDE.md) — Flux de travail et choix du niveau de service de Claude
+- [`references/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/references/) — Conseils pour la création de maquettes et la conception de contenu.
+- [`templates/`](https://github.com/swiftDialog/demo/tree/main/skills/claude-swiftdialog-builder/templates/) — Scripts de démarrage (pour l'environnement shell)
 - Comprend un script Jamf/root-run `/var/tmp` ainsi qu'un mécanisme de transfert de propriété pour les flux de travail basés sur des fichiers de commandes, lancés en tant que `root`
 
-Les deux compétences suivent les mêmes conventions de référentiel et produisent une sortie de script identique. Choisissez celle qui correspond à votre plateforme d'intelligence artificielle. Consultez [`skills/README.md`](skills/README.md) pour des instructions d'utilisation détaillées.
+Les deux compétences suivent les mêmes conventions de référentiel et produisent une sortie de script identique. Choisissez celle qui correspond à votre plateforme d'intelligence artificielle. Consultez [`skills/README.md`](https://github.com/swiftDialog/demo/blob/main/skills/README.md) pour des instructions d'utilisation détaillées.
 
 Ce sont des ensembles de compétences pour les assistants IA, et non des démonstrations fonctionnelles intégrées à la suite.
 
 ## Plateforme de développement assistée par l'intelligence artificielle
 
-Après avoir exploré la version de démonstration et compris les fonctionnalités de swiftDialog, utilisez le répertoire [`playground/`](playground/)] pour créer vos propres scripts personnalisés avec l'aide de l'intelligence artificielle. L'environnement de développement inclut un guide détaillé, étape par étape, qui vous explique comment :
+Après avoir exploré la version de démonstration et compris les fonctionnalités de swiftDialog, utilisez le répertoire [`playground/`](https://github.com/swiftDialog/demo/tree/main/playground/) pour créer vos propres scripts personnalisés avec l'aide de l'intelligence artificielle. L'environnement de développement inclut un guide détaillé, étape par étape, qui vous explique comment :
 
 - Utilisez les assistants d'IA (Claude, Copilot) grâce aux fonctionnalités intégrées
 - Choisissez le niveau de fonctionnalité adapté à votre flux de travail (dialogues de base → formulaires → mises à jour de progression → mode d'inspection).
 - Suivez des scénarios concrets et détaillés, avec des instructions précises et des exemples des interactions attendues avec l'IA
 - Créez des scripts prêts à être utilisés en production pour les tâches d'administration Mac (intégration, conformité, déploiement, surveillance, confirmation des actions destructrices).
 
-**Commencez ici :** [`playground/README.md`](playground/README.md) — Votre espace de travail pour le développement rapide de scripts swiftDialog assisté par l'IA.
+**Commencez ici :** [`playground/README.md`](https://github.com/swiftDialog/demo/blob/main/playground/README.md) — Votre espace de travail pour le développement rapide de scripts swiftDialog assisté par l'IA.
 
 ## Index des démonstrations
 
@@ -78,7 +78,7 @@ Après avoir exploré la version de démonstration et compris les fonctionnalit�
 - `09_checkboxes.zsh` — `--checkbox` (modificateur de nom), `--checkboxstyle` (case à cocher, interrupteur, tailles)
 - `10_list_items.zsh` — `--listitem` (état, description de l'état, symboles SF personnalisés), `--liststyle`, `--enablelistselect`, fichier de commandes (list:, listitem:, ajouter, supprimer, index).
 - `11_window_options.zsh` — `--width`, `--height`, `--big`, `--small`, `--position`, `--positionoffset`, `--moveable`, `--ontop`, `--resizable`, `--windowbuttons`, `--appearance`, `--showdockicon`, `--dockiconbadge`
-- `12_command_file.zsh` — Fichier de commandes complet : titre : , police de caractères du titre : , message : (+ajout), alignement : , icône : , icône de superposition : , transparence de l'icône : , texte du bouton 1 : , bouton 1 : , texte d'information : , zone d'information : , icône : centre/gauche
+- `12_command_file.zsh` — Visite complète du fichier de commandes : `title:`, `titlefont:`, `message:` (+append), `alignment:`, `icon:`, `overlayicon:`, `iconalpha:`, `button1text:`, `button1:`, `infotext:`, `infobox:`, `icon: centre`/`icon: left`
 - `13_notifications.zsh` — `--notification`, `--subtitle`, `--identifier`, `--remove`
 - `14_mini_presentation.zsh` — `--mini` (avec barre de progression), `--presentation` (avec liste à puces, tableau d'informations, barre de progression).
 - `15_web_video.zsh` — `--webcontent`, `--video` (raccourci YouTube), `--videocaption`, `--autoplay`
@@ -104,4 +104,4 @@ Chaque script de démonstration est autonome.
 - Certaines démonstrations d'images utilisent des images de fond d'écran du système, qui peuvent varier en fonction de la version de macOS
 - La version de démonstration 19 met désormais l'accent sur les améliorations de la version 3.1.0b4, notamment le système de navigation "cadence carousel", la refonte compacte du préréglage 3, la publication des sessions, et un exemple de fichier JSON pour la gestion des préférences.
 - Les versions 19 et 20 nécessitent **swiftDialog version 3.1.0b4 ou une version ultérieure** pour la prise en charge des fonctionnalités de synchronisation et des flux de travail structurés.
-- Consultez les notes de version de [swiftDialog v3.1.0b4](https://github.com/swiftDialog/swiftDialog/releases/tag/v3.1.0b4)] pour connaître la liste précise des fonctionnalités abordées ici.
+- Consultez les notes de version de [swiftDialog v3.1.0b4](https://github.com/swiftDialog/swiftDialog/releases/tag/v3.1.0b4) pour connaître la liste précise des fonctionnalités abordées ici.

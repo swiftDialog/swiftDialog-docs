@@ -4,7 +4,7 @@ description: Grundlegendes macOS-Update-Dialogskript mit swiftDialog
 translationSynced: 2026-11-23T00:08:34+00:00
 ---
 
-Wenn Sie eine umfassende Möglichkeit suchen, Benutzer dazu zu bewegen, ihre Version von macOS 11 oder höher zu aktualisieren, sollten Sie [Nudge](https://github.com/macadmins/nudge)] verwenden.
+Wenn Sie eine umfassende Möglichkeit suchen, Benutzer dazu zu bewegen, ihre Version von macOS 11 oder höher zu aktualisieren, sollten Sie [Nudge](https://github.com/macadmins/nudge) verwenden.
 
 Wenn Ihre Anforderungen weniger streng sind, ist dies ein grundlegendes Skript, das eine Aufforderung ausgibt, um den Benutzer zur Durchführung eines Software-Updates zu veranlassen.
 

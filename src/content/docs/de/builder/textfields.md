@@ -24,7 +24,7 @@ Die folgenden Eigenschaften können eingestellt werden
 
 #### Formatieren Sie die Ausgabe als JSON
 
-Legt das Ausgabeformat fest. Diese Eigenschaft wird mit [Kontrollkästchen](/de/builder/checkboxes/)] geteilt
+Legt das Ausgabeformat fest. Diese Eigenschaft wird mit [Kontrollkästchen](/de/builder/checkboxes/) geteilt
 
 #### Erforderlich
 

@@ -3,9 +3,9 @@ title: Text Fields
 description: Creating text input fields with various properties and validation
 ---
 
-The `--textfield` option let you specify an area where the user can enter in some text before dismissing the dialog
+The `--textfield` option lets you specify an area where the user can enter some text before dismissing the dialog.
 
-It takes a parameter as text and uses that parameter as the textfield label both in the dialog UI and in reporting output
+It takes a parameter as text and uses that parameter as the textfield label both in the dialog UI and in reporting output.
 
 The results are sent to stdout when dialog exits in the following format:
 

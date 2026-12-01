@@ -299,7 +299,7 @@ else
 fi
 ```
 
-oder in Python (dank [joncrain](https://github.com/joncrain)]).
+oder in Python (dank [joncrain](https://github.com/joncrain)).
 
 ```python
 from Foundation import NSBundle

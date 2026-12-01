@@ -28,8 +28,8 @@ swiftDialog 允许您通过使用 `--notification` 参数来发送通知。这�
 
 > #### 遗留路径（在3.1版本中已弃用）
 >
-> 拨打电话`--notification`，即使在没有`--style`的情况下，仍然有效，但会通过主模块`Dialog.app`进行路由。这种方式已被弃用，并且会向标准错误输出（stderr）发出警告。
-> In a future release, sending a notification without `--style` will default to `--style banner`.
+> 调用 `--notification` 时如果不指定 `--style`，仍可正常工作以保持向后兼容，但会通过主应用 `Dialog.app` 进行路由。此方式已弃用，并会向标准错误输出（stderr）发出警告：
+> 在未来的版本中，发送通知时如果不指定 `--style`，将默认使用 `--style banner`。
 
 为了确保系统通知的样式设置正确，请部署一个配置文件（mobileconfig），该配置文件可以预先批准相关辅助应用程序（`au.csiro.dialog.notifier.banner` 和 `au.csiro.dialog.notifier.alert`）的通知，并设置所需的通知样式。
 
@@ -51,7 +51,7 @@ dialog --notification --style alert --title "Test Notification" --message "A tes
 
 如果消息内容超过通知栏显示的长度，消息会被截断，并显示省略号 `...`，以表明内容已被截断。当用户将鼠标悬停在通知上时，通知栏的右上角会显示一个箭头，允许用户展开显示完整内容。
 
-![截图 2022-11-13 晚上 5:26:10 ](https://user-images.githubusercontent.com/3598965/201508943-f382a961-9a8e-4bc6-98a3-67925d367005.png)
+![截图 2022-11-13 晚上 5:26:10](https://user-images.githubusercontent.com/3598965/201508943-f382a961-9a8e-4bc6-98a3-67925d367005.png)
 
 ![截图 2022-11-13 晚上 5:26:15](https://user-images.githubusercontent.com/3598965/201509015-cc6591cc-5e66-4f9f-94bb-d9c0688460e9.png)
 
@@ -408,4 +408,4 @@ dialog --notification --style pseudo --title "Alert" --message "Something happen
 
 安装完成后，程序会将内置的图标替换为指定的图像。 之后，通知将使用该自定义图像作为通知图标。 `Dialog.png`
 
- ![截图 2022-11-14 上午 9:55 ](https://user-images.githubusercontent.com/3598965/201548926-669bc9e0-8257-4bb1-ac1f-0e23ff82f378.png)
+ ![截图 2022-11-14 上午 9:55](https://user-images.githubusercontent.com/3598965/201548926-669bc9e0-8257-4bb1-ac1f-0e23ff82f378.png)

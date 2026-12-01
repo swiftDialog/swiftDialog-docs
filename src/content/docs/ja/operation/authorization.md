@@ -26,19 +26,25 @@ swiftDialogは、`au.csiro.dialog`ドメインのキー名`AuthorisationKey`を�
 
 例えば、使用する秘密のフレーズが`password`である場合、このフレーズのSHA256ハッシュ値を`au.csiro.dialog`のドメインに保存します。
 
-      "AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
+"AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
 
 起動ダイアログを表示し、秘密のフレーズを指定します。
 
-      ダイアログ：キーは "password" です。
+```bash
+dialog --key "password"
+```
 
 または、環境変数`DIALOG_AUTH_KEY`を、環境設定またはスクリプトの冒頭で設定し、処理が完了したらそれを削除するようにします。毎回、値を引数として渡す代わりに、この方法がより効率的です。
 
-    export DIALOG_AUTH_KEY="password"
+```bash
+export DIALOG_AUTH_KEY="password"
 
-    ... ここでスクリプトによる処理が行われます ...
+# ... ここでスクリプトによる処理が行われます ...
 
-    DIALOG_AUTH_KEY の設定を解除します。
+unset DIALOG_AUTH_KEY
+```
 
 正しいキーを指定しない場合、ダイアログはエラーコード`30`で終了します。
 
@@ -49,7 +55,9 @@ swiftDialogは、`au.csiro.dialog`ドメインのキー名`AuthorisationKey`を�
 
 この`--checksum <YourSecretString>`引数は、特定の文字列に必要なハッシュ値を生成するための便利な方法です。同様のことは、以下の方法でも実現できます。
 
-    echo -n "私の秘密のパスフレーズ" | shasum -a 256
+```bash
+echo -n "My Secret Passphrase" | shasum -a 256
+```
 
 この方法を使用する際は、必ず`echo -n`を使用してください。 `echo`を使用すると、出力に改行が含まれ、チェックサムの値が期待される値と異なる場合があります。
 
@@ -79,7 +87,7 @@ if [[ "${checksum}" == "$(dialog --checksum ${secret})" ]]; then echo "Success";
 
 これは、生成されたチェックサムがswiftDialogによって検証されることを確認するものです。問題がなければ、`au.csiro.dialog`に対して、`AuthorisationKey = ${checksum}`の設定プロファイルを作成し、展開してください。
 
-スクリプトのロジックにおいて、引数として渡された値から変数を作成します（[Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9)]の提供による）。
+スクリプトのロジックにおいて、引数として渡された値から変数を作成します（[Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9)の提供による）。
 
 ```bash
 # read script arguments:

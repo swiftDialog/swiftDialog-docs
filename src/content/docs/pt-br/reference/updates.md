@@ -10,7 +10,7 @@ Para manter as caixas de diálogo atualizadas, existem diversas opções dispon�
 
 ## Arquivo de instalação (PKG) ou arquivo compactado (ZIP).
 
-O método mais simples é baixar o arquivo PKG ou ZIP da [página de lançamentos](https://github.com/bartreardon/Dialog-public/releases)] manualmente e instalá-lo diretamente, ou importá-lo para a sua ferramenta de gerenciamento preferida.
+O método mais simples é baixar o arquivo PKG ou ZIP da [página de lançamentos](https://github.com/bartreardon/Dialog-public/releases) manualmente e instalá-lo diretamente, ou importá-lo para a sua ferramenta de gerenciamento preferida.
 
 ## Installomator
 

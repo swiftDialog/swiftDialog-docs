@@ -147,9 +147,9 @@ e.g.
 
 リストは、その内容を変更することなく、非表示にしたり表示したりすることができます。
 
-表示する `echo "list: show`
+表示する `echo "list: show"`
 
-非表示にする`echo "list: hide`
+非表示にする`echo "list: hide"`
 
 ## リストの削除。
 

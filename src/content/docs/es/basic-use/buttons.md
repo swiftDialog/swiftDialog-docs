@@ -17,7 +17,7 @@ La etiqueta del botón predeterminado se puede modificar con una cantidad arbitr
 
 e.g. `--button1text "Enter to Continue"`
 
-![Texto del botón 1 ](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
+![Texto del botón 1](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
 
 La acción también se puede modificar utilizando la opción `--button1action`, por lo que, además de simplemente cerrar la aplicación Dialog, se puede realizar una acción
 
@@ -36,7 +36,7 @@ Aquí hay un ejemplo:
 
 `-2 "I Don't Care"`
 
-![Botón 2 No me importa ](https://user-images.githubusercontent.com/3598965/111854834-7a3e1500-8975-11eb-8b00-e77756c9a917.png)
+![Botón 2 No me importa](https://user-images.githubusercontent.com/3598965/111854834-7a3e1500-8975-11eb-8b00-e77756c9a917.png)
 
 El botón 2 no tiene ninguna otra función implementada
 

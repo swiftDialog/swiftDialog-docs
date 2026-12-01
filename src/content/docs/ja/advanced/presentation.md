@@ -44,7 +44,9 @@ translationSynced: 2026-11-23T23:01:44+00:00
 
 e.g.
 
-    デバッグ情報：これらのウィンドウのサイズに最適なサイドバー画像のサイズは、幅492.0ピクセル、高さ636.0ピクセルです。
+```text
+DEBUG: Ideal presentation sidebar image size for these window dimensions would be width:492.0, height:636.0
+```
 
 ### ウェブコンテンツ。
 

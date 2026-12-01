@@ -4,7 +4,7 @@ description: Script básico para exibir uma notificação no macOS sobre a neces
 translationSynced: 2026-11-25T11:47:14+00:00
 ---
 
-Se você deseja uma forma abrangente de incentivar as pessoas a atualizar a versão do macOS 11 ou superior, você deve usar o [Nudge](https://github.com/macadmins/nudge)].
+Se você deseja uma forma abrangente de incentivar as pessoas a atualizar a versão do macOS 11 ou superior, você deve usar o [Nudge](https://github.com/macadmins/nudge).
 
 Caso seus requisitos sejam menos específicos, este é um script básico que exibirá uma mensagem solicitando ao usuário que execute a atualização do software.
 

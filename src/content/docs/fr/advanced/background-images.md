@@ -66,7 +66,7 @@ Positionne l'image de fond dans la fenêtre. Cette fonctionnalité fonctionne le
 
 Indique à swiftDialog comment afficher l'image à l'intérieur de la boîte de dialogue
 
-`fill` Redimensionne l'image pour qu'elle remplisse toute la fenêtre. L'image sera rognée si nécessaire. `fit` Redimensionne l'image pour qu'elle s'adapte à la fenêtre, mais ne la rogne pas, ce qui peut entraîner des bandes noires sur les zones non transparentes (si l'image source est au format PNG).
+`fill` redimensionne l'image pour qu'elle remplisse toute la fenêtre. L'image sera rognée si nécessaire. `fit` redimensionne l'image pour qu'elle s'adapte à la fenêtre, mais ne la rogne pas, ce qui peut entraîner des bandes noires sur les zones non transparentes (si l'image source est au format PNG).
 
 Par défaut, la valeur est `none`, ce qui affiche l'image à sa résolution réelle
 

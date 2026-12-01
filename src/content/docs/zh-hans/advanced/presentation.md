@@ -44,7 +44,9 @@ translationSynced: 2026-11-25T05:30:56+00:00
 
 e.g.
 
-    调试信息：对于这些窗口尺寸，侧边栏图片的理想尺寸应为：宽度 492.0 像素，高度 636.0 像素。
+```text
+DEBUG: Ideal presentation sidebar image size for these window dimensions would be width:492.0, height:636.0
+```
 
 ### 网页内容
 

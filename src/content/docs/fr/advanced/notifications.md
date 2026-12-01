@@ -26,10 +26,10 @@ Il existe un argument supplémentaire `--subtitle` qui permet d'ajouter un sous-
 
 Le comportement par défaut lorsque `--style` est omis dépend des paramètres de notification du système configurés pour l'application.
 
-> #### Chemin d'accès obsolète (déprécié dans la version 3.1)
+> #### Réglage obsolète (déprécié dans la version 3.1)
 >
-> Appeler `--notification` **sans** `--style` fonctionne toujours pour assurer la compatibilité ascendante, mais le trafic est acheminé via le groupe principal `Dialog.app`. Ce chemin est obsolète et générera un avertissement sur la sortie d'erreur standard :
-> Dans une prochaine version, l'envoi d'une notification sans [`--style`] se fera par défaut par [`--style banner`].
+> Appeler `--notification` **sans** `--style` fonctionne toujours pour assurer la compatibilité avec les versions précédentes, mais les notifications seront affichées via l'application principale `Dialog.app`. Ce mode de fonctionnement est obsolète et générera un avertissement sur la sortie d'erreur standard :
+> Dans une prochaine version, l'envoi d'une notification sans `--style` se fera par défaut par `--style banner`.
 
 Pour garantir que les types de style soient correctement configurés pour les notifications système, déployez un fichier de configuration mobile (mobileconfig) qui pré-approuve les notifications pour les applications auxiliaires concernées (`au.csiro.dialog.notifier.banner` et `au.csiro.dialog.notifier.alert`) et qui définit le style de notification souhaité.
 
@@ -207,7 +207,7 @@ Les notifications simulées affichent un horodatage indiquant "maintenant" à c�
 
 ### Identifiants et suppression
 
-Les notifications simulées permettent de cibler précisément les éléments à supprimer `--identifier`.
+L'argument `--identifier` permet de cibler précisément les notifications simulées à supprimer.
 
 ```bash
 # Send a pseudo notification with an identifier
@@ -240,12 +240,12 @@ Lors du déploiement de swiftDialog via une solution de gestion des appareils mo
 
 ### Identifiants de paquets
 
-| Version | Identifiant du paquet | Notes : |
+| Version | Identifiant du paquet | Notes |
 |---|---|---|
 | Versions 2.2.1 et antérieures | `au.bartreardon.dialog` | Héritage |
 | v2.3 – v3.0 | `au.csiro.dialog` | Paquet d'application principal |
-| Version 3.1 et suivantes (style de bannière). | `au.csiro.dialog.notifier.banner` | `Dialog Banner` assistant |
-| Version 3.1 et suivantes (style d'alerte). | `au.csiro.dialog.notifier.alert` | `Dialog Alert` assistant |
+| Version 3.1 et suivantes (style de bannière) | `au.csiro.dialog.notifier.banner` | Assistant `Dialog Banner` |
+| Version 3.1 et suivantes (style d'alerte) | `au.csiro.dialog.notifier.alert` | Assistant `Dialog Alert` |
 
 > Pour vérifier les identifiants de paquet exacts d'une version installée, exécutez la commande suivante :
 > ```bash
@@ -253,7 +253,7 @@ Lors du déploiement de swiftDialog via une solution de gestion des appareils mo
 > defaults read "/Library/Application Support/Dialog/Dialog.app/Contents/Helpers/Dialog Alert.app/Contents/Info.plist" CFBundleIdentifier
 > ```
 
-Si vous avez une installation combinée, vous pouvez inclure plusieurs entrées de groupe dans le même profil. Un exemple de charge utile pour les notifications de type bannière pourrait ressembler à ceci :
+Si vous avez une installation combinée, vous pouvez inclure plusieurs entrées de groupe dans le même profil. Un exemple de Payload pour les notifications de type bannière pourrait ressembler à ceci :
 
 ```xml
 <key>PayloadContent</key>
@@ -383,7 +383,7 @@ Les notifications utiliseront l'icône par défaut de swiftDialog. Si vous souha
 
  - #### Générer une image
 
-   Vous pouvez générer une image à partir de l'application d'auto-service de vos fournisseurs de solutions de gestion des appareils mobiles (MDM) en utilisant la commande `sips`. Par exemple :
+   Vous pouvez générer une image à partir de l'application Self Service de vos fournisseurs de solutions de gestion des appareils mobiles (MDM) en utilisant la commande `sips`. Par exemple :
 
     ##### Kandji
 
@@ -404,7 +404,7 @@ Les notifications utiliseront l'icône par défaut de swiftDialog. Si vous souha
 ### Étapes
 
   1. Copiez l'image de l'icône de remplacement dans le dossier `/Library/Application Support/Dialog/Dialog.png` (respectez la casse).
-  2. Installez swiftDialog à partir du paquet d'installation .pkg.
+  2. Installez swiftDialog à partir du paquet d'installation `.pkg`.
 
 Une fois le fichier de remplacement `Dialog.png` mis en place, le paquet d'installation remplacera l'icône intégrée par l'image spécifiée. Les notifications utiliseront alors cette image personnalisée comme icône.
 

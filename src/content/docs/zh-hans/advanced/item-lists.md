@@ -147,9 +147,9 @@ e.g.
 
 列表可以被命令隐藏或显示，而不会影响列表的内容。
 
-显示 `echo "list: show`
+显示 `echo "list: show"`
 
-隐藏 `echo "list: hide`
+隐藏 `echo "list: hide"`
 
 ## 删除列表
 

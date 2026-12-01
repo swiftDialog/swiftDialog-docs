@@ -4,7 +4,7 @@ description: SwiftDialogを使用して、macOSの基本的なアップデート
 translationSynced: 2026-11-23T23:38:46+00:00
 ---
 
-macOS 11 以降のバージョンをユーザーにアップデートするように促すための包括的な方法をお探しなら、[Nudge](https://github.com/macadmins/nudge)]をご利用ください。
+macOS 11 以降のバージョンをユーザーにアップデートするように促すための包括的な方法をお探しなら、[Nudge](https://github.com/macadmins/nudge)をご利用ください。
 
 もし、お客様の要件がそれほど厳格でない場合は、この基本的なスクリプトを使用することで、ソフトウェアのアップデートを促すメッセージが表示されます。
 

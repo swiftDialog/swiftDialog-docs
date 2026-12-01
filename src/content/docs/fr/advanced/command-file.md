@@ -14,7 +14,7 @@ Le processus swiftDialog doit être lancé en arrière-plan afin de permettre l'
 /usr/local/bin/dialog & sleep 0.1
 ```
 
-Le système `sleep 0.1` accorde 100 millisecondes à swiftDialog pour son initialisation avant l'envoi de la première commande.
+La commande `sleep 0.1` accorde 100 millisecondes à swiftDialog pour son initialisation avant l'envoi de la première commande.
 
 Le chemin d'accès par défaut au fichier de commandes est `/var/tmp/dialog.log`. Un chemin personnalisé peut être défini à l'aide de l'argument `--commandfile` :
 
@@ -22,7 +22,7 @@ Le chemin d'accès par défaut au fichier de commandes est `/var/tmp/dialog.log`
 dialog --commandfile /var/tmp/my.log
 ```
 
-Envoyer les commandes en utilisant :
+Les commandes sont envoyées en utilisant :
 
 ```sh
 echo "<command>: <value>" >> /var/tmp/dialog.log
@@ -37,7 +37,7 @@ echo "<command>: <value>" >> /var/tmp/dialog.log
 | `title: <text>` | Mettre à jour le titre de la boîte de dialogue |
 | `title: none` | Masquer la zone de titre |
 | `titlefont: <params>` | Mettre à jour les propriétés de la police du titre. Accepte des paires séparées par des espaces : `key=value`, `size=<float>`, `weight=<value>`, `colour=<color\|hex>`, `name=<fontname>`, `shadow=<bool>` |
-| `message: <text>` | Remplacez le contenu du message. Prise en charge du format Markdown. |
+| `message: <text>` | Remplacer le contenu du message. Prise en charge du format Markdown. |
 | `message: + <text>` | Ajouter le contenu à la fin du message existant (insère un retour à la ligne avant le nouveau contenu). |
 | `message: /path/to/file.md` | Charger le contenu du message à partir d'un fichier Markdown local |
 | `alignment: [left\|center\|right]` | Définir l'alignement du texte du message |
@@ -50,8 +50,8 @@ echo "<command>: <value>" >> /var/tmp/dialog.log
 |---|---|
 | `icon: <path\|url\|SF Symbol>` | Modifier l'icône affichée |
 | `icon: none` | Masquer l'icône |
-| `icon: centre` / `icon: center` | Déplacez l'icône vers le centre |
-| `icon: left` / `icon: default` | Déplacez l'icône vers sa position par défaut, à gauche |
+| `icon: centre` / `icon: center` | Déplacer l'icône vers le centre |
+| `icon: left` / `icon: default` | Déplacer l'icône vers sa position par défaut, à gauche |
 | `icon: size: <num>` | Modifier la taille de l'icône |
 | `iconalpha: <float>` | Définir l'opacité de l'icône (0.0 : transparent → 1.0 : opaque). |
 | `overlayicon: <path\|url\|SF Symbol>` | Définir l'icône de superposition |
@@ -64,11 +64,11 @@ echo "<command>: <value>" >> /var/tmp/dialog.log
 | Commande | Description |
 |---|---|
 | `bannerimage: <path\|url>` | Définir l'image de bannière |
-| `bannerimage: none` | Supprimez l'image de bannière |
+| `bannerimage: none` | Supprimer l'image de bannière |
 | `bannertext: enable` | Afficher le titre comme texte de bannière (la couleur de la police est définie sur blanc). |
 | `bannertext: disable` | Restaurer l'apparence par défaut du titre |
 | `bannertext: shadow` | Activer l'effet d'ombre portée pour le texte du titre de la bannière |
-| `bannertext: <text>` | Définissez le texte du titre de la bannière et activez le mode de texte pour la bannière |
+| `bannertext: <text>` | Définir le texte du titre de la bannière et activer le mode texte pour la bannière |
 
 ---
 
@@ -76,14 +76,14 @@ echo "<command>: <value>" >> /var/tmp/dialog.log
 
 | Commande | Description |
 |---|---|
-| `image: <path\|url>` | Afficher une image (l'ajouter à la diapositive si une image est déjà affichée). |
+| `image: <path\|url>` | Afficher une image (l'ajouter au carrousel si une image est déjà affichée). |
 | `image: show` | Afficher l'image actuelle |
 | `image: hide` | Masquer l'image actuelle |
 | `image: clear` | Supprimer toutes les images |
-| `imagecaption: <text>` | Placez la légende sous l'image affichée |
+| `imagecaption: <text>` | Placer la légende sous l'image affichée |
 | `video: <path\|url>` | Afficher une vidéo. Prend en charge les raccourcis `youtube=<id>` et `vimeo=<id>`. |
 | `video: none` | Supprimer la vidéo |
-| `webcontent: <url>` | Chargez une URL dans la zone de contenu web |
+| `webcontent: <url>` | Charger une URL dans la zone de contenu web |
 | `webcontent: none` | Supprimer le contenu web |
 
 ---
@@ -110,8 +110,8 @@ echo "<command>: <value>" >> /var/tmp/dialog.log
 
 | Commande | Description |
 |---|---|
-| `infobox: <text>` | Remplacez le contenu de la boîte d'informations. Le format Markdown est pris en charge. |
-| `infobox: + <text>` | Ajouter le contenu suivant à la boîte d'information existante |
+| `infobox: <text>` | Remplacer le contenu de la boîte d'informations. Le format Markdown est pris en charge. |
+| `infobox: + <text>` | Ajouter le contenu suivant à la boîte d'informations existante |
 | `infobox: /path/to/file.md` | Charger le contenu de la boîte d'informations à partir d'un fichier Markdown local |
 
 ---
@@ -120,11 +120,11 @@ echo "<command>: <value>" >> /var/tmp/dialog.log
 
 | Commande | Description |
 |---|---|
-| `progress: <int>` | Définissez la barre de progression à une valeur spécifique correspondant à une étape |
-| `progress: increment` | Incrémentez la barre de progression d'une étape |
-| `progress: increment <n>` | Incrémentez la barre de progression de `n` étapes |
-| `progress: complete` | Définissez la barre de progression à sa valeur maximale |
-| `progress: reset` / `progress: indeterminate` | Réinitialisez la barre de progression en mode indéterminé |
+| `progress: <int>` | Définir la barre de progression à une valeur spécifique correspondant à une étape |
+| `progress: increment` | Incrémenter la barre de progression d'un cran |
+| `progress: increment <n>` | Incrémenter la barre de progression de `n` crans |
+| `progress: complete` | Régler la barre de progression à sa valeur maximale |
+| `progress: reset` / `progress: indeterminate` | Réinitialiser la barre de progression en mode indéterminé |
 | `progress: show` / `progress: enable` / `progress: create` | Afficher la barre de progression |
 | `progress: hide` / `progress: disable` / `progress: delete` / `progress: remove` | Masquer la barre de progression |
 | `progresstext: <text>` | Mettre à jour le libellé situé sous la barre de progression |
@@ -135,7 +135,7 @@ echo "<command>: <value>" >> /var/tmp/dialog.log
 
 | Commande | Description |
 |---|---|
-| `list: <csv>` | Remplacez la liste par de nouveaux éléments séparés par des virgules |
+| `list: <csv>` | Remplacer la liste par de nouveaux éléments séparés par des virgules |
 | `list: clear` | Effacer tous les éléments de la liste et masquer la liste |
 | `list: show` | Afficher la liste |
 | `list: hide` | Masquer la liste sans effacer son contenu |
@@ -169,7 +169,7 @@ echo "listitem: title: My Item, delete:" >> /var/tmp/dialog.log
 echo "listitem: index: 0, delete:" >> /var/tmp/dialog.log
 ```
 
-**Propriétés disponibles `listitem` :**
+**Propriétés disponibles de `listitem` :**
 
 | Propriété | Description |
 |---|---|
@@ -178,7 +178,7 @@ echo "listitem: index: 0, delete:" >> /var/tmp/dialog.log
 | `subtitle: <text>` | Définir le sous-titre de l'article |
 | `icon: <path\|url\|SF Symbol>` | Définir l'icône de l'élément |
 | `iconalpha: <float>` | Définir l'opacité de l'icône de l'élément |
-| `status: <status>` | Définissez l'icône de statut. Choisissez parmi `wait`, `success`, `fail`, `error`, `pending`, `progress`, ou un nom de symbole SF (facultativement avec un suffixe de couleur, par exemple `lock.shield.fill-green`). |
+| `status: <status>` | Définir l'icône de statut. Choisissez parmi `wait`, `success`, `fail`, `error`, `pending`, `progress`, ou un nom de symbole SF (facultativement avec un suffixe de couleur, par exemple `lock.shield.fill-green`). |
 | `statustext: <text>` | Définir le texte de l'étiquette de statut |
 | `progress: <float>` | Définir une valeur de progression intégrée (affiche un statut de type "progression"). |
 | `action: <url>` | URL à ouvrir lorsque l'élément est cliqué |
@@ -201,7 +201,7 @@ echo "listitem: index: 0, delete:" >> /var/tmp/dialog.log
 |---|---|
 | `width: <num>` | Modifier la largeur de la fenêtre |
 | `height: <num>` | Modifier la hauteur de la fenêtre |
-| `position: <position>` | Déplacez la fenêtre. Choisissez parmi les options suivantes : `top`, `bottom`, `left`, `right`, `centre`, ou une combinaison de celles-ci (par exemple, `topright`). |
+| `position: <position>` | Déplacer la fenêtre. Choisissez parmi les options suivantes : `top`, `bottom`, `left`, `right`, `centre`, ou une combinaison de celles-ci (par exemple, `topright`). |
 
 ---
 
@@ -209,13 +209,13 @@ echo "listitem: index: 0, delete:" >> /var/tmp/dialog.log
 
 | Commande | Description |
 |---|---|
-| `activate:` | Amenez la fenêtre de dialogue au premier plan |
+| `activate:` | Amener la fenêtre de dialogue au premier plan |
 | `show:` | Rendre la fenêtre de dialogue visible |
 | `hide:` | Masquer la fenêtre de dialogue |
 | `minimize:` / `minimise:` | Réduire la fenêtre de dialogue à la barre des applications |
 | `maximize:` / `maximise:` | Restaurer une fenêtre de dialogue minimisée |
 | `blurscreen: enable` | Activer l'effet de flou d'écran |
-| `blurscreen: disable` | Désactivez l'effet de flou d'écran |
+| `blurscreen: disable` | Désactiver l'effet de flou d'écran |
 
 ---
 

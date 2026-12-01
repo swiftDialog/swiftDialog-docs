@@ -42,7 +42,7 @@ Consulte [Título](/es/basic-use/title) y [Mensaje](/es/basic-use/message) para 
 | `--hideicon` | `-h` | Ocultar el icono para ampliar el área de texto |
 | `--centreicon` / `--centericon` | | Mover el icono para que quede centrado entre el título y el mensaje |
 
-Consulte [Icono](/es/basic-use/icon)] para obtener más detalles.
+Consulte [Icono](/es/basic-use/icon) para obtener más detalles.
 
 ---
 
@@ -87,7 +87,7 @@ Consulte [Imágenes de banners](/es/advanced/banner-images) e [Imágenes de fond
 | `--buttontextsize <num>` | | Tamaño de fuente de la etiqueta del botón |
 | `--quitoninfo` | | Cerrar el cuadro de diálogo cuando se selecciona el botón de información |
 
-Consulte [Botones](/es/basic-use/buttons)] para obtener más detalles.
+Consulte [Botones](/es/basic-use/buttons) para obtener más detalles.
 
 ---
 
@@ -99,7 +99,7 @@ Consulte [Botones](/es/basic-use/buttons)] para obtener más detalles.
 | `--previousbuttontext <text>` | | Etiqueta para el botón "Anterior" del flujo de trabajo (por defecto: `Previous`). |
 | `--onadvance <command>` | | Comando de shell que se ejecuta al avanzar entre las páginas del flujo de trabajo <br> (la entrada se proporciona a través de la entrada estándar; un código de salida diferente de cero impide el avance). |
 
-Consulte [Flujo de trabajo](/es/advanced/workflows)] para obtener más detalles.
+Consulte [Flujo de trabajo](/es/advanced/workflows) para obtener más detalles.
 
 ---
 
@@ -139,7 +139,7 @@ Consulte [Imágenes](/es/basic-use/images), [Vídeo](/es/basic-use/video) y [Con
 | `--infobox <text>` | | Mostrar texto (se admite formato Markdown) debajo del icono |
 | `--infoboxwidth <num>` | | Establezca el ancho del cuadro de información de forma independiente al tamaño del icono |
 
-Consulte [la caja de información](/es/advanced/info-box)] para obtener más detalles.
+Consulte [la caja de información](/es/advanced/info-box) para obtener más detalles.
 
 ---
 
@@ -157,7 +157,7 @@ Consulte [la caja de información](/es/advanced/info-box)] para obtener más det
 | `--selectstyle` | | Estilo para la lista desplegable |
 | `--selectitem <json>` | | Defina un elemento de una lista seleccionable utilizando la sintaxis de objeto JSON |
 
-Consulte las secciones de "Campos de texto" ](/es/advanced/textfields), "Casillas de verificación" ](/es/advanced/checkboxes) y "Listas desplegables" ](/es/advanced/select-lists) para obtener más detalles.
+Consulte [Campos de texto](/es/advanced/textfields), [Casillas de verificación](/es/advanced/checkboxes) y [Listas desplegables](/es/advanced/select-lists) para obtener más detalles.
 
 ### Configuración JSON para argumentos individuales
 
@@ -187,7 +187,7 @@ Consulte las páginas de documentación individuales para obtener información d
 | `--liststyle [expanded\|compact]` | | Espaciado vertical entre las filas de la lista |
 | `--enablelistselect` | | Permitir la selección de elementos de la lista; la selección realizada se devuelve al salir |
 
-Consulte [Listas de elementos](/es/advanced/item-lists)] para obtener más detalles.
+Consulte [Listas de elementos](/es/advanced/item-lists) para obtener más detalles.
 
 ---
 
@@ -201,7 +201,7 @@ Consulte [Listas de elementos](/es/advanced/item-lists)] para obtener más detal
 | `--progress [<int>]` | | Mostrar una barra de progreso con el número de pasos especificado |
 | `--progresstext <text>` | | Texto inicial que se muestra debajo de la barra de progreso |
 
-Consulte [Temporizador y progreso](/es/advanced/timer-progress)] para obtener más detalles.
+Consulte [Temporizador y progreso](/es/advanced/timer-progress) para obtener más detalles.
 
 ---
 
@@ -251,7 +251,7 @@ Consulte [Pantalla completa](/es/advanced/full-screen) y [Presentación](/es/adv
 | `--remove` | | Elimine la notificación que coincida con el elemento `--identifier` |
 | `--enablenotificationsounds` | | Activar los sonidos de notificación |
 
-Consulte [Notificaciones](/es/advanced/notifications)] para obtener más detalles.
+Consulte [Notificaciones](/es/advanced/notifications) para obtener más detalles.
 
 ---
 
@@ -294,7 +294,7 @@ Consulte el [archivo de comandos](/es/advanced/command-file) para más detalles.
 | `--jsonstring <text>` | | Cargar la configuración del diálogo desde una cadena JSON |
 | `--json` | `-j` | Los resultados se muestran en formato JSON |
 
-Consulte [la configuración JSON](/es/advanced/json-configuration)] para obtener más detalles.
+Consulte [la configuración JSON](/es/advanced/json-configuration) para obtener más detalles.
 
 ---
 
@@ -317,7 +317,7 @@ Consulte [la configuración JSON](/es/advanced/json-configuration)] para obtener
 | `--key <string>` | `-k` | Se requiere una clave de autenticación para iniciar el diálogo |
 | `--checksum <string>` | | Generar un hash SHA256 (para su uso con `--key`). |
 
-Consulte [Autorización](/es/operation/authorization)] para obtener más detalles.
+Consulte [Autorización](/es/operation/authorization) para obtener más detalles.
 
 ---
 
@@ -327,7 +327,7 @@ Consulte [Autorización](/es/operation/authorization)] para obtener más detalle
 |---|---|---|
 | `--loginwindow` | | Mostrar el diálogo en la ventana de inicio de sesión (requiere un LaunchAgent adecuado). |
 
-Consulte [la ventana de inicio de sesión](/es/operation/login-window)] para obtener más detalles.
+Consulte [la ventana de inicio de sesión](/es/operation/login-window) para obtener más detalles.
 
 ---
 
@@ -340,7 +340,7 @@ Consulte [la ventana de inicio de sesión](/es/operation/login-window)] para obt
 | `--inspect-schema <file>` | | Especificar el esquema para el modo de inspección |
 | `--schema-validate <file>` | | Validar una configuración frente a un esquema |
 
-Consulte [Modo de inspección](/es/advanced/inspect-mode)] para obtener más detalles.
+Consulte [Modo de inspección](/es/advanced/inspect-mode) para obtener más detalles.
 
 ---
 
@@ -358,4 +358,4 @@ Consulte [Modo de inspección](/es/advanced/inspect-mode)] para obtener más det
 | `--builder` | | Iniciar la interfaz de usuario del kit de construcción |
 | `--jh` | `-jh` | Activar el modo de compatibilidad de jamfHelper |
 
-Consulte [Builder](/es/reference/builder)] para obtener más detalles.
+Consulte [Builder](/es/reference/builder) para obtener más detalles.

@@ -22,23 +22,29 @@ La clé d'autorisation est un moyen de prévenir l'utilisation non autorisée de
 
 ### Comment ça fonctionne
 
-swiftDialog vérifiera le `au.csiro.dialog` domaine pour le nom de la clé `AuthorisationKey`. La valeur de la clé doit être un hachage SHA256 d'une phrase secrète. Si cette valeur est présente, elle doit correspondre à la valeur attendue, sinon swiftDialog ne démarrera pas.
+swiftDialog cherchera dans le domaine de préférences `au.csiro.dialog` une clé `AuthorisationKey`. La valeur de la clé doit être un hachage SHA256 d'une phrase secrète. Si cette valeur est présente, elle doit correspondre à la valeur attendue, sinon swiftDialog ne démarrera pas.
 
 Par exemple, si la phrase secrète à utiliser est `password`, alors enregistrez le hachage SHA256 de cette phrase dans le domaine `au.csiro.dialog` :
 
-      "AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
+"AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
 
 Ouvrir la fenêtre de dialogue et spécifier la phrase secrète :
 
-      dialogue --clé "mot de passe"
+```bash
+dialog --key "password"
+```
 
 Alternativement, vous pouvez définir une variable d'environnement `DIALOG_AUTH_KEY` dans votre environnement ou au début de votre script, puis la supprimer une fois que vous avez terminé, plutôt que de passer la valeur comme argument à chaque fois.
 
-    export DIALOG_AUTH_KEY="password"
+```bash
+export DIALOG_AUTH_KEY="password"
 
-    ... traitement automatisé ici...
+# ... traitement automatisé ici...
 
-    Supprimer la variable DIALOG_AUTH_KEY
+unset DIALOG_AUTH_KEY
+```
 
 Si la clé correcte n'est pas spécifiée, la boîte de dialogue se fermera avec le code de sortie `30`
 
@@ -49,7 +55,9 @@ Lorsque l'autorisation est accordée avec succès, swiftDialog s'exécutera et u
 
 L'argument `--checksum <YourSecretString>` est un moyen pratique de générer le hachage requis pour une chaîne de caractères spécifique. Vous pouvez obtenir le même résultat avec :
 
-    echo -n "Mon mot de passe secret" | shasum -a 256
+```bash
+echo -n "My Secret Passphrase" | shasum -a 256
+```
 
 Assurez-vous d'utiliser `echo -n` si vous utilisez cette méthode. L'utilisation de `echo` inclura un saut de ligne dans la sortie, et la somme de contrôle sera différente de ce que vous attendez
 
@@ -79,7 +87,7 @@ if [[ "${checksum}" == "$(dialog --checksum ${secret})" ]]; then echo "Success";
 
 Ceci permet de vérifier que la somme de contrôle générée sera validée par swiftDialog. Si tout se passe bien, créez un profil de configuration pour `au.csiro.dialog` avec `AuthorisationKey = ${checksum}`, puis déployez-le.
 
-Pour la logique de votre script, créez une variable à partir d'un argument transmis (grâce à [Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9)]).
+Pour la logique de votre script, créez une variable à partir d'un argument transmis (merci à [Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9)).
 
 ```bash
 # read script arguments:

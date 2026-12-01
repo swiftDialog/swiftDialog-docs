@@ -44,7 +44,9 @@ Starten Sie den Präsentationsmodus mit `--debug`, und eine empfohlene Bildgrö�
 
 e.g.
 
-    DEBUG: Die ideale Größe für das Seitenbild in der Seitenleiste bei diesen Fensterabmessungen wäre: Breite: 492,0, Höhe: 636,0
+```text
+DEBUG: Ideal presentation sidebar image size for these window dimensions would be width:492.0, height:636.0
+```
 
 ### Web-Inhalte
 

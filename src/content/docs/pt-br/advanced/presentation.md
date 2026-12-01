@@ -44,7 +44,9 @@ Execute o modo de apresentação com `--debug` e, após fechar a janela de diál
 
 e.g.
 
-    DEBUG: O tamanho ideal da imagem da barra lateral para esta dimensão da janela seria: largura: 492,0 e altura: 636,0
+```text
+DEBUG: Ideal presentation sidebar image size for these window dimensions would be width:492.0, height:636.0
+```
 
 ### Conteúdo da web
 

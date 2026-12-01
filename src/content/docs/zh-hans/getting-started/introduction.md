@@ -10,7 +10,7 @@ translationSynced: 2026-11-25T04:50:42+00:00
 
 swiftDialog 的设计目的是作为一个辅助工具，供 macOS 管理员通过脚本使用。它能够弹出一个对话框，向用户展示信息，并报告用户所采取的操作。这些信息随后可以用于进一步的脚本处理，或者仅仅用于显示某些信息。
 
-swiftDialog 可以通过命令行接收输入，并接受一个或多个命令行选项](/zh-hans/advanced/command-line-options/)，用于告诉 swiftDialog 要显示什么内容以及如何显示。
+swiftDialog 可以通过命令行接收输入，并接受一个或多个[命令行选项](/zh-hans/advanced/command-line-options/)，用于告诉 swiftDialog 要显示什么内容以及如何显示。
 
 有很多可供选择的选项，可以用来定制您想要显示的内容。这些选项范围从非常简单的信息展示，到更复杂的处理功能，包括文本输入、下拉列表、图像显示等等。
 
@@ -18,7 +18,7 @@ swiftDialog 可以通过命令行接收输入，并接受一个或多个命令�
 
 从 [releases](https://github.com/swiftDialog/swiftDialog/releases) 页面获取的 **.pkg** 安装程序会将 swiftDialog 安装到 `/usr/local/bin/dialog`，该路径通常也在 macOS 的默认 `$PATH` 中。
 
-要从你的脚本中调用对话，你可以使用完整的路径，或者依赖于 $PATH。
+要从你的脚本中调用对话，你可以使用完整的路径，或者依赖于 `$PATH`。
 
 ```bash
 $ dialog --title ...

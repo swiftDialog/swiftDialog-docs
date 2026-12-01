@@ -10,16 +10,20 @@ swiftDialogには、ホストに関する固有の情報が自動的に入力さ
 
 含まれる変数は以下の通りです。
 
-    {computername} - コンピュータのホスト名
-{computermodel} - コンピュータモデル（例："Mac mini (2023)"）
-{serialnumber} - シリアル番号
-{username} - 現在のユーザー名（例：`johndoe`）
-{userfullname} - フルネーム（例：`John Doe`）
-{osversion} - macOSバージョン（例：`14.4.1`）
-{osname} - macOS名（例：`Sonoma`）
+| 変数 | 説明 |
+| --- | --- |
+| `{computername}` | コンピュータのホスト名 |
+| `{computermodel}` | コンピュータモデル（例："Mac mini (2023)"） |
+| `{serialnumber}` | シリアル番号 |
+| `{username}` | 現在のユーザー名（例：`johndoe`） |
+| `{userfullname}` | フルネーム（例：`John Doe`） |
+| `{osversion}` | macOSバージョン（例：`14.4.1`） |
+| `{osname}` | macOS名（例：`Sonoma`） |
 
 同様に、環境変数もこの方法でアクセス可能です。
 
-    ダイアログボックスを表示します。アイコンはコンピュータ、タイトルは「{computermodel}」、メッセージは「{osname} {osversion}を実行中」、表示スタイルは中央寄せです。
+```bash
+dialog --icon computer --title "{computermodel}" --message "Running {osname} {osversion}" --style centred
+```
 
 <img width="350" src="https://github.com/swiftDialog/swiftDialog/assets/3598965/84c41296-8571-4a7b-b9a0-54359465561f">

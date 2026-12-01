@@ -7,7 +7,7 @@ translationSynced: 2026-11-23T03:32:02+00:00
 
 # Mode d'inspection de swiftDialog
 
-Le mode d'inspection de swiftDialog est une nouvelle fonctionnalité intégrée qui permet un suivi en temps réel au sein du système de fichiers macOS. Il surveille l'état du système de fichiers (en utilisant l'API FSEvents d'Apple) tout en surveillant les installations d'applications et en examinant les dossiers de cache, les fichiers et le contenu des fichiers plist, afin de visualiser les contrôles de conformité. Cette fonctionnalité est spécialement conçue pour être utilisée lors de l'inscription des appareils, du déploiement des logiciels et des audits de conformité, offrant aux utilisateurs finaux une visibilité claire sur leur statut de conformité.
+Le mode d'inspection de swiftDialog est une nouvelle fonctionnalité intégrée qui permet un suivi en temps réel du système de fichiers macOS. Il surveille l'état du système de fichiers (en utilisant l'API FSEvents d'Apple) tout en surveillant les installations d'applications et en examinant les dossiers de cache, les fichiers et le contenu des fichiers plist, afin de visualiser les contrôles de conformité. Cette fonctionnalité est spécialement conçue pour être utilisée lors de l'inscription des appareils, du déploiement des logiciels et des audits de conformité, offrant aux utilisateurs finaux une visibilité claire sur leur statut de conformité.
 
 ## Aperçu
 
@@ -20,7 +20,7 @@ Le mode d'inspection surveille en permanence les chemins de fichiers et les rép
 - Plusieurs préréglages visuels pour différents scénarios
 - Validation simple basée sur un fichier plist (`bool`, `string`, `exists`).
 - Personnalisation des thèmes et de l'identité visuelle (avec certaines limitations).
-- Activer automatiquement les boutons une fois la tâche terminée
+- Activation automatique des boutons une fois la tâche terminée
 
 ## Premiers pas
 
@@ -60,7 +60,7 @@ export DIALOG_INSPECT_CONFIG="/path/to/config.json"
 
 ### Options de dialogue générales
 
-Le mode d'inspection prend désormais en charge un nouvel objet `options` dans la configuration JSON, permettant de contrôler le comportement général de la boîte de dialogue. Cela vous permet de définir directement les propriétés de la fenêtre dans la configuration de l'inspection, sans avoir besoin de passer d'arguments en ligne de commande.
+Le mode d'inspection prend en charge un nouvel objet `options` dans la configuration JSON, permettant de contrôler le comportement général de la boîte de dialogue. Cela vous permet de définir directement les propriétés de la fenêtre dans la partie de configuration du mode d'inspection, sans avoir besoin de passer d'arguments en ligne de commande.
 
 ```json
 {
@@ -111,15 +111,15 @@ Le mode d'inspection prend désormais en charge un nouvel objet `options` dans l
 | `message` | Chaîne | Non | - | Texte principal du message |
 | `icon` | Chaîne | Non | - | Chemin d'accès à l'icône ou symbole SF (par exemple, "sf=shield.fill"). |
 | `size` | Chaîne | Non | "standard" | Dimensions de la fenêtre : "compact", "standard", "large" |
-| `width` | Entier | Non | - | Largeur de fenêtre personnalisée (remplace la taille définie). |
+| `width` | Entier | Non | - | Largeur de fenêtre personnalisée (remplace les dimensions prédéfinies). |
 | `height` | Entier | Non | - | Hauteur de fenêtre personnalisée (remplace les dimensions prédéfinies). |
 | `cachePaths` | Tableau | Non | - | Répertoires à surveiller pour les téléchargements |
-| `scanInterval` | Entier | Non | 2 | Interval de numération du système de fichiers en secondes |
+| `scanInterval` | Entier | Non | 2 | Intervalle de balayage du système de fichiers en secondes |
 | `button1text` | Chaîne | Non | "OK" | Texte du bouton principal |
 | `button1disabled` | Booléen | Non | false | Désactiver le bouton principal initialement |
 | `button2text` | Chaîne | Non | "Cancel" | Texte du bouton secondaire |
 | `button2visible` | Booléen | Non | true | Afficher le bouton secondaire |
-| `autoEnableButton` | Booléen | Non | true | Bouton d'activation automatique une fois la tâche terminée |
+| `autoEnableButton` | Booléen | Non | true | Activer automatiquement le bouton une fois la tâche terminée |
 | `autoEnableButtonText` | Chaîne | Non | "OK" | Texte du bouton lorsque l'activation automatique est activée |
 | `items` | Tableau | Oui | - | Liste des éléments à vérifier |
 
@@ -265,7 +265,7 @@ Les cellules Bento se lient également automatiquement aux mêmes données : le 
 
 ## Exemples complets
 
-### Programme d'installation de base
+### Installation d'applications simple
 
 ```json
 {

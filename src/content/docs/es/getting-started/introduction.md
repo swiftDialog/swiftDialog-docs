@@ -39,13 +39,13 @@ SwiftDialog puede hacer mucho más que eso, y es recomendable que consulte la p�
 ### Características básicas
 - [Personalización del título de swiftDialog](/es/basic-use/title)
 - [Personalización de la visualización de mensajes en swiftDialog](/es/basic-use/message)
-- [Personalización de la imagen que se muestra en el área de icono de swiftDialog. ](/es/basic-use/icon)
+- [Personalización de la imagen que se muestra en el área de icono de swiftDialog.](/es/basic-use/icon)
 - [Añadir una imagen de encabezado](/es/advanced/banner-images)
 - [Personalización de los botones y su comportamiento](/es/basic-use/buttons)
 
 ### Características avanzadas
 - [Recuadro de información](/es/advanced/info-box)
-- [Imágenes para banners ](/es/advanced/banner-images)
+- [Imágenes para banners](/es/advanced/banner-images)
 - [Mensaje de ayuda](/es/operation/help-message)
 - [Menús desplegables y botones de opción](/es/advanced/select-lists)
 - [Entrada de texto](/es/advanced/textfields)
@@ -67,4 +67,4 @@ Se puede ofrecer soporte [creando un problema](https://github.com/swiftDialog/sw
 
 ## Contacto
 
-Puede contactar al autor a través del canal #swiftdialog en el grupo de Slack de [Macadmins](https://www.macadmins.org/slack)] (nombre de usuario @bartreardon, que suele estar en el canal #anzmac). Sin embargo, le pedimos que limite las consultas de soporte o las preguntas generales al repositorio de GitHub, al menos para que podamos rastrear y resolver su problema. Gracias 😃
+Puede contactar al autor a través del canal #swiftdialog en el grupo de Slack de [Macadmins](https://www.macadmins.org/slack) (nombre de usuario @bartreardon, que suele estar en el canal #anzmac). Sin embargo, le pedimos que limite las consultas de soporte o las preguntas generales al repositorio de GitHub, al menos para que podamos rastrear y resolver su problema. Gracias 😃

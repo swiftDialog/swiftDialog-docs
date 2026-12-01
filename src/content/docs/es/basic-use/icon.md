@@ -6,7 +6,7 @@ translationSynced: 2026-11-24T22:17:11+00:00
 
 ##### Índice
  - [Uso básico](#uso-básico)
- - [Uso un poco más avanzado ](#uso-ligeramente-más-avanzado)
+ - [Uso un poco más avanzado](#uso-ligeramente-más-avanzado)
  - [Iconos integrados](#iconos-integrados)
  - [Utilizando los símbolos SF](#cómo-usar-los-símbolos-de-sf)
  - [Superposiciones de iconos](#superposiciones-de-iconos)

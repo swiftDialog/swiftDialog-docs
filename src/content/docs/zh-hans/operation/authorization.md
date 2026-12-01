@@ -26,19 +26,25 @@ swiftDialog 会检查 `au.csiro.dialog` 域中的键名 `AuthorisationKey`。键
 
 例如，如果需要使用的密钥短语是`password`，那么将该短语的SHA256哈希值存储在`au.csiro.dialog`域中。
 
-      "授权密钥" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
+"授权密钥" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
 
 启动对话框，并指定秘密短语：
 
-      对话框，键名："密码"。
+```bash
+dialog --key "password"
+```
 
 或者，您可以在您的环境设置中或脚本的开头设置一个环境变量 `DIALOG_AUTH_KEY`，然后在脚本执行完毕后将其取消设置，而不是每次都将该值作为参数传递。
 
-    export DIALOG_AUTH_KEY="password"
+```bash
+export DIALOG_AUTH_KEY="password"
 
-    ... 在此处进行脚本化处理 ...
+# ... 在此处进行脚本化处理 ...
 
-    取消设置 DIALOG_AUTH_KEY 变量。
+unset DIALOG_AUTH_KEY
+```
 
 如果未指定正确的密钥，对话框将以退出码 `30` 结束。
 
@@ -49,7 +55,9 @@ swiftDialog 会检查 `au.csiro.dialog` 域中的键名 `AuthorisationKey`。键
 
 这个方法 `--checksum <YourSecretString>` 是一种方便的方式，可以用来生成特定字符串所需的哈希值。 你也可以使用以下方法实现相同的功能：
 
-    echo -n "我的秘密密码" | shasum -a 256
+```bash
+echo -n "My Secret Passphrase" | shasum -a 256
+```
 
 请务必使用`echo -n`，如果采用此方法。使用`echo`会导致输出包含换行符，并且校验和结果可能与您期望的不同。
 

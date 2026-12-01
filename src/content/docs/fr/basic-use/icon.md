@@ -6,7 +6,7 @@ translationSynced: 2026-11-23T08:35:52+00:00
 
 ##### Table des matières
  - [Utilisation de base](#utilisation-de-base)
- - [Utilisation légèrement plus avancée ](#utilisation-légèrement-plus-avancée)
+ - [Utilisation légèrement plus avancée](#utilisation-légèrement-plus-avancée)
  - [Icônes intégrées](#icônes-intégrées)
  - [Utilisation des symboles SF](#utilisation-des-symboles-sf)
  - [Superpositions d'icônes](#superpositions-dicônes)

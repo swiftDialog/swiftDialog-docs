@@ -8,7 +8,7 @@ translationSynced: 2026-11-23T05:26:36+00:00
 
 ## Permissions insuffisantes
 
-Si vous lancez swiftDialog et que le fichier de commandes ne peut pas être enregistré, vous recevrez un message d'erreur :
+Si vous lancez swiftDialog et que l'application n'a pas les droits d'écriture sur le fichier de commandes, vous recevrez un message d'erreur :
 
 ```bash
 ERROR: Existing file at /var/tmp/dialog.log but couldn't clean.
@@ -21,11 +21,11 @@ Le fichier de commande doit être supprimé ou, à défaut, ses permissions doiv
 
 # Modifications du comportement de swiftDialog, version 3.1.1
 
-## `--alwaysreturninput` Rendements pour tous les parcours de cessation
+## `--alwaysreturninput` : retour des valeurs dans tous les cas
 
-**Ce qui a changé :** À partir de la version 3.1.1, `--alwaysreturninput` renvoie des résultats au format sélection/liste/JSON sur **tous** les chemins de sortie, et non plus seulement lorsqu'on appuie sur un bouton.
+**Ce qui a changé :** À partir de la version 3.1.1, `--alwaysreturninput` renvoie des résultats au format sélection/liste/JSON **quelle que soit** la raison de l'arrêt de l'application, et non plus seulement lorsqu'on appuie sur un bouton.
 
-**Chemins d'arrêt affectés :**
+**Cela concerne les causes d'arrêt suivantes :**
 - Fichier de commandes : quitter
 - Délai d'expiration du minuteur
 - Appuyer sur la touche pour quitter
@@ -33,11 +33,11 @@ Le fichier de commande doit être supprimé ou, à défaut, ses permissions doiv
 
 **Migration :** Les scripts qui reposent sur l'ancien comportement (qui ne renvoient de résultats qu'au moment d'une pression sur un bouton) pourraient afficher de nouveaux résultats. Veuillez vérifier votre logique de traitement si vous utilisez `--alwaysreturninput`.
 
-## `--ontop` Respecte la position de la cale
+## `--ontop` respecte la position du Dock
 
-**Ce qui a changé :** L'option `--ontop` tient désormais compte de la position de la barre des applications et positionne la fenêtre de dialogue à l'intérieur de l'écran (et non au-dessus de la barre des applications).
+**Ce qui a changé :** L'option `--ontop` tient désormais compte de la position du Dock et positionne la fenêtre de dialogue à l'intérieur du cadre de l'écran (et non au-dessus du Dock).
 
-**Impact :** Les fenêtres de dialogue ne recouvriront plus la barre d'outils lorsque `--ontop` est utilisé. Cela annule une décision délibérée prise dans une version antérieure.
+**Impact :** Les fenêtres de dialogue ne recouvriront plus le Dock lorsque `--ontop` est utilisé. Cela annule une décision délibérée prise dans une version antérieure.
 
 ## Modificateurs de sélecteur de date
 
@@ -69,20 +69,20 @@ dialog --textfield "Start Date,date"
 
 **Statut :** Corrigé dans la version 3.1.1. Utilisez les modificateurs `date` ou `time` à la place.
 
-## La commande de légende pour les images ne fonctionne pas
+## Modifier la légende des images via le fichier de commandes ne fonctionne pas
 
-**Problème :** Le fichier de commandes `imagecaption:` n'avait aucun effet car il ne faisait que écrire dans `appvars.imageCaptionArray` (utilisé une seule fois au démarrage) au lieu de `observedData.imageArray` (source réactive).
-
-**Statut :** Corrigé dans la version 3.1.1
-
-## Les en-têtes de groupe prédéfinis s'affichent incorrectement
-
-**Problème :** Les en-têtes des groupes de déploiement ("Terminé", "Installation en cours") sont affichés à une position incorrecte ou sont dupliqués.
+**Problème :** La commande `imagecaption:` du fichier de commandes n'avait aucun effet car elle ne faisait qu'écrire dans `appvars.imageCaptionArray` (utilisé une seule fois au démarrage) au lieu de `observedData.imageArray` (source réactive).
 
 **Statut :** Corrigé dans la version 3.1.1
 
-## La barre de boutons du clavier ne fonctionne pas
+## Les en-têtes de groupe du préréglage 5 s'affichent incorrectement
 
-**Problème :** `--hidedefaultkeyboardaction` ne fonctionnait pas en raison d'un problème apparu lors de la refonte de la barre d'outils.
+**Problème :** En mode d'inspection, les en-têtes des groupes ("Terminé", "Installation en cours") sont affichés à une position incorrecte ou sont dupliqués.
+
+**Statut :** Corrigé dans la version 3.1.1
+
+## Les actions de clavier de la barre de boutons ne fonctionnent pas
+
+**Problème :** `--hidedefaultkeyboardaction` ne fonctionnait pas en raison d'un problème apparu lors de la refonte de la barre de boutons.
 
 **Statut :** Corrigé dans la version 3.1.1

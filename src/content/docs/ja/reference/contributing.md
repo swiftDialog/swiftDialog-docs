@@ -25,7 +25,7 @@ translationSynced: 2026-11-23T23:41:27+00:00
 
 このプロジェクトが役立つと感じた場合、特にそれがあなたの仕事やビジネスをサポートしていると感じた場合は、ぜひ経済的なご支援をご検討ください。皆様からのご支援は、このプロジェクトの継続的な開発と維持に役立ちます。
 
-- [GitHub Sponsors ](https://github.com/sponsors/bartreardon)
+- [GitHub Sponsors](https://github.com/sponsors/bartreardon)
 - [私にコーヒーをプレゼントしてくれませんか？](https://www.buymeacoffee.com/bartreardon)
 
 このプロジェクトを商業的に利用している組織で、このプロジェクトに価値を感じている場合は、スポンサーとしてご協力いただければ幸いです。もちろん、義務ではありませんし、誰との関係にも影響はありませんが、プロジェクトの継続に役立ちます。

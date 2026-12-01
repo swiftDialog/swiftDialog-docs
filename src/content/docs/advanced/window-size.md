@@ -80,10 +80,10 @@ Styles other than `--mini` have no special attributes and the visual appearance 
 
 `centered`, `alert` and `caution` will use the value from `--title` and add it as a heading to the message area and then disable the title. This places the title underneath the centre displayed icon.
 
-    "mini" is functionally equavelent to --mini
-    "centered" will set all the options for centered content
-    "alert" sets a pre-configured dialog window 300x300 and centered content
-    "caution" and "warning" are the same as "alert" with the icon configured
+- `mini` is functionally equivalent to `--mini`
+- `centered` sets all the options for centred content
+- `alert` sets a pre-configured dialog window of 300x300 with centred content
+- `caution` and `warning` are the same as `alert`, with the icon configured
 
 Example of `dialog --style alert`:
 

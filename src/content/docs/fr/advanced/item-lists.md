@@ -4,7 +4,7 @@ description: Création de listes ordonnées dynamiques avec indicateurs de statu
 translationSynced: 2026-11-23T03:21:30+00:00
 ---
 
-Les listes d'éléments vous permettent d'afficher un nombre raisonnable d'éléments dans une liste ordonnée. Si la liste dépasse la zone visible, elle devient défilante.
+Les listes d'éléments vous permettent d'afficher un nombre raisonnable d'éléments dans une liste ordonnée. Si la liste dépasse la zone visible, elle devient déroulante.
 
 Les listes peuvent être intégrées dans une fenêtre de dialogue avec toutes les options de personnalisation existantes, à l'exception des images, qui utilisent toute la surface d'affichage du message.
 
@@ -13,7 +13,7 @@ Il existe trois façons de créer une liste d'éléments :
 
 ### 1) Ligne de commande
 
-Spécifiez une ou plusieurs `--listitem <text>` entrées comme argument de ligne de commande. La liste sera construite dans l'ordre indiqué.
+Spécifiez une ou plusieurs entrées `--listitem <text>` comme argument de ligne de commande. La liste sera construite dans l'ordre indiqué.
 
 Les icônes des éléments de liste peuvent être configurées à l'aide d'arguments de ligne de commande `--listitem "<text>,icon=<image>"`, mais si vous avez besoin d'options plus avancées, vous devez utiliser le format JSON.
 

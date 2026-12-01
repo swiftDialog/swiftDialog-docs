@@ -44,7 +44,9 @@ Run presentation mode with `--debug` and a recommended image size for the curren
 
 e.g.
 
-    DEBUG: Ideal presentation sidebar image size for these window dimensions would be width:492.0, height:636.0
+```text
+DEBUG: Ideal presentation sidebar image size for these window dimensions would be width:492.0, height:636.0
+```
 
 ### Web content
 

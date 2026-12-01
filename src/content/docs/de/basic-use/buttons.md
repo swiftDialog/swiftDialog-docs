@@ -17,7 +17,7 @@ Die Beschriftung der Standard-Schaltfläche kann mit einer beliebigen Menge an T
 
 e.g. `--button1text "Enter to Continue"`
 
-![Text für Schaltfläche 1 ](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
+![Text für Schaltfläche 1](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
 
 Die Aktion kann auch mithilfe der `--button1action`-Option angepasst werden, sodass Sie neben dem einfachen Beenden der Dialog-App auch andere Aktionen ausführen können.
 

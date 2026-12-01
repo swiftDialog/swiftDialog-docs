@@ -146,9 +146,9 @@ It is possible to add or delete items in a list with no list currently visible.
 
 List can be commanded to hide or show without affecting the contents of the list.
 
-show `echo "list: show`
+show `echo "list: show"`
 
-hide `echo "list: hide`
+hide `echo "list: hide"`
 
 ## Removing a list
 

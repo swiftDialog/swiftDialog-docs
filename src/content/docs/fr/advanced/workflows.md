@@ -106,12 +106,12 @@ dialog --jsonfile config.json --nextbuttontext "Continue" --previousbuttontext "
 
 ## Navigation hiérarchique
 
-Par défaut, les cartes de flux de travail sont consultées dans l'ordre de leur arrangement. Vous pouvez modifier ce comportement en utilisant trois propriétés facultatives, configurables pour chaque carte individuellement :
+Par défaut, les cartes de flux de travail sont affichées dans l'ordre de leur arrangement. Vous pouvez modifier ce comportement en utilisant trois propriétés facultatives, configurables pour chaque carte individuellement :
 
 | Propriété | Type | Objectif |
 |---|---|---|
-| `branch` | objet | Choisissez la carte suivante en fonction d'une valeur spécifique présente sur la carte actuelle |
-| `nextpage` | entier | Surcharge statique — accédez à cette carte `id` après "Suivant" |
+| `branch` | objet | Choisir la carte suivante en fonction d'une valeur spécifique présente sur la carte actuelle |
+| `nextpage` | entier | Surcharge statique — accéder à cette carte `id` après "Suivant" |
 | `finalpage` | booléen | Cette carte interrompt le flux de travail ; l'étape suivante devient "Terminer" |
 
 Lorsque l'utilisateur clique sur "Suivant", swiftDialog détermine la destination selon l'ordre suivant :
@@ -127,7 +127,7 @@ Le bouton "Précédent" tient compte de l'historique : il renvoie à la carte à
 
 ### Déclenchement à partir d'une liste déroulante
 
-La valeur `branch.field` correspond à la `name` (préférée) du champ, ou à sa `title`/`label`. Pour une liste déroulante, la valeur sélectionnée est comparée aux clés présentes dans `branch.map` :
+La valeur `branch.field` correspond (de préférence) au nom (`name`) du champ, ou à son titre ou son étiquette (`title`/`label`). Pour une liste déroulante, la valeur sélectionnée est comparée aux clés présentes dans `branch.map` :
 
 ```json
 {
@@ -399,7 +399,7 @@ Toute propriété standard de swiftDialog peut être utilisée dans un flux de t
 - **Avancement :** `progress`, `progresstext`
 - **Informations :** `infobox`, `helpmessage`
 - **Style** : `messagefont`, `alignment`, `bannerimage`
-- **Navigation** : `branch`, `nextpage`, `finalpage` (voir la [navigation hiérarchique](#navigation-hiérarchique)]).
+- **Navigation** : `branch`, `nextpage`, `finalpage` (voir la [navigation hiérarchique](#navigation-hiérarchique)).
 
 ### Nommage des champs de saisie
 
@@ -718,10 +718,10 @@ rm -f "$CONFIG"
 La fonctionnalité Workflow dans swiftDialog offre un moyen puissant de créer des interfaces multi-étapes, de type assistant, grâce à une configuration simple basée sur JSON. Parmi les principaux avantages, on trouve :
 
 - **Simplification des processus complexes** : Décomposez les processus complexes en étapes gérables
-- **Navigation intégrée** - Boutons "Suivant", "Précédent" et "Fin" automatiques
+- **Navigation intégrée** : Boutons "Suivant", "Précédent" et "Fin" automatiques
 - **Collecte de données** : Collectez et validez facilement les informations saisies par les utilisateurs, quel que soit le nombre d'écrans utilisés
 - **Configuration flexible** : Utilisez les paramètres par défaut globaux et les modifications spécifiques à chaque flux de travail
-- **Substitution de variables** : Permettre de référencer les valeurs des étapes précédentes du flux de travail dans les étapes suivantes
+- **Substitution de variables** : Référencez et utilisez les valeurs des étapes précédentes du flux de travail dans les étapes suivantes
 - **Aucune compétence en programmation requise** – Définissez tout dans un fichier JSON
 
 Pour plus d'informations sur les différentes options et paramètres de swiftDialog, veuillez consulter la documentation principale de swiftDialog ou utiliser `dialog --help`.

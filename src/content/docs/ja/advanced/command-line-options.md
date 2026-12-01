@@ -20,7 +20,7 @@ dialog --title "Hello" --message "World"
 |---|---|---|
 | `--title <text>` | `-t` | ダイアログのタイトルを設定します。非表示にする場合は、`none` を使用してください。 |
 | `--subtitle <text>` | | タイトル下部に表示される、補足的なテキスト。また、[通知](/ja/advanced/notifications)のサブタイトルとしても使用されます。 |
-| `--message <text>` | `-m` | ダイアログメッセージを設定します。マークダウン記法に対応しています。](/ja/basic-use/markdown) |
+| `--message <text>` | `-m` | ダイアログメッセージを設定します。[マークダウン記法](/ja/basic-use/markdown)に対応しています。 |
 | `--messagealignment [left\|centre\|right]` | | メッセージの水平方向の配置。 |
 | `--messageposition [top\|centre\|bottom]` | | メッセージ内容ブロックの垂直方向の位置。 |
 | `--titlefont <params\|json>` | | タイトルフォントを変更します。カンマ区切りの`key=value`ペア、またはJSONオブジェクトを受け付けます：`colour`、`size`、`weight`、`name`、`alignment`、`offset`、`shadow` |
@@ -42,7 +42,7 @@ dialog --title "Hello" --message "World"
 | `--hideicon` | `-h` | アイコンを非表示にすると、メッセージ表示領域が広くなります。 |
 | `--centreicon` / `--centericon` | | アイコンを、タイトルとメッセージの中央に配置し直してください。 |
 
-詳細は[アイコン](/ja/basic-use/icon)]をご覧ください。
+詳細は[アイコン](/ja/basic-use/icon)をご覧ください。
 
 ---
 
@@ -87,7 +87,7 @@ dialog --title "Hello" --message "World"
 | `--buttontextsize <num>` | | ボタンのラベルのフォントサイズ。 |
 | `--quitoninfo` | | 情報ボタンが選択されたときに、終了確認ダイアログを表示します。 |
 
-詳細は[ボタン](/ja/basic-use/buttons)]をご覧ください。
+詳細は[ボタン](/ja/basic-use/buttons)をご覧ください。
 
 ---
 
@@ -99,7 +99,7 @@ dialog --title "Hello" --message "World"
 | `--previousbuttontext <text>` | | ワークフローの「前の」ボタンのラベル（デフォルト：`Previous`）。 |
 | `--onadvance <command>` | | ワークフローのページ間を移動する際に実行されるシェルコマンド。<br> (標準入力からデータを受け取り、正常終了しない場合はページ遷移がブロックされます)。 |
 
-詳細は、[ワークフロー](/ja/advanced/workflows)] をご参照ください。
+詳細は、[ワークフロー](/ja/advanced/workflows) をご参照ください。
 
 ---
 
@@ -112,7 +112,7 @@ dialog --title "Hello" --message "World"
 | `--helpsheetbuttontext <text>` | | ヘルプシートの「閉じる」ボタンのラベル (デフォルト: `OK`)。 |
 | `--helpalignment [left\|centre\|right]` | | ヘルプメッセージの内容の調整。 |
 
-詳細は、[ヘルプメッセージ](/ja/operation/help-message)] をご確認ください。
+詳細は、[ヘルプメッセージ](/ja/operation/help-message) をご確認ください。
 
 ---
 
@@ -127,7 +127,7 @@ dialog --title "Hello" --message "World"
 | `--autoplay` | | 起動時に自動で動画を再生する。 |
 | `--webcontent <url>` | | メッセージ表示領域にウェブページを表示します。 |
 
-詳細は、[画像](/ja/basic-use/images)]、[動画](/ja/basic-use/video)]、および[ウェブコンテンツ](/ja/basic-use/web-content)]をご覧ください。
+詳細は、[画像](/ja/basic-use/images)、[動画](/ja/basic-use/video)、および[ウェブコンテンツ](/ja/basic-use/web-content)をご覧ください。
 
 ---
 
@@ -139,7 +139,7 @@ dialog --title "Hello" --message "World"
 | `--infobox <text>` | | アイコンの下に、テキスト（Markdown形式に対応）を表示します。 |
 | `--infoboxwidth <num>` | | アイコンのサイズとは独立して、情報ボックスの幅を設定できるようにする。 |
 
-詳細は、[情報ボックス](/ja/advanced/info-box)] をご確認ください。
+詳細は、[情報ボックス](/ja/advanced/info-box) をご確認ください。
 
 ---
 
@@ -157,7 +157,7 @@ dialog --title "Hello" --message "World"
 | `--selectstyle` | | 選択肢リストのスタイル設定。 |
 | `--selectitem <json>` | | 選択肢として機能するリスト項目を、JSONオブジェクトの構文を用いて定義します。 |
 
-詳細は、[テキスト入力欄](/ja/advanced/textfields)]、[チェックボックス](/ja/advanced/checkboxes)]、および[選択リスト](/ja/advanced/select-lists)]をご参照ください。
+詳細は、[テキスト入力欄](/ja/advanced/textfields)、[チェックボックス](/ja/advanced/checkboxes)、および[選択リスト](/ja/advanced/select-lists)をご参照ください。
 
 ### 引数ごとのJSON設定。
 
@@ -187,7 +187,7 @@ dialog --title "Hello" --message "World"
 | `--liststyle [expanded\|compact]` | | リストの行間の垂直方向の間隔。 |
 | `--enablelistselect` | | 許可リストにある項目を選択できるようにし、選択された項目を終了時に返します。 |
 
-詳細は、[アイテムリスト](/ja/advanced/item-lists)] をご確認ください。
+詳細は、[アイテムリスト](/ja/advanced/item-lists) をご確認ください。
 
 ---
 
@@ -251,7 +251,7 @@ dialog --title "Hello" --message "World"
 | `--remove` | | 一致する`--identifier`に対応する通知を削除してください。 |
 | `--enablenotificationsounds` | | 通知音を有効にする。 |
 
-詳細は、[通知](/ja/advanced/notifications)] をご確認ください。
+詳細は、[通知](/ja/advanced/notifications) をご確認ください。
 
 ---
 
@@ -282,7 +282,7 @@ dialog --title "Hello" --message "World"
 | `--displaylog <file>` | | ファイルの内容を、そのまま表示します。 |
 | `--loghistory [<int>]` | | `--displaylog` を、直近の N 行（デフォルト：100 行）で初期表示します。 |
 
-詳細は、[コマンドファイル](/ja/advanced/command-file)] をご参照ください。
+詳細は、[コマンドファイル](/ja/advanced/command-file) をご参照ください。
 
 ---
 
@@ -317,7 +317,7 @@ dialog --title "Hello" --message "World"
 | `--key <string>` | `-k` | ダイアログを開始するには、認証キーが必要です。 |
 | `--checksum <string>` | | SHA256ハッシュ値を生成します（`--key`で使用するために）。 |
 
-詳細は、[権限に関する記述](/ja/operation/authorization)] をご参照ください。
+詳細は、[権限に関する記述](/ja/operation/authorization) をご参照ください。
 
 ---
 
@@ -340,7 +340,7 @@ dialog --title "Hello" --message "World"
 | `--inspect-schema <file>` | | インスペクトモードで使用するスキーマを指定します。 |
 | `--schema-validate <file>` | | 設定情報を、定義されたスキーマに基づいて検証する。 |
 
-詳細は、[検査モード](/ja/advanced/inspect-mode)] をご参照ください。
+詳細は、[検査モード](/ja/advanced/inspect-mode) をご参照ください。
 
 ---
 
@@ -358,4 +358,4 @@ dialog --title "Hello" --message "World"
 | `--builder` | | 構築キットのユーザーインターフェースを起動します。 |
 | `--jh` | `-jh` | jamfHelperとの互換性モードを有効にする。 |
 
-詳細は[Builder](/ja/reference/builder)]をご参照ください。
+詳細は[Builder](/ja/reference/builder)をご参照ください。

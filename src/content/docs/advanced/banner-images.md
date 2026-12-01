@@ -48,7 +48,7 @@ If only one colour is supplied to `gradient=`, the result is identical to `colou
 
 `--bannertitle`
 
-Using this command you can opt to display title text within the banner using the . Doing so forces the text colour to white by default, however this can be changed with [title font customization](/basic-use/customizing-title#customising-title-font-properties) modifiers.
+Using this command you can display the title text within the banner. Doing so forces the text colour to white by default, however this can be changed with [title font customisation](/basic-use/title#customising-title-font-properties) modifiers.
 
 You can use it as an option to `--title` or you can pass in a string to display as the title. If both `--title` and `--bannertitle` have string arguments, `--bannertitle` will take precedence.
 

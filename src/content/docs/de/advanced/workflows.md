@@ -399,7 +399,7 @@ Jede Standardeigenschaft von swiftDialog kann in einem Workflow verwendet werden
 - **Fortschritt**: `progress`, `progresstext`
 - **Information**: `infobox`, `helpmessage`
 - **Gestaltung**: `messagefont`, `alignment`, `bannerimage`
-- **Navigation**: `branch`, `nextpage`, `finalpage` (siehe [Verzweigte Navigation](#verzweigte-navigation)]).
+- **Navigation**: `branch`, `nextpage`, `finalpage` (siehe [Verzweigte Navigation](#verzweigte-navigation)).
 
 ### Benennung von Eingabefeldern
 

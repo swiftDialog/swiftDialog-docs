@@ -17,7 +17,7 @@ L'étiquette du bouton par défaut peut être modifiée avec n'importe quelle qu
 
 e.g. `--button1text "Enter to Continue"`
 
-![Texte du bouton 1 ](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
+![Texte du bouton 1](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
 
 L'action peut également être modifiée en utilisant l'option `--button1action`, ce qui signifie qu'en plus de simplement quitter l'application Dialog, vous pouvez effectuer une autre action
 

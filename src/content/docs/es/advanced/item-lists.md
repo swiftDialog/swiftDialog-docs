@@ -147,9 +147,9 @@ Es posible agregar o eliminar elementos de una lista, incluso si la lista no est
 
 La lista puede ser ocultada o mostrada sin afectar su contenido.
 
-mostrar `echo "list: show`
+mostrar `echo "list: show"`
 
-ocultar `echo "list: hide`
+ocultar `echo "list: hide"`
 
 ## Eliminar una lista
 

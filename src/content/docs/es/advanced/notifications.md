@@ -29,7 +29,7 @@ El valor predeterminado cuando `--style` se omite depende de la configuración d
 > #### Ruta de compatibilidad (obsoleta en la versión 3.1).
 >
 > Llamar `--notification` **sin** `--style` sigue funcionando para mantener la compatibilidad con versiones anteriores, pero la llamada se enruta a través del paquete principal `Dialog.app`. Esta ruta está obsoleta y generará una advertencia en la salida de error estándar:
-> En una futura versión, el envío de una notificación sin [`--style`] se realizará por defecto de la siguiente manera: [`--style banner`].
+> En una futura versión, el envío de una notificación sin `--style` se realizará por defecto de la siguiente manera: `--style banner`.
 
 Para garantizar que los tipos de estilo se configuren correctamente para las notificaciones del sistema, implemente un archivo de configuración móvil (mobileconfig) que preapruebe las notificaciones para las aplicaciones auxiliares relevantes (`au.csiro.dialog.notifier.banner` y `au.csiro.dialog.notifier.alert`) con el estilo de notificación deseado.
 

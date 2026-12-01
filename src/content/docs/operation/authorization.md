@@ -25,19 +25,25 @@ swiftDialog will check the `au.csiro.dialog` domain for the key name `Authorisat
 
 e.g. if the secret phrase to be used is `password` then the store the SHA256 hash of this phrase in the `au.csiro.dialog` domain:
 
-      "AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
+"AuthorisationKey" = "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+```
 
 launch dialog and specify the secret phrase:
 
-      dialog --key "password"
+```bash
+dialog --key "password"
+```
 
 Alternately, set an environment variable `DIALOG_AUTH_KEY` in your environment or at the start of your script and then unset it after you finish rather than pass in the value as an argument every time:
 
-    export DIALOG_AUTH_KEY="password"
+```bash
+export DIALOG_AUTH_KEY="password"
 
-    ... scripted processing here ...
+# ... scripted processing here ...
 
-    unset DIALOG_AUTH_KEY
+unset DIALOG_AUTH_KEY
+```
 
 Failure to specify the correct key will casue dialog to quit with exit code `30`
 
@@ -48,7 +54,9 @@ When authorisation is successful, swiftDialog will run and a small lock icon wil
 
 The `--checksum <YourSecretString>` argument is a convenient way to generate the required hash of a specific string. You can do the same with:
 
-    echo -n "My Secret Passphrase" | shasum -a 256
+```bash
+echo -n "My Secret Passphrase" | shasum -a 256
+```
 
 _be sure to use `echo -n` if using this method. Using `echo` will include a newline in the output and the checksum will be different to what you expect_
 

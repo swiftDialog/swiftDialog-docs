@@ -10,7 +10,7 @@ Para mantener el diálogo actualizado, existen varias opciones
 
 ## Archivo de instalación PKG o archivo ZIP.
 
-El método más sencillo es descargar el archivo PKG o ZIP desde la [página de lanzamientos](https://github.com/bartreardon/Dialog-public/releases)] manualmente e instalarlo directamente, o importarlo en la herramienta de gestión que prefieras.
+El método más sencillo es descargar el archivo PKG o ZIP desde la [página de lanzamientos](https://github.com/bartreardon/Dialog-public/releases) manualmente e instalarlo directamente, o importarlo en la herramienta de gestión que prefieras.
 
 ## Installomator
 

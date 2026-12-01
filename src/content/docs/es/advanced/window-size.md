@@ -79,7 +79,10 @@ Los estilos distintos de `--mini` no tienen atributos especiales, y la aparienci
 
 `centered`, `alert` y `caution` utilizarán el valor de `--title` y lo añadirán como un encabezado al área de mensajes, y luego deshabilitarán el título. Esto coloca el título debajo del icono central que se muestra.
 
-    "mini" es funcionalmente equivalente a "--mini". "centered" establece todas las opciones para contenido centrado. "alert" define una ventana de diálogo preconfigurada de 300x300 con contenido centrado. "caution" (precaución) y "warning" (advertencia) son equivalentes a "alert", pero con el icono configurado
+- `mini` es funcionalmente equivalente a `--mini`
+- `centered` establece todas las opciones para contenido centrado
+- `alert` define una ventana de diálogo preconfigurada de 300x300 con contenido centrado
+- `caution` y `warning` son equivalentes a `alert`, pero con el icono configurado
 
 Ejemplo de `dialog --style alert`:
 

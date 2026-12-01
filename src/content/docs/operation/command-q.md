@@ -9,4 +9,4 @@ e.g. `--quitkey x` will disable command+q from quitting the dialog, but allow `c
 
 In addition, if a dialog is quit using a command+<char> action, the exit code will be `10` allowing for any action to be taken if detected.
 
-The shortcuts `command+w`, `command+m` and 'command+n` are also disabled by default and cannot be re-assigned.
+The shortcuts `command+w`, `command+m` and `command+n` are also disabled by default and cannot be re-assigned.

@@ -20,7 +20,7 @@ dialog --title "Hello" --message "World"
 |---|---|---|
 | `--title <text>` | `-t` | 设置对话框的标题。使用`none`来隐藏。 |
 | `--subtitle <text>` | | 在标题下方显示第二行文本。也用作[通知](/zh-hans/advanced/notifications))的副标题文本。 |
-| `--message <text>` | `-m` | 设置对话消息。支持 Markdown 语法。](/zh-hans/basic-use/markdown) |
+| `--message <text>` | `-m` | 设置对话消息。支持 [Markdown](/zh-hans/basic-use/markdown) 语法。 |
 | `--messagealignment [left\|centre\|right]` | | 消息的水平对齐方式。 |
 | `--messageposition [top\|centre\|bottom]` | | 消息内容块的垂直位置。 |
 | `--titlefont <params\|json>` | | 修改标题字体。 接受逗号分隔的参数对，或者 JSON 对象：`key=value`, `colour`, `size`, `weight`, `name`, `alignment`, `offset`, `shadow`。 |
@@ -127,7 +127,7 @@ dialog --title "Hello" --message "World"
 | `--autoplay` | | 启动时自动播放视频。 |
 | `--webcontent <url>` | | 在消息区域显示网页。 |
 
-详情请参见图片、视频和网页内容。](/zh-hans/basic-use/images) ](/zh-hans/basic-use/video) ](/zh-hans/basic-use/web-content)
+详情请参见[图片](/zh-hans/basic-use/images)、[视频](/zh-hans/basic-use/video)和[网页内容](/zh-hans/basic-use/web-content)。
 
 ---
 
@@ -157,7 +157,7 @@ dialog --title "Hello" --message "World"
 | `--selectstyle` | | 用于下拉列表的样式。 |
 | `--selectitem <json>` | | 使用 JSON 对象语法定义一个选中的列表项。 |
 
-详情请参见“文本字段”、“复选框”和“下拉列表”。](/zh-hans/advanced/textfields) ](/zh-hans/advanced/checkboxes) ](/zh-hans/advanced/select-lists)
+详情请参见[文本字段](/zh-hans/advanced/textfields)、[复选框](/zh-hans/advanced/checkboxes)和[下拉列表](/zh-hans/advanced/select-lists)。
 
 ### 每个论点的 JSON 配置
 
@@ -201,7 +201,7 @@ dialog --title "Hello" --message "World"
 | `--progress [<int>]` | | 显示一个进度条，该进度条包含指定数量的步骤。 |
 | `--progresstext <text>` | | 在进度条下方显示初始文本。 |
 
-详情请参见[计时器和进度条]](/zh-hans/advanced/timer-progress)。
+详情请参见[计时器和进度条](/zh-hans/advanced/timer-progress)。
 
 ---
 
@@ -340,7 +340,7 @@ dialog --title "Hello" --message "World"
 | `--inspect-schema <file>` | | 指定用于检查模式的模式。 |
 | `--schema-validate <file>` | | 验证配置是否符合预定义的模式。 |
 
-详情请参见“检查模式”](/zh-hans/advanced/inspect-mode)。
+详情请参见[检查模式](/zh-hans/advanced/inspect-mode)。
 
 ---
 

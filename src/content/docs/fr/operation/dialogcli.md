@@ -23,7 +23,7 @@ Lorsque vous exécutez `dialog`, le lanceur :
 
 ## Création du lien symbolique
 
-Le lanceur inclut un `--link` indicateur qui crée un `/usr/local/bin/dialog` lien symbolique pointant vers lui-même. Cette opération doit être exécutée avec les droits de l'administrateur (root) :
+Le lanceur inclut un indicateur `--link` qui crée un lien symbolique `/usr/local/bin/dialog` pointant vers lui-même. Cette opération doit être exécutée avec les droits de l'administrateur (root) :
 
 ```sh
 sudo Dialog.app/Contents/MacOS/dialog --link

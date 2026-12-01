@@ -14,7 +14,7 @@ O formato Markdown suportado segue o estilo de formatação do GitHub. Tabelas, 
 
 ### Quebras de linha
 
-Em Markdown, devido à [definição](https://daringfireball.net/projects/markdown/syntax#p)] de como os parágrafos e as quebras de linha são tratados, um único caractere de quebra de linha `\n` não é suficiente para criar uma nova linha. Você deve finalizar uma linha com **dois espaços**, seguido de uma quebra de linha `\n`, ou pode iniciar um novo parágrafo com duas quebras de linha `\n\n`
+Em Markdown, devido à [definição](https://daringfireball.net/projects/markdown/syntax#p) de como os parágrafos e as quebras de linha são tratados, um único caractere de quebra de linha `\n` não é suficiente para criar uma nova linha. Você deve finalizar uma linha com **dois espaços**, seguido de uma quebra de linha `\n`, ou pode iniciar um novo parágrafo com duas quebras de linha `\n\n`
 
 Você também pode usar a tag `<br>` para indicar uma quebra de linha, que será interpretada como `  \n` (`[space][space]\n`).
 

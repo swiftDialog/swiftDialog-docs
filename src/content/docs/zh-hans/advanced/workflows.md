@@ -399,7 +399,7 @@ dialog --jsonfile /path/to/config.json
 - **进度：** `progress`，`progresstext`
 - 信息：`infobox`，`helpmessage`
 - **样式**: `messagefont`, `alignment`, `bannerimage`
-- 导航：`branch`，`nextpage`，`finalpage`（请参阅“分层导航”](#分层导航)）。
+- 导航：`branch`，`nextpage`，`finalpage`（请参阅[分层导航](#分层导航)）。
 
 ### 输入字段的命名
 
