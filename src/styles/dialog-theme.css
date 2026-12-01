@@ -216,3 +216,17 @@ blockquote {
    Keep Starlight's excellent dark mode intact
    =========================================== */
 /* No dark mode overrides - Starlight handles this perfectly */
+/* Home page grid ("Quick Links"): Starlight wraps markdown headings in .sl-heading-wrapper
+   and makes the h2 inside it display:inline, so the h2 padding and border above don't
+   take effect and the list below sits against the underline. Put them on the wrapper
+   instead, to match the component-rendered "Latest Release" heading. */
+.sl-markdown-content .not-content .sl-heading-wrapper.level-h2 {
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--sl-color-gray-6);
+}
+
+.sl-markdown-content .not-content .sl-heading-wrapper.level-h2 > h2 {
+  padding-bottom: 0;
+  border-bottom: none;
+}
