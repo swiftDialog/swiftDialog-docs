@@ -331,10 +331,10 @@ dialog --textfield '{"title":"Name","required":true,"prompt":"Enter your full na
 - `mindate` - Date de début minimale sélectionnable (format YYYYMMDD).
 - `maxdate` - Date maximale sélectionnable (format YYYYMMDD).
 - `format` - Format de sortie utilisant la syntaxe strftime (par exemple, `+%Y-%m-%d`, `+%s`).
-- `fileselect` - Ajoutez un bouton "Sélectionner" qui ouvre une fenêtre de sélection de fichier
+- `fileselect` - Ajouter un bouton "Sélectionner" qui ouvre une fenêtre de sélection de fichier
 - `filetype` - Limiter la sélection de fichiers à des types spécifiques (extensions ou mots-clés séparés par des espaces).
 - `path` - Répertoire initial pour la sélection de fichiers
-- `confirm` - Ajoutez un champ de confirmation qui doit correspondre au champ principal
+- `confirm` - Ajouter un champ de confirmation qui doit correspondre au champ principal
 
 **Exemples :**
 
